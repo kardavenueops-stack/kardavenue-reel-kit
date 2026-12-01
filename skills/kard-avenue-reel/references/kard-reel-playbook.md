@@ -595,8 +595,7 @@ Builds on §16–§21. Full handoff: `references/kard-reel-v3.9.2-handoff.md`. R
 
 - Always use `kard_reel.py` **v3.9** (this zip = v3.9.2) with the prerender **worlds** system
   (`worlds.py` + a custom `*_worlds.py` module, `prerender` scenes).
-- Do NOT use older engines or the old editing style (plain macro3d / coverflow-only shots, basic pans and
-  zooms without worlds).
+- Do NOT use older engines or the old editing style (coverflow-only shots, basic pans and zooms without worlds). Exception (1 Dec 2026): the Video 11 editorial scene style (`macro3d` article / card-text shots with highlights, `noir` + `spot`) stays approved and is mixed with world shots.
 - Every shot should be a v3.9 world: 3D cards in noir / arena / ink / manga worlds, focus lines, impact
   frames, ink bursts, light sweeps, whip / glitch / zoom cuts.
 - Before building, check the version line at the top of `kard_reel.py`. If it isn't v3.9, stop and ask
@@ -653,7 +652,7 @@ any world can call it.
 - Tighten the VO pauses instead of speeding up the voice (`tighten5.py`): 0.32 s between lines,
   0.22 s inside lines, 0.42 s after the hook, longer only for an emotional beat (0.62 s).
 - Shots 1–2 s, longest about 4 s. Split long lines at their inner pause into two shots.
-- Cut on hits: whip/glitch/zoom transitions 0.12–0.2 s, impact frames + SFX on key words.
+- Cut on hits: whip/glitch/zoom transitions 0.15–0.35 s (updated 1 Dec 2026: all transitions 0.15–0.35 s), impact frames + SFX on key words.
 - Two neighbouring shots must not use the same world/style (e.g. ring payoff followed by deal grid,
   not two ring/fan shots in a row).
 
