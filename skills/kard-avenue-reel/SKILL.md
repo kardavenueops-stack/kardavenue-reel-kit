@@ -7,9 +7,17 @@ description: Make a Kard Avenue card-story Instagram Reel (Bahasa voiceover, Eng
 
 Produces a 9:16, 45–60s card-story Reel for Kard Avenue in the thefinecard style. A config-driven engine renders it, so a new video means writing one JSON config, not code.
 
+## Engine rule (read first)
+
+- Always use `kard_reel.py` **v3.9** (currently v3.9.2) with the prerender **worlds** system: `worlds.py` + a custom `*_worlds.py` world library (start from `examples/op16/op16_worlds.py`), rendered as `prerender` scenes.
+- Do NOT use older engines or the old editing style (plain `macro3d` / coverflow-only shots, basic pans and zooms without worlds).
+- Every shot is a v3.9 world: 3D cards in noir / arena / ink / manga worlds, focus lines, impact frames, ink bursts, light sweeps, whip / glitch / zoom cuts.
+- Before building, check the version line at the top of `engine/kard_reel.py`. If it isn't v3.9, stop and ask the user for the latest kit instead of continuing.
+- Anime clips (if used): near full screen but not over-cropped (show at least about half the frame width); the bottom gradient covers burned-in subtitles only.
+
 ## 0. Load the house rules and engine (do this first, once per chat)
 
-**Before starting any reel:** read the project memory file `areas/kard-avenue-reels.md` and playbook §16–§21. **After the user approves a video:** write what was learned (revisions asked for, what worked) back to that memory file and to the playbook, so the same revision never has to be asked twice.
+**Before starting any reel:** read the project memory file `areas/kard-avenue-reels.md` and playbook §16–§22. **After the user approves a video:** write what was learned (revisions asked for, what worked) back to that memory file and to the playbook, so the same revision never has to be asked twice.
 
 The files come from one of these places. Use the first that exists:
 
@@ -21,7 +29,7 @@ The files come from one of these places. Use the first that exists:
 | File (skill folder) | Save locally as |
 |---|---|
 | `references/kard-reel-playbook.md` (also `claude/kard-reel-playbook.md` in the Project) | read only — all rules (layout, branding, script, sound, checklist) |
-| `engine/kard_reel.py` (v3.9) + `engine/worlds.py` + `engine/living.py` | `work/` (keep all three and `fonts/` together; `living.py` imports `worlds.py`) |
+| `engine/kard_reel.py` (v3.9.2) + `engine/worlds.py` + `engine/living.py` | `work/` (keep all three and `fonts/` together; `living.py` imports `worlds.py`) |
 | `engine/editor_template.html` | `work/editor_template.html` |
 | `assets/sfx/*.wav` (the user's sound pack) | copy into `work/sfx/` (no synthesized sounds; never run an old make_sfx.py) |
 | `engine/example_editorial_arita.json` | `work/example.json` (**default pattern to copy**, approved Video 11 editorial style) |
@@ -34,6 +42,8 @@ The files come from one of these places. Use the first that exists:
 | `tools/trace_outline.py` | character outline mask for living cards (`living.py`) |
 | `tools/cover_v18.py` | Video 18 cover builder (card-focused layout, B/W manga-cover wall, person cut-out hero) — cover reference |
 | `references/kard-reel-v3.9-notes.md` | full v3.9 change list (playbook §21) |
+| `examples/op16/` (`op16_worlds.py`, `build_cfg6.py`, `reel.json`, `tighten5.py`, `build_audio.py`, `cover_v19.py`, `cover_reel1.py`) | **default world library + reference build** (Video 19 OP-16 / Reel 1 "Ace vs Akainu", playbook §22). Copy `op16_worlds.py` next to `worlds.py` in `work/` (it imports `worlds`). Scripts use Reel 1's working paths: adjust before reuse |
+| `references/kard-reel-v3.9.2-handoff.md` | full v3.9.2 handoff (playbook §22) |
 | `engine/example_brand_mono_delta_reign.json` | reference only (Video 06) |
 | `engine/example_3d_illustration_contest.json` | reference only (Video 05) |
 | `references/reference-thefinecard-style.md` | read only — script structure reference |
@@ -42,7 +52,21 @@ If none of these is available, ask the user to attach the skill zip.
 
 **Default style (approved, keep until the user says otherwise):** the Video 11 editorial style in playbook §16, on top of the Video 06 "brand mono" base in §15 (black #0a0a0a / white #fafafa, the user's sound pack), built from `engine/example_editorial_arita.json` (engine v3.9, which keeps the v3.2 features: glitch + zoom transitions, `macro3d` with `"card": false`, editorial `highlight` with `follow` camera, `noir` + `spot` detective look, fly-over `plane` mode, artist `cutout`, `card_wall` scene; `mono_ui` turns all accents white, no navy/purple tints). Start every new reel from that example. Use only the files in this skill folder; if `engine/` is missing here, use the GitHub repo, never an older Project copy.
 
-**A different pattern per topic (playbook §17).** Keep the pillar and the approved look, but do not repeat the previous video's pattern: pick Artist Spotlight, Set preview or Ranked Countdown by topic, and build at least one motion that is new for this video. Engine v3.3 adds `rank`, `bar_race`, `leaderboard`, `coverflow`, `deal` and `conveyor`; v3.4–v3.6 add `versus`, `versus_rows`, `diptych`, `shadow_clones`, `seal`, the falling-cards `rain` slam and `"caption_shadow": "strong"` (playbook §18–§19); v3.7–v3.8 add `stage_table`, `player_freeze`, `spotlight` (trace mode + logo drive-through), `flip` and `spot_groups` (`mask_fmt`/`rim_fmt`), plus `card_lineup` `rows: 2`/`bg_img`, highlight `style: 'band'`, `caption_groups` and `chunk_list` (playbook §20); v3.9 adds the `prerender` scene type (plays a folder of JPG frames made by `worlds.py` — monochrome worlds, `card3d`, `S_versus` / `S_flip` / `S_payoff` recipes — or `living.py` layered 2.5D living cards, camera-only motion), `ink` / `focus` / `page` / `iris` transitions, `lift` highlights on `macro3d` (real colours on a dimmed noir page, exact letters via a traced `mask`), `hl_boost` / `hl_glow`, and `caption_groups` on any scene (playbook §21). Patterns now also include **Rivalry Lore** (one story per reel, §19). Use the `card_wall` / moving `crowd` look at most once per video. `"max_len": 75` allows a longer cut when the user asks for one.
+**A different pattern per topic (playbook §17).** Keep the pillar and the approved look, but do not repeat the previous video's pattern: pick Artist Spotlight, Set preview or Ranked Countdown by topic, and build at least one motion that is new for this video. Engine v3.3 adds `rank`, `bar_race`, `leaderboard`, `coverflow`, `deal` and `conveyor`; v3.4–v3.6 add `versus`, `versus_rows`, `diptych`, `shadow_clones`, `seal`, the falling-cards `rain` slam and `"caption_shadow": "strong"` (playbook §18–§19); v3.7–v3.8 add `stage_table`, `player_freeze`, `spotlight` (trace mode + logo drive-through), `flip` and `spot_groups` (`mask_fmt`/`rim_fmt`), plus `card_lineup` `rows: 2`/`bg_img`, highlight `style: 'band'`, `caption_groups` and `chunk_list` (playbook §20); v3.9 adds the `prerender` scene type (plays a folder of JPG frames made by `worlds.py` — monochrome worlds, `card3d`, `S_versus` / `S_flip` / `S_payoff` recipes — or `living.py` layered 2.5D living cards, camera-only motion), `ink` / `focus` / `page` / `iris` transitions, `lift` highlights on `macro3d` (real colours on a dimmed noir page, exact letters via a traced `mask`), `hl_boost` / `hl_glow`, and `caption_groups` on any scene (playbook §21). v3.9.2 adds a per-scene `"footer": ["LINE 1", "LINE 2"]` credit footer and checks every `caption_groups` entry.
+
+**World library (`examples/op16/op16_worlds.py`, playbook §22).** Render a world with `python3 op16_worlds.py NAME w_NAME --part 0/2` and `--part 1/2` (two halves in parallel, each pass under 10 min); in the config: `{"type": "prerender", "frames": "../w_NAME", "world_fn": "<fn>", "world": {...}}` (the runner reads the config from env `REEL` or `reel.json`). Worlds:
+- `cardw` — generic card shot: 3D card in a noir/arena/studio/ink world, continuous camera move, optional focus lines, punch-in, impact frames, light sweep (`img, world, h, yaw, pitch, x, y, lines, punch, hit, sweep, foot, glow, card`; `card=False` for boxes).
+- `cardhit` — card drops/slams in with impact flashes and focus lines (`img, bg, drop, impact[], lines_at, h, yaw, glow, foot`).
+- `inkcard` — from white, the card appears in b/w and an ink burst floods it into colour (good after a clip that fades to white) (`img, at`).
+- `rule` — card-text close-up: everything dims except the effect box, then narrows to the key lines (`split`).
+- `deal` — cards spin in and slam into a 3x2 grid one by one (flash + shake each), push-in + sweep: the "more cards in stock" payoff (`cards[6], order, at0, gap, foot`).
+- `duel` — two cards face off with VS (`a, b, names, vs_at`).
+- `split` / `splitv` — side-by-side / top-bottom split screen (`hit` / `imgs, names, mid, mid_at, foot`).
+- `clipfull` — anime clip near full screen with black top/bottom gradients (rules below).
+- Also `payoff` (ring then fan of 3 cards), `battle` (arcade card battle) and the Video 19 story worlds `hook`, `war`, `escape`, `stand`, `legacy`.
+- Helper `mhit(c, t, at)`: manga impact frames (2 inverted b/w frames, 2 white frames, decaying shake), callable from any world.
+
+Patterns now also include **Rivalry Lore** (one story per reel, §19). Use the `card_wall` / moving `crowd` look at most once per video. `"max_len": 75` allows a longer cut when the user asks for one.
 
 **The playbook always wins.** Old script docs (`claude/video-NN-*.md`) are content records only (facts, lines, asset lists). Voice, register ("kamu"), format, layout and workflow always come from the playbook, even where an old doc says otherwise (e.g. Video 01's "Zandhira" voice and "lo"). If this SKILL.md and the playbook differ, follow the playbook.
 
@@ -116,6 +140,8 @@ The MP4, the cover, the editor page (link or zip), the script doc and the post c
 - **Person photos (v3.9.1):** use `popout()` in `worlds.py` — a small scissor-cut photo frame with the person (rembg `isnet-general-use` + alpha matting cut-out) scaled up so head and shoulders break out over the top edge (`shift` keeps the body uncropped, `poff` for extra rows above). If the photo crops the hair, trim a clean rounded arc; never invent hair. Trial hooks can use `S_trialhook` (covers slam in on each name and build a fan, `shuchusen()` focus lines).
 - **Highlights (v3.9):** coloured print → `style: 'lift'` with a mask traced by `tools/trace_mask.py`; highlight words in VO order (`silencedetect -32dB d=.08` for phrase gaps). `spot` sizes are pixels, never fractions.
 - **2-CPU workspace:** render `prerender` frames in two halves (`miss[part::2]`, or `python3 worlds.py NAME OUTDIR t1 t2 …`), each pass in the foreground and under 10 minutes; background jobs are killed when the reply ends. Put every preview and render on the editor page artifact.
+- **Anime clips (`clipfull`, playbook §22):** extract at native res, 30 fps, into `clip2fr/<name>/`; `fh0=1150` (never back to 1560, it over-crops); `fx` keeps the subject in frame; `push` at most (1.0, 1.05); `subs=True` only for clips with burned-in subtitles. Clips are 1–3 s inserts that strengthen a VO line — cards stay the focus. Mix clip audio low under the VO (rms ≈ 0.03, `build_audio.py`; amix with normalize=0 + alimiter). Never introduce a clip with lines like "dan ini ceritanya".
+- **Pace (Reel 1 "too slow" feedback):** tighten VO pauses instead of speeding up the voice (`tighten5.py`: 0.32 s between lines, 0.22 s inside lines, 0.42 s after the hook, 0.62 s only for an emotional beat). Shots 1–2 s, longest about 4 s; split long lines at their inner pause into two shots. Cut on hits: whip/glitch/zoom transitions 0.12–0.2 s, impact frames + SFX on key words. Two neighbouring shots never use the same world/style.
 - **Video 17 rules (playbook §20):** fill the frame (no big empty bands); close-ups frame head + body and never overlap the Kard Avenue logo; trace/outline the subject instead of a round spotlight; never show the same image across two scenes in a row (make it one continuous shot); glitch between hook scenes; highlights sit exactly on the text; camera moves never stop and start mid-beat.
 - **Trial Reel:** the user records only the new hook lines (+ optional bridge); splice them in front of the main VO (`retime_trial.py` / `gen_trial.py` pattern) and merge lines that share one image into one scene.
 - **Small fixes:** render only the changed range with `clip OUT.mp4 a:b` and splice it in with ffmpeg (`-t a` on the first input, `-ss b` on the third; never two `trim`s on one input), audio copied from the original.

@@ -1,0 +1,1004 @@
+{
+ "assets_dir": "assets",
+ "sfx_dir": "sfx",
+ "logo": "07_kard_logo.png",
+ "caption_mode": "chunks",
+ "chunk_words": 4,
+ "highlight_words": [],
+ "forbidden_words": [
+  "TGA"
+ ],
+ "sfx_gain": 0.6,
+ "sfx_style": "soft",
+ "xfade": 0.22,
+ "stock_confirmed": true,
+ "ig_handle": "@kardavenue",
+ "open_decisions": [],
+ "bokeh": [
+  [
+   250,
+   250,
+   250
+  ],
+  [
+   150,
+   150,
+   150
+  ],
+  [
+   210,
+   210,
+   210
+  ]
+ ],
+ "highlight_sfx_once": true,
+ "camera": {
+  "punch": 0.03,
+  "punch_t": 0.5,
+  "breathe": 0.01,
+  "drift": 4,
+  "base": 1.02,
+  "grade": {
+   "sat": 1.1,
+   "contrast": 1.08
+  }
+ },
+ "badge_sfx": "shutter",
+ "cut_sfx": "swoosh",
+ "caption_style": "plain",
+ "caption_size": 50,
+ "bg_color": [
+  [
+   26,
+   26,
+   26
+  ],
+  [
+   10,
+   10,
+   10
+  ]
+ ],
+ "mono_ui": true,
+ "slam_tint": [
+  20,
+  20,
+  20
+ ],
+ "slam_color": [
+  250,
+  250,
+  250
+ ],
+ "leak_color": [
+  250,
+  250,
+  250
+ ],
+ "voiceover_offset": 0,
+ "max_len": 75,
+ "caption_shadow": "strong",
+ "voiceover": "vo_reel1b.wav",
+ "post_caption": "Kartu ini menyimpan momen paling menyakitkan di Marineford. 🔥🌋\n\nAce L-P (OP16-001) dan Sakazuki Manga Rare (OP16-065) dari One Piece Card Game OP-16 The Time of Battle, versi Jepang, ada di Kard Avenue.\n\nDownload Kard Avenue di Google Play & App Store\n\n#kardavenue #reels #onepiececardgame #onepiecetcg #optcg #op16 #thetimeofbattle #ace #akainu #marineford #tcgindonesia",
+ "title": "Reel 1 — Api Lawan Magma (OP-16) v3",
+ "scenes": [
+  {
+   "type": "prerender",
+   "frames": "../w_h6",
+   "world_fn": "hook",
+   "keys": [
+    [
+     0.3,
+     "edge-on"
+    ],
+    [
+     1.0,
+     "orbit"
+    ],
+    [
+     3.2,
+     "face + hit"
+    ]
+   ],
+   "world": {
+    "img": "ace_l.png",
+    "foot": [
+     "PORTGAS.D.ACE · OP16-001",
+     "THE TIME OF BATTLE"
+    ],
+    "speed": 1.6,
+    "hit": 2.15
+   },
+   "dur": 4.118,
+   "vo": "Kartu ini menyimpan momen paling menyakitkan di Marineford.",
+   "caption": "This card holds the most painful moment of Marineford.",
+   "vo_window": [
+    0.25,
+    3.88
+   ],
+   "beat": "Shot 1"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_box6",
+   "world_fn": "cardw",
+   "keys": [
+    [
+     0.2,
+     "box slams in"
+    ],
+    [
+     1.6,
+     "sweep"
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.08,
+     "impact",
+     0.35
+    ]
+   ],
+   "badges": [
+    {
+     "text": "OP-16 · THE TIME OF BATTLE",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "world": {
+    "img": "op16_box_jp.png",
+    "world": "ink",
+    "card": false,
+    "lines": true,
+    "h": [
+     1080,
+     1220
+    ],
+    "yaw": [
+     -0.38,
+     0.08
+    ],
+    "pitch": [
+     0.08,
+     0.02
+    ],
+    "hit": 0.08,
+    "sweep": [
+     0.2,
+     1.5
+    ],
+    "foot": [
+     "ONE PIECE CARD GAME",
+     "BOOSTER PACK OP-16"
+    ]
+   },
+   "dur": 1.799,
+   "vo": "OP-16, The Time of Battle,",
+   "caption": "OP-16, The Time of Battle,",
+   "vo_window": [
+    0.18,
+    1.9
+   ],
+   "beat": "Shot 2"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_war6",
+   "world_fn": "war",
+   "keys": [
+    [
+     0.3,
+     "manga space"
+    ],
+    [
+     1.2,
+     "ink to colour"
+    ]
+   ],
+   "trans": "ink",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.35,
+     "impact",
+     0.35
+    ]
+   ],
+   "world": {
+    "at": 0.35
+   },
+   "dur": 2.103,
+   "vo": "mengangkat perang Marineford.",
+   "caption": "brings back the Marineford war.",
+   "vo_window": [
+    0.1,
+    1.96
+   ],
+   "beat": "Shot 3"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ace6",
+   "world_fn": "cardhit",
+   "keys": [
+    [
+     0.3,
+     "push"
+    ],
+    [
+     2.9,
+     "hit: run"
+    ]
+   ],
+   "trans": "zoom",
+   "xfade_in": 0.25,
+   "badges": [
+    {
+     "text": "ACE IS FREE",
+     "at": 0.3,
+     "hl": true
+    }
+   ],
+   "world": {
+    "img": "ace_l.png",
+    "bg": "ink",
+    "impact": [
+     2.85
+    ],
+    "foot": [
+     "PORTGAS.D.ACE · OP16-001",
+     "WHITEBEARD PIRATES"
+    ]
+   },
+   "dur": 4.134,
+   "vo": "Ace sebenarnya sudah bebas... Tinggal lari.",
+   "caption": "Ace was already free... All he had to do was run.",
+   "vo_window": [
+    0.18,
+    3.99
+   ],
+   "caption_groups": [
+    [
+     "Ace was already free...",
+     0.18,
+     2.67
+    ],
+    [
+     "All he had to do was run.",
+     2.99,
+     3.99
+    ]
+   ],
+   "beat": "Shot 4"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_wb6",
+   "world_fn": "cardhit",
+   "keys": [
+    [
+     0.3,
+     "drop in"
+    ],
+    [
+     2.2,
+     "sweep"
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.22,
+   "sfx": [
+    [
+     0.28,
+     "impact",
+     0.4
+    ],
+    [
+     3.3,
+     "impact",
+     0.3
+    ]
+   ],
+   "badges": [
+    {
+     "text": "THE WHITEBEARD PIRATES",
+     "at": 0.4,
+     "hl": true
+    }
+   ],
+   "world": {
+    "img": "newgate.png",
+    "bg": "arena",
+    "drop": true,
+    "impact": [
+     0.28,
+     3.3
+    ],
+    "yaw": [
+     -0.3,
+     0.06
+    ],
+    "foot": [
+     "EDWARD.NEWGATE · OP16-003",
+     "WHITEBEARD PIRATES"
+    ]
+   },
+   "dur": 4.24,
+   "vo": "Bajak Laut Whitebeard sudah mempertaruhkan nyawa untuk membebaskannya.",
+   "caption": "The Whitebeard Pirates risked their lives to free him.",
+   "vo_window": [
+    0.18,
+    4.1
+   ],
+   "beat": "Shot 5"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_sak6",
+   "world_fn": "cardhit",
+   "keys": [
+    [
+     0.3,
+     "Akainu card drops, lines"
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.28,
+     "impact",
+     0.4
+    ]
+   ],
+   "badges": [
+    {
+     "text": "ADMIRAL AKAINU",
+     "at": 0.3,
+     "hl": true
+    }
+   ],
+   "world": {
+    "img": "sakazuki_manga.png",
+    "bg": "noir",
+    "drop": true,
+    "impact": [
+     0.28
+    ],
+    "lines_at": 0.25,
+    "h": [
+     1060,
+     1200
+    ],
+    "yaw": [
+     -0.25,
+     0.05
+    ],
+    "glow": [
+     0.3,
+     0.12,
+     0.1
+    ],
+    "foot": [
+     "SAKAZUKI · AKAINU",
+     "ADMIRAL · NAVY"
+    ]
+   },
+   "dur": 1.721,
+   "vo": "Tapi Akainu menghina Whitebeard,",
+   "caption": "But Akainu insulted Whitebeard,",
+   "vo_window": [
+    0.18,
+    1.82
+   ],
+   "beat": "Shot 6"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_c6k2",
+   "world_fn": "clipfull",
+   "keys": [
+    [
+     0.8,
+     "clip: Akainu taunting"
+    ]
+   ],
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "world": {
+    "src": "k2",
+    "fx": 0.55,
+    "off": 0.4,
+    "pan": 0.5,
+    "push": [
+     1.0,
+     1.06
+    ]
+   },
+   "dur": 1.755,
+   "vo": "orang yang Ace sebut ayahnya.",
+   "caption": "the man Ace called his father.",
+   "vo_window": [
+    0.1,
+    1.61
+   ],
+   "beat": "Shot 7"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_c6k1",
+   "world_fn": "clipfull",
+   "keys": [
+    [
+     0.4,
+     "clip: Ace in flames + hit"
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0,
+     "fire",
+     0.45
+    ]
+   ],
+   "world": {
+    "src": "k1",
+    "subs": false,
+    "fx": 0.5,
+    "off": 0.2,
+    "push": [
+     1.0,
+     1.08
+    ],
+    "rate": 1.2,
+    "impact": [
+     0.05
+    ],
+    "lines": true
+   },
+   "dur": 1.121,
+   "vo": "Ace berbalik...",
+   "caption": "Ace turned back...",
+   "vo_window": [
+    0.18,
+    0.98
+   ],
+   "beat": "Shot 8"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_split6",
+   "world_fn": "split",
+   "keys": [
+    [
+     0.5,
+     "split opens"
+    ],
+    [
+     1.5,
+     "faces"
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.35,
+     "impact",
+     0.35
+    ]
+   ],
+   "dur": 1.652,
+   "vo": "Api lawan magma.",
+   "caption": "Fire against magma.",
+   "vo_window": [
+    0.18,
+    1.51
+   ],
+   "beat": "Shot 9"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_c6k3",
+   "world_fn": "clipfull",
+   "keys": [
+    [
+     0.8,
+     "clip: I am magma + hit"
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     1.6,
+     "impact",
+     0.4
+    ]
+   ],
+   "world": {
+    "src": "k3",
+    "fx": 0.45,
+    "off": 0,
+    "pan": -0.4,
+    "push": [
+     1.0,
+     1.07
+    ],
+    "impact": [
+     1.6
+    ],
+    "lines": true
+   },
+   "dur": 2.799,
+   "vo": "Masalahnya, magma bisa membakar api.",
+   "caption": "The problem: magma can burn fire.",
+   "vo_window": [
+    0.18,
+    2.66
+   ],
+   "caption_groups": [
+    [
+     "The problem:",
+     0.18,
+     1.07
+    ],
+    [
+     "magma can burn fire.",
+     1.07,
+     2.66
+    ]
+   ],
+   "beat": "Shot 10"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_luf6",
+   "world_fn": "cardhit",
+   "keys": [
+    [
+     0.4,
+     "Luffy card"
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "badges": [
+    {
+     "text": "TARGET: LUFFY",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "world": {
+    "img": "luffy_l.png",
+    "bg": "ink",
+    "yaw": [
+     0.32,
+     -0.04
+    ],
+    "foot": [
+     "MONKEY.D.LUFFY · OP16-022",
+     "ACE'S LITTLE BROTHER"
+    ]
+   },
+   "dur": 1.468,
+   "vo": "Lalu Akainu mengincar Luffy,",
+   "caption": "Then Akainu went for Luffy,",
+   "vo_window": [
+    0.18,
+    1.57
+   ],
+   "beat": "Shot 11"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_c6k4",
+   "world_fn": "clipfull",
+   "keys": [
+    [
+     0.6,
+     "clip: Luffy at his limit"
+    ]
+   ],
+   "trans": "zoom",
+   "xfade_in": 0.12,
+   "world": {
+    "src": "k4",
+    "fx": 0.45,
+    "off": 0.3,
+    "push": [
+     1.0,
+     1.06
+    ]
+   },
+   "dur": 1.09,
+   "vo": "adik Ace.",
+   "caption": "Ace's little brother.",
+   "vo_window": [
+    0.1,
+    0.95
+   ],
+   "beat": "Shot 12"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_c6k5",
+   "world_fn": "clipfull",
+   "keys": [
+    [
+     0.3,
+     "clip: the fist + big hit"
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.1,
+   "sfx": [
+    [
+     0.15,
+     "impact",
+     0.5
+    ],
+    [
+     0.7,
+     "impact",
+     0.4
+    ]
+   ],
+   "world": {
+    "src": "k5",
+    "subs": false,
+    "fx": 0.5,
+    "off": 0.55,
+    "push": [
+     1.0,
+     1.08
+    ],
+    "rate": 0.85,
+    "impact": [
+     0.15,
+     0.7
+    ],
+    "lines": true
+   },
+   "dur": 1.043,
+   "vo": "Ace menahannya...",
+   "caption": "Ace took the blow...",
+   "vo_window": [
+    0.18,
+    0.9
+   ],
+   "beat": "Shot 13"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_shield6",
+   "world_fn": "splitv",
+   "keys": [
+    [
+     0.5,
+     "panels"
+    ],
+    [
+     1.4,
+     "Luffy / Ace"
+    ]
+   ],
+   "trans": "focus",
+   "xfade_in": 0.25,
+   "world": {
+    "imgs": [
+     "luffy_l.png",
+     "ace_l.png"
+    ],
+    "names": [
+     "LUFFY",
+     "ACE"
+    ],
+    "mid": "BROTHERS",
+    "mid_at": 0.6,
+    "foot": [
+     "ACE SHIELDS LUFFY",
+     "MARINEFORD"
+    ]
+   },
+   "dur": 1.425,
+   "vo": "Dengan tubuhnya sendiri.",
+   "caption": "With his own body.",
+   "vo_window": [
+    0.18,
+    1.29
+   ],
+   "beat": "Shot 14"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_c6k6",
+   "world_fn": "clipfull",
+   "keys": [
+    [
+     0.8,
+     "clip: Ace smiles"
+    ],
+    [
+     2.4,
+     "white"
+    ]
+   ],
+   "trans": "leak",
+   "xfade_in": 0.35,
+   "world": {
+    "src": "k6",
+    "fx": 0.45,
+    "off": 0,
+    "push": [
+     1.0,
+     1.06
+    ],
+    "rate": 0.95
+   },
+   "dur": 2.573,
+   "vo": "Dan Ace pergi... sambil tersenyum.",
+   "caption": "And Ace left us... with a smile.",
+   "vo_window": [
+    0.18,
+    2.13
+   ],
+   "caption_groups": [
+    [
+     "And Ace left us...",
+     0.18,
+     1.0
+    ],
+    [
+     "with a smile.",
+     1.32,
+     2.13
+    ]
+   ],
+   "beat": "Shot 15"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ink6",
+   "world_fn": "inkcard",
+   "keys": [
+    [
+     0.2,
+     "white"
+    ],
+    [
+     0.6,
+     "ink floods the JP card"
+    ]
+   ],
+   "trans": "leak",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.3,
+     "metal_whoosh",
+     0.35
+    ]
+   ],
+   "world": {
+    "at": 0.3
+   },
+   "dur": 2.008,
+   "vo": "Pertarungan itu sekarang jadi kartu:",
+   "caption": "That fight is now a card:",
+   "vo_window": [
+    0.18,
+    2.11
+   ],
+   "beat": "Shot 16"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_duel6",
+   "world_fn": "duel",
+   "keys": [
+    [
+     0.4,
+     "cards slam in, VS"
+    ],
+    [
+     2.4,
+     "hit on names"
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.3,
+     "impact",
+     0.45
+    ]
+   ],
+   "world": {
+    "vs_at": 0.3
+   },
+   "dur": 3.482,
+   "vo": "Ace dan Akainu, di OP-16, The Time of Battle.",
+   "caption": "Ace and Akainu, in OP-16, The Time of Battle.",
+   "vo_window": [
+    0.1,
+    3.34
+   ],
+   "beat": "Shot 17"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_rule6",
+   "world_fn": "rule",
+   "keys": [
+    [
+     0.6,
+     "effect text lit"
+    ],
+    [
+     4.2,
+     "8000+ / Rush lines"
+    ]
+   ],
+   "trans": "zoom",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0,
+     "metal_whoosh",
+     0.3
+    ]
+   ],
+   "badges": [
+    {
+     "text": "LEADER EFFECT · RUSH",
+     "at": 0.2,
+     "hl": true
+    },
+    {
+     "text": "POWER 8000+ · GAINS RUSH",
+     "at": 2.76,
+     "hl": true
+    }
+   ],
+   "world": {
+    "split": 2.66
+   },
+   "dur": 5.829,
+   "vo": "Di kartu ini, Ace bisa memberi Rush ke Luffy atau kru Whitebeard, yang power-nya delapan ribu ke atas.",
+   "caption": "On this card, Ace can give Rush to a Luffy or Whitebeard Pirates Character with 8000+ power.",
+   "vo_window": [
+    0.18,
+    5.69
+   ],
+   "caption_groups": [
+    [
+     "On this card, Ace can give Rush",
+     0.18,
+     2.66
+    ],
+    [
+     "to a Luffy or Whitebeard Pirates Character with 8000+ power.",
+     2.66,
+     5.69
+    ]
+   ],
+   "beat": "Shot 18"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ring6",
+   "world_fn": "payoff",
+   "keys": [
+    [
+     0.4,
+     "ring"
+    ],
+    [
+     2.6,
+     "fan"
+    ]
+   ],
+   "trans": "iris",
+   "xfade_in": 0.3,
+   "badges": [
+    {
+     "text": "MANGA RARE · COMIC PARALLEL",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "world": {
+    "at": [
+     0.1,
+     0.6,
+     1.1
+    ],
+    "fan": 1.8,
+    "cards": [
+     "jp_kuzan_manga.png",
+     "jp_borsalino_manga.png",
+     "jp_sakazuki_manga.png"
+    ],
+    "sub": "3 MANGA RARES · ONE SET · A FIRST"
+   },
+   "dur": 4.072,
+   "vo": "Dan Akainu, salah satu dari tiga Manga Rare pertama dalam satu set.",
+   "caption": "And Akainu is one of the first three Manga Rares in a single set.",
+   "vo_window": [
+    0.18,
+    3.93
+   ],
+   "beat": "Shot 19"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_deal6",
+   "world_fn": "deal",
+   "keys": [
+    [
+     0.3,
+     "cards dealt in"
+    ],
+    [
+     2.2,
+     "sweep across the spread"
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.08,
+     "metal_whoosh",
+     0.35
+    ],
+    [
+     0.48,
+     "impact",
+     0.3
+    ],
+    [
+     1.08,
+     "impact",
+     0.3
+    ]
+   ],
+   "badges": [
+    {
+     "text": "IN STOCK · KARD AVENUE",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "dur": 4.12,
+   "vo": "Kartunya, dan kartu OP-16 lainnya, ada di Kard Avenue.",
+   "caption": "The cards, and more OP-16, are at Kard Avenue.",
+   "vo_window": [
+    0.18,
+    3.98
+   ],
+   "beat": "Shot 20"
+  },
+  {
+   "type": "end_card",
+   "img": "23_follow_us_cta.jpg",
+   "punch": 0.4,
+   "dur": 3.498,
+   "vo": "Follow Kard Avenue, dan download aplikasinya sekarang.",
+   "caption": "Follow Kard Avenue, and download the app now.",
+   "vo_window": [
+    0.18,
+    2.95
+   ],
+   "beat": "Shot 21"
+  }
+ ]
+}

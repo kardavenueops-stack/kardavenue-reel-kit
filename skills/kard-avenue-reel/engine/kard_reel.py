@@ -1630,6 +1630,15 @@ def scene_sfx(s):
 # ======================================================================
 # Timeline, captions, frames
 # ======================================================================
+@functools.lru_cache(None)
+def footer_img(lines):
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    for k, (txt, size, track, y, al) in enumerate([(lines[0], 30, 4, 1752, 200), (lines[1] if len(lines) > 1 else '', 21, 2, 1796, 150)]):
+        if not txt: continue
+        f = font(F_XB, size); w_ = sum(f.getlength(ch) + track for ch in txt) - track; x = (W - w_) / 2
+        for ch in txt: d.text((x, y - size / 2), ch, font=f, fill=(250, 250, 250, al)); x += f.getlength(ch) + track
+    return im
+
 def timeline():
     t = 0; out = []
     for s in CFG['scenes']: out.append((t, t + s['dur'], s)); t += s['dur']
@@ -1950,6 +1959,8 @@ def frame(t):
         logo(c)
     elif mix < 1:                                        # fade the logo out as the end card dissolves in
         lay = Image.new('RGBA', (W, H), (0, 0, 0, 0)); logo(lay); c.alpha_composite(with_alpha(lay, 1 - mix))
+    if s.get('footer') and s['type'] not in NO_LOGO:   # v3.9.2: two-line tracked credit footer (bottom band never blank)
+        c.alpha_composite(footer_img(tuple(s['footer'])), (0, 0)) if u >= XF or i == 0 else c.alpha_composite(with_alpha(footer_img(tuple(s['footer'])), mix))
     c.alpha_composite(grain(int(t * FPS) % 4))
     return c.convert('RGB')
 
@@ -2086,9 +2097,10 @@ def cmd_check():
         if s.get('continue_caption'): continue
         if not cap: warns.append(f'Scene {i + 1} ({s["type"]}) has no caption'); continue
         if not s.get('vo'): warns.append(f'Scene {i + 1} has no voiceover line')
-        lines = wrap(cap, f, CAPTION_MAXW)
-        if len(lines) > 3: errs.append(f'Scene {i + 1} caption is {len(lines)} lines (max 3)')
-        if len(lines) > 1 and len(lines[-1]) == 1: warns.append(f'Scene {i + 1} caption leaves "{lines[-1][0]}" alone on the last line')
+        for cap_ in ([g[0] for g in s['caption_groups']] if s.get('caption_groups') else [cap]):   # v3.9.2: check each spoken group
+            lines = wrap(cap_, f, CAPTION_MAXW)
+            if len(lines) > 3: errs.append(f'Scene {i + 1} caption is {len(lines)} lines (max 3)')
+            if len(lines) > 1 and len(lines[-1]) == 1 and CFG.get('caption_mode') != 'chunks': warns.append(f'Scene {i + 1} caption leaves "{lines[-1][0]}" alone on the last line')
         words = len(re.sub(r'\[[^\]]*\]', '', s.get('vo', '')).split()); span = s['dur']
         for nxt in CFG['scenes'][i + 1:]:
             if not nxt.get('continue_caption'): break
