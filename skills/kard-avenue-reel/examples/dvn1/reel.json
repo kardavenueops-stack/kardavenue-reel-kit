@@ -1,0 +1,1193 @@
+{
+ "assets_dir": "assets",
+ "sfx_dir": "sfx",
+ "logo": "07_kard_logo.png",
+ "caption_mode": "chunks",
+ "chunk_words": 4,
+ "highlight_words": [],
+ "forbidden_words": [
+  "TGA"
+ ],
+ "sfx_gain": 0.6,
+ "sfx_style": "soft",
+ "xfade": 0.22,
+ "stock_confirmed": true,
+ "ig_handle": "@kardavenue",
+ "open_decisions": [],
+ "bokeh": [
+  [
+   250,
+   250,
+   250
+  ],
+  [
+   150,
+   150,
+   150
+  ],
+  [
+   210,
+   210,
+   210
+  ]
+ ],
+ "highlight_sfx_once": true,
+ "camera": {
+  "punch": 0.03,
+  "punch_t": 0.5,
+  "breathe": 0.01,
+  "drift": 4,
+  "base": 1.02,
+  "grade": {
+   "sat": 1.1,
+   "contrast": 1.08
+  }
+ },
+ "badge_sfx": "shutter",
+ "cut_sfx": "swoosh",
+ "caption_style": "plain",
+ "caption_size": 50,
+ "bg_color": [
+  [
+   26,
+   26,
+   26
+  ],
+  [
+   10,
+   10,
+   10
+  ]
+ ],
+ "mono_ui": true,
+ "slam_tint": [
+  20,
+  20,
+  20
+ ],
+ "slam_color": [
+  250,
+  250,
+  250
+ ],
+ "leak_color": [
+  250,
+  250,
+  250
+ ],
+ "voiceover_offset": 0,
+ "max_len": 90,
+ "caption_shadow": "strong",
+ "title": "Debut vs Now Vol. 1 — Arita · Ooyama · Egawa",
+ "voiceover": "vo_v1.wav",
+ "scenes": [
+  {
+   "type": "prerender",
+   "frames": "../w_trio",
+   "world_fn": "trio",
+   "keys": [
+    [
+     0.4,
+     "Arita panel"
+    ],
+    [
+     1.3,
+     "three panels"
+    ]
+   ],
+   "world": {},
+   "sfx": [
+    [
+     0.33,
+     "impact",
+     0.35
+    ],
+    [
+     0.61,
+     "impact",
+     0.35
+    ],
+    [
+     0.89,
+     "impact",
+     0.35
+    ]
+   ],
+   "dur": 2.83,
+   "vo": "Tiga ilustrator, tiga generasi kartu Pokémon. Salah satunya… bahkan menggambar dirinya sendiri di kartu Pikachu!",
+   "caption": "Three illustrators, three generations of Pokémon cards.",
+   "caption_groups": [
+    [
+     "Three illustrators, three generations of Pokémon cards.",
+     0.31,
+     2.74
+    ]
+   ],
+   "vo_window": [
+    0.31,
+    2.74
+   ],
+   "beat": "Shot 1"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_tease",
+   "world_fn": "tease",
+   "keys": [
+    [
+     0.6,
+     "box redacted"
+    ],
+    [
+     2.7,
+     "? pulse"
+    ]
+   ],
+   "world": {
+    "q_at": 2.6
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "badges": [
+    {
+     "text": "WHO IS THIS?",
+     "at": 2.5,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0.5,
+     "tap",
+     0.4
+    ],
+    [
+     2.6,
+     "impact",
+     0.35
+    ]
+   ],
+   "dur": 3.58,
+   "vo": "",
+   "caption": "One of them… even drew himself on a Pikachu card!",
+   "caption_groups": [
+    [
+     "One of them… even drew himself on a Pikachu card!",
+     0.1,
+     3.06
+    ]
+   ],
+   "vo_window": [
+    0.1,
+    3.06
+   ],
+   "beat": "Shot 2"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_arita_ch",
+   "world_fn": "chapter",
+   "keys": [
+    [
+     0.6,
+     "chapter 01"
+    ]
+   ],
+   "world": {
+    "num": "01",
+    "name": [
+     "MITSUHIRO",
+     "ARITA"
+    ],
+    "sub": "POKÉMON TCG · SINCE 1996",
+    "cut": "cut_arita.png",
+    "ph": 1400,
+    "side": 1,
+    "worldn": "paper",
+    "top": 430,
+    "foot": [
+     "CHAPTER 01 · MITSUHIRO ARITA",
+     "POKÉMON TCG ILLUSTRATOR · SINCE 1996"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.05,
+     "impact",
+     0.4
+    ]
+   ],
+   "dur": 2.09,
+   "vo": "Pertama, Mitsuhiro Arita. Dia sudah terlibat sejak game kartu Pokémon masih direncanakan, tahun sembilan belas sembilan puluh enam.",
+   "caption": "First, Mitsuhiro Arita.",
+   "caption_groups": [
+    [
+     "First, Mitsuhiro Arita.",
+     0.18,
+     1.81
+    ]
+   ],
+   "vo_window": [
+    0.18,
+    1.81
+   ],
+   "beat": "Shot 3"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_arita_96",
+   "world_fn": "year",
+   "keys": [
+    [
+     0.5,
+     "year slam"
+    ],
+    [
+     3.0,
+     "card rises (b/w)"
+    ]
+   ],
+   "world": {
+    "year": "1996",
+    "img": "A1_Charizard_EN_BaseSet-004.png",
+    "at": 0.25,
+    "tg": "THE POKÉMON TCG · 1996",
+    "foot": [
+     "THE BEGINNING",
+     "POKÉMON TCG LAUNCHED IN JAPAN · OCTOBER 1996"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.25,
+     "impact",
+     0.4
+    ]
+   ],
+   "dur": 5.46,
+   "vo": "",
+   "caption": "He's been involved since the Pokémon card game was still being planned, in 1996.",
+   "caption_groups": [
+    [
+     "He's been involved since the Pokémon card game was still being planned, in 1996.",
+     0.27,
+     4.84
+    ]
+   ],
+   "vo_window": [
+    0.27,
+    4.84
+   ],
+   "beat": "Shot 4"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_arita_char",
+   "world_fn": "intro",
+   "keys": [
+    [
+     0.5,
+     "b/w Charizard"
+    ],
+    [
+     3.4,
+     "colour on \"Charizard\""
+    ]
+   ],
+   "world": {
+    "img": "A1_Charizard_EN_BaseSet-004.png",
+    "key": "x",
+    "who": null,
+    "yr": "BASE SET · 4/102",
+    "worldn": "arena",
+    "move": "rise",
+    "h": [
+     980,
+     1040
+    ],
+    "chip_at": 99,
+    "bwc": true,
+    "bwc_to": 2.91,
+    "foot": [
+     "CHARIZARD · 4/102 · BASE SET",
+     "ILLUS. MITSUHIRO ARITA"
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     3.01,
+     "reveal",
+     0.35
+    ]
+   ],
+   "dur": 4.54,
+   "vo": "Kartu-kartu pertamanya ada di set pertama, termasuk Charizard yang legendaris.",
+   "caption": "His first cards were in the very first set, including the legendary Charizard.",
+   "caption_groups": [
+    [
+     "His first cards were in the very first set, including the legendary Charizard.",
+     0.18,
+     4.54
+    ]
+   ],
+   "vo_window": [
+    0.18,
+    4.54
+   ],
+   "beat": "Shot 5"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_arita_tm",
+   "world_fn": "tm",
+   "keys": [
+    [
+     0.9,
+     "time machine rolls"
+    ],
+    [
+     2.4,
+     "cards rush past"
+    ],
+    [
+     3.6,
+     "lands 2026"
+    ]
+   ],
+   "world": {
+    "y0": 1996,
+    "y1": 2026,
+    "roll": [
+     0.15,
+     3.2
+    ],
+    "cards": [
+     [
+      "A2_Pikachu_EN_Celebrations-005.png",
+      1.0,
+      2021
+     ],
+     [
+      "A3_Squirtle_EN_151-170.png",
+      1.8,
+      2023
+     ],
+     [
+      "A4_Blastoiseex_EN_151-200.png",
+      2.5,
+      2023
+     ]
+    ],
+    "foot": [
+     "30 YEARS OF ARITA",
+     "CELEBRATIONS · 151 · 30TH CELEBRATION"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.1,
+     "metal_whoosh",
+     0.35
+    ],
+    [
+     3.2,
+     "impact",
+     0.4
+    ]
+   ],
+   "dur": 3.96,
+   "vo": "Tiga puluh tahun kemudian, dia masih menggambar. Ini Koraidon-nya di set 30th Celebration.",
+   "caption": "Thirty years later, he's still drawing.",
+   "caption_groups": [
+    [
+     "Thirty years later, he's still drawing.",
+     1.3,
+     3.49
+    ]
+   ],
+   "vo_window": [
+    1.3,
+    3.49
+   ],
+   "beat": "Shot 6"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_arita_split",
+   "world_fn": "split",
+   "keys": [
+    [
+     0.5,
+     "THEN"
+    ],
+    [
+     2.4,
+     "NOW"
+    ]
+   ],
+   "world": {
+    "top": "A1_Charizard_EN_BaseSet-004.png",
+    "bot": "A5_Koraidon_EN_30thCelebration-086.png",
+    "ttag": "THEN · 1996",
+    "btag": "NOW · 2026",
+    "bot_at": 0.86,
+    "foot": [
+     "KORAIDON · 086/128 · 30TH CELEBRATION",
+     "ILLUS. MITSUHIRO ARITA · 2026"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     1.06,
+     "impact",
+     0.4
+    ]
+   ],
+   "dur": 3.47,
+   "vo": "",
+   "caption": "This is his Koraidon from 30th Celebration.",
+   "caption_groups": [
+    [
+     "This is his Koraidon from 30th Celebration.",
+     0.18,
+     2.65
+    ]
+   ],
+   "vo_window": [
+    0.18,
+    2.65
+   ],
+   "beat": "Shot 7"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ooyama_ch",
+   "world_fn": "chapter",
+   "keys": [
+    [
+     0.6,
+     "chapter 02"
+    ]
+   ],
+   "world": {
+    "num": "02",
+    "name": [
+     "KOUICHI",
+     "OOYAMA"
+    ],
+    "sub": "CO-DESIGNER · POKÉMON TCG",
+    "cut": "cut_ooyama.png",
+    "ph": 1250,
+    "side": -1,
+    "worldn": "blue",
+    "top": 380,
+    "foot": [
+     "CHAPTER 02 · KOUICHI OOYAMA",
+     "GAME DESIGNER · ILLUSTRATOR"
+    ]
+   },
+   "trans": "ink",
+   "xfade_in": 0.25,
+   "sfx": [
+    [
+     0.05,
+     "impact",
+     0.4
+    ]
+   ],
+   "dur": 1.4,
+   "vo": "Lalu Kouichi Ooyama. Dia ikut merancang game kartu Pokémon itu sendiri, dan jadi art director game EarthBound.",
+   "caption": "Then, Kouichi Ooyama.",
+   "caption_groups": [
+    [
+     "Then, Kouichi Ooyama.",
+     0.18,
+     1.15
+    ]
+   ],
+   "vo_window": [
+    0.18,
+    1.15
+   ],
+   "beat": "Shot 8"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ooyama_design",
+   "world_fn": "design",
+   "keys": [
+    [
+     0.6,
+     "cards laid out"
+    ],
+    [
+     1.8,
+     "measure lines"
+    ]
+   ],
+   "world": {
+    "foot": [
+     "MR. MIME · MAGIKARP & WAILORD-GX",
+     "ILLUS. KOUICHI OOYAMA (JP)"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "tap",
+     0.35
+    ],
+    [
+     0.35,
+     "tap",
+     0.3
+    ]
+   ],
+   "dur": 2.58,
+   "vo": "",
+   "caption": "He helped design the Pokémon card game itself,",
+   "caption_groups": [
+    [
+     "He helped design the Pokémon card game itself,",
+     0.25,
+     2.49
+    ]
+   ],
+   "vo_window": [
+    0.25,
+    2.49
+   ],
+   "beat": "Shot 9"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ooyama_px",
+   "world_fn": "pixel",
+   "keys": [
+    [
+     0.5,
+     "pixel mosaic"
+    ],
+    [
+     2.2,
+     "photo + tag"
+    ]
+   ],
+   "world": {
+    "tg": "ART DIRECTOR · EARTHBOUND",
+    "tg_at": 1.22,
+    "foot": [
+     "KOUICHI OOYAMA",
+     "ART DIRECTOR · EARTHBOUND (1994)"
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "bit8",
+     0.3
+    ]
+   ],
+   "dur": 2.61,
+   "vo": "",
+   "caption": "and was art director of the game EarthBound.",
+   "caption_groups": [
+    [
+     "and was art director of the game EarthBound.",
+     0.1,
+     1.99
+    ]
+   ],
+   "vo_window": [
+    0.1,
+    1.99
+   ],
+   "beat": "Shot 10"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ooyama_dex",
+   "world_fn": "dex",
+   "keys": [
+    [
+     0.6,
+     "scanning"
+    ],
+    [
+     2.2,
+     "locked on box"
+    ],
+    [
+     3.3,
+     "glitch"
+    ],
+    [
+     4.0,
+     "portrait lifts"
+    ],
+    [
+     5.0,
+     "real photo"
+    ]
+   ],
+   "world": {
+    "lock": 1.83,
+    "push": [
+     1.3,
+     2.7
+    ],
+    "glitch": [
+     2.91,
+     3.68
+    ],
+    "snap": 3.71,
+    "photo_at": 4.26
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "tap",
+     0.3
+    ],
+    [
+     1.93,
+     "tap",
+     0.35
+    ],
+    [
+     2.91,
+     "bit8",
+     0.35
+    ],
+    [
+     3.71,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 5.56,
+   "vo": "Di kartu Ooyama's Pikachu, kolom Pokédex-nya diganti… gambar dirinya sendiri!",
+   "caption": "On Ooyama's Pikachu, the Pokédex box was replaced… with a drawing of himself!",
+   "caption_groups": [
+    [
+     "On Ooyama's Pikachu, the Pokédex box was replaced…",
+     0.18,
+     2.91
+    ],
+    [
+     "with a drawing of himself!",
+     3.71,
+     4.94
+    ]
+   ],
+   "vo_window": [
+    0.18,
+    4.94
+   ],
+   "beat": "Shot 11"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ooyama_q",
+   "world_fn": "split",
+   "keys": [
+    [
+     0.6,
+     "THEN + ?"
+    ]
+   ],
+   "world": {
+    "top": "o1_card.png",
+    "bot": null,
+    "ttag": "THEN",
+    "btag": "NOW?",
+    "bot_at": 0.15,
+    "worldn": "noir",
+    "foot": [
+     "OOYAMA'S PIKACHU → ?",
+     "KOUICHI OOYAMA"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.15,
+     "tap",
+     0.4
+    ]
+   ],
+   "dur": 1.03,
+   "vo": "Sekarang? Pikachu-nya lagi santai di pantai, dengan serangan Tropical Vibes.",
+   "caption": "Now?",
+   "caption_groups": [
+    [
+     "Now?",
+     0.18,
+     0.61
+    ]
+   ],
+   "vo_window": [
+    0.18,
+    0.61
+   ],
+   "beat": "Shot 12"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ooyama_now",
+   "world_fn": "hit",
+   "keys": [
+    [
+     0.4,
+     "beach Pikachu"
+    ],
+    [
+     2.6,
+     "sweep"
+    ]
+   ],
+   "world": {
+    "img": "O5_Pikachu_EN_30thCelebration-043.png",
+    "worldn": "sun",
+    "h": [
+     1000,
+     1080
+    ],
+    "yaw": [
+     0.24,
+     -0.06
+    ],
+    "impact": [
+     0.2
+    ],
+    "glow": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "foot": [
+     "PIKACHU · 043/128 · 30TH CELEBRATION",
+     "ILLUS. KOUICHI OOYAMA · 2026"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "badges": [
+    {
+     "text": "NOW · 2026",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0.2,
+     "impact",
+     0.4
+    ]
+   ],
+   "dur": 4.09,
+   "vo": "",
+   "caption": "His Pikachu is chilling on the beach, with the attack Tropical Vibes.",
+   "caption_groups": [
+    [
+     "His Pikachu is chilling on the beach, with the attack Tropical Vibes.",
+     0.18,
+     3.37
+    ]
+   ],
+   "vo_window": [
+    0.18,
+    3.37
+   ],
+   "beat": "Shot 13"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_egawa_ch",
+   "world_fn": "chapter",
+   "keys": [
+    [
+     0.7,
+     "chapter 03"
+    ]
+   ],
+   "world": {
+    "num": "03",
+    "name": [
+     "AKIRA",
+     "EGAWA"
+    ],
+    "sub": "POKÉMON TCG · SINCE 2019",
+    "cut": "cut_egawa.png",
+    "ph": 1500,
+    "side": 1,
+    "worldn": "stars",
+    "top": 400,
+    "foot": [
+     "CHAPTER 03 · AKIRA EGAWA",
+     "POKÉMON TCG ILLUSTRATOR · SINCE 2019"
+    ]
+   },
+   "trans": "ink",
+   "xfade_in": 0.25,
+   "sfx": [
+    [
+     0.05,
+     "impact",
+     0.4
+    ]
+   ],
+   "dur": 2.09,
+   "vo": "Terakhir, AKIRA EGAWA. Debutnya tahun dua ribu sembilan belas, dengan Riolu.",
+   "caption": "Finally, AKIRA EGAWA.",
+   "caption_groups": [
+    [
+     "Finally, AKIRA EGAWA.",
+     0.18,
+     1.84
+    ]
+   ],
+   "vo_window": [
+    0.18,
+    1.84
+   ],
+   "beat": "Shot 14"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_egawa_riolu",
+   "world_fn": "hit",
+   "keys": [
+    [
+     0.4,
+     "Riolu"
+    ],
+    [
+     2.0,
+     "sweep"
+    ]
+   ],
+   "world": {
+    "img": "E1_Riolu_EN_UnifiedMinds-116.png",
+    "worldn": "bokeh",
+    "h": [
+     1000,
+     1080
+    ],
+    "yaw": [
+     -0.24,
+     0.05
+    ],
+    "impact": [
+     0.15
+    ],
+    "glow": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "foot": [
+     "RIOLU · 116/236 · UNIFIED MINDS",
+     "ILLUS. AKIRA EGAWA · 2019"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "badges": [
+    {
+     "text": "DEBUT · 2019",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0.15,
+     "impact",
+     0.4
+    ]
+   ],
+   "dur": 2.99,
+   "vo": "",
+   "caption": "She debuted in 2019, with Riolu.",
+   "caption_groups": [
+    [
+     "She debuted in 2019, with Riolu.",
+     0.25,
+     2.47
+    ]
+   ],
+   "vo_window": [
+    0.25,
+    2.47
+   ],
+   "beat": "Shot 15"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_egawa_tm",
+   "world_fn": "tm",
+   "keys": [
+    [
+     0.8,
+     "counter rolls"
+    ],
+    [
+     1.2,
+     "Mewtwo rushes past"
+    ],
+    [
+     3.2,
+     "judge stamp"
+    ]
+   ],
+   "world": {
+    "y0": 2019,
+    "y1": 2022,
+    "roll": [
+     0.1,
+     1.9
+    ],
+    "cards": [
+     [
+      "E2_MewtwoVUNION_JP_SP5-005-008_assembled.png",
+      1.1,
+      2021
+     ]
+    ],
+    "stamp_txt": "JUDGE · ILLUSTRATION CONTEST 2022",
+    "stamp_at": 2.2,
+    "foot": [
+     "AKIRA EGAWA",
+     "JUDGE · POKÉMON CARD GAME ILLUSTRATION CONTEST 2022"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.1,
+     "metal_whoosh",
+     0.35
+    ],
+    [
+     1.9,
+     "impact",
+     0.35
+    ],
+    [
+     2.2,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 4.06,
+   "vo": "Tiga tahun kemudian, dia sudah jadi juri kontes ilustrasi Pokémon.",
+   "caption": "Three years later, she was judging the Pokémon Illustration Contest.",
+   "caption_groups": [
+    [
+     "Three years later, she was judging the Pokémon Illustration Contest.",
+     0.18,
+     3.49
+    ]
+   ],
+   "vo_window": [
+    0.18,
+    3.49
+   ],
+   "beat": "Shot 16"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_egawa_eye",
+   "world_fn": "eye",
+   "keys": [
+    [
+     0.6,
+     "eye opening"
+    ],
+    [
+     1.4,
+     "eye open"
+    ],
+    [
+     3.4,
+     "full card"
+    ]
+   ],
+   "world": {
+    "open_at": [
+     0.2,
+     1.1
+    ],
+    "full_at": [
+     1.11,
+     1.91
+    ],
+    "foot": [
+     "MEGA DARKRAI ex · M5 114/081 SAR (JP)",
+     "ILLUS. AKIRA EGAWA · 2026"
+    ]
+   },
+   "trans": "ink",
+   "xfade_in": 0.3,
+   "badges": [
+    {
+     "text": "NOW · 2026",
+     "at": 1.8,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0.2,
+     "reveal",
+     0.35
+    ],
+    [
+     1.11,
+     "impact",
+     0.4
+    ]
+   ],
+   "dur": 4.76,
+   "vo": "Dan sekarang, Mega Darkrai ex-nya jadi salah satu kartu yang paling diomongin.",
+   "caption": "And now, her Mega Darkrai ex is one of the most talked-about cards.",
+   "caption_groups": [
+    [
+     "And now, her Mega Darkrai ex is one of the most talked-about cards.",
+     0.18,
+     4.04
+    ]
+   ],
+   "vo_window": [
+    0.18,
+    4.04
+   ],
+   "beat": "Shot 17"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_cta",
+   "world_fn": "deal",
+   "keys": [
+    [
+     0.3,
+     "cards dealt in"
+    ],
+    [
+     2.6,
+     "grid"
+    ]
+   ],
+   "world": {
+    "cards": [
+     "A1_Charizard_EN_BaseSet-004.png",
+     "A4_Blastoiseex_EN_151-200.png",
+     "A3_Squirtle_EN_151-170.png",
+     "o1_card.png",
+     "O2_MagikarpWailordGX_JP_SM9-099.png",
+     "E5_MegaDarkraiex_JP_M5-114.png"
+    ],
+    "order": [
+     0,
+     1,
+     2,
+     4,
+     3,
+     5
+    ],
+    "at0": 0.1,
+    "gap": 0.22,
+    "foot": [
+     "AT KARD AVENUE",
+     "ARITA · OOYAMA · EGAWA"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.2,
+   "badges": [
+    {
+     "text": "AT KARD AVENUE",
+     "at": 2.9,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0.1,
+     "metal_whoosh",
+     0.35
+    ],
+    [
+     0.32,
+     "impact",
+     0.3
+    ],
+    [
+     0.76,
+     "impact",
+     0.3
+    ]
+   ],
+   "dur": 5.58,
+   "vo": "Dari perancang game sampai juri kontes, siapa favoritmu? Cek kartu-kartu mereka di Kard Avenue.",
+   "caption": "From game designer to contest judge, who's your favorite? Find their cards at Kard Avenue.",
+   "caption_groups": [
+    [
+     "From game designer to contest judge, who's your favorite?",
+     0.18,
+     2.88
+    ],
+    [
+     "Find their cards at Kard Avenue.",
+     3.38,
+     4.96
+    ]
+   ],
+   "vo_window": [
+    0.18,
+    4.96
+   ],
+   "beat": "Shot 18"
+  },
+  {
+   "type": "end_card",
+   "img": "23_follow_us_cta.jpg",
+   "punch": 0.4,
+   "dur": 3.09,
+   "vo": "Follow Kard Avenue, dan download aplikasinya sekarang.",
+   "caption": "Follow Kard Avenue and download the app now.",
+   "caption_groups": [
+    [
+     "Follow Kard Avenue and download the app now.",
+     0.18,
+     2.61
+    ]
+   ],
+   "vo_window": [
+    0.18,
+    2.61
+   ],
+   "beat": "Shot 19"
+  }
+ ]
+}

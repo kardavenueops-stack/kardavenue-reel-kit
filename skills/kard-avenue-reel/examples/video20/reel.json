@@ -1,0 +1,1330 @@
+{
+ "assets_dir": "assets",
+ "sfx_dir": "sfx",
+ "logo": "07_kard_logo.png",
+ "caption_mode": "chunks",
+ "chunk_words": 4,
+ "highlight_words": [],
+ "forbidden_words": [
+  "TGA"
+ ],
+ "sfx_gain": 0.6,
+ "sfx_style": "soft",
+ "xfade": 0.22,
+ "stock_confirmed": true,
+ "ig_handle": "@kardavenue",
+ "open_decisions": [],
+ "bokeh": [
+  [
+   250,
+   250,
+   250
+  ],
+  [
+   150,
+   150,
+   150
+  ],
+  [
+   210,
+   210,
+   210
+  ]
+ ],
+ "highlight_sfx_once": true,
+ "camera": {
+  "punch": 0.03,
+  "punch_t": 0.5,
+  "breathe": 0.01,
+  "drift": 4,
+  "base": 1.02,
+  "grade": {
+   "sat": 1.1,
+   "contrast": 1.08
+  }
+ },
+ "badge_sfx": "shutter",
+ "cut_sfx": "swoosh",
+ "caption_style": "plain",
+ "caption_size": 50,
+ "bg_color": [
+  [
+   26,
+   26,
+   26
+  ],
+  [
+   10,
+   10,
+   10
+  ]
+ ],
+ "mono_ui": true,
+ "slam_tint": [
+  20,
+  20,
+  20
+ ],
+ "slam_color": [
+  250,
+  250,
+  250
+ ],
+ "leak_color": [
+  250,
+  250,
+  250
+ ],
+ "voiceover_offset": 0,
+ "max_len": 90,
+ "caption_shadow": "strong",
+ "title": "Video 20 — Debut vs Sekarang: Glow Up Ilustrator v2",
+ "voiceover": "vo_v2.wav",
+ "scenes": [
+  {
+   "type": "prerender",
+   "frames": "../w_hook1",
+   "world_fn": "hook1",
+   "keys": [
+    [
+     0.5,
+     "debut cards slam in (b/w)"
+    ],
+    [
+     1.15,
+     "VS hit"
+    ]
+   ],
+   "world": {
+    "vs": 1.05
+   },
+   "badges": [
+    {
+     "text": "THEIR FIRST CARD",
+     "at": 0.15
+    }
+   ],
+   "sfx": [
+    [
+     1.05,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 2.43,
+   "vo": "Kartu pertama… versus karya baru mereka! Ini glow up-nya ilustrator kartu Pokémon!!",
+   "caption": "Their first card… vs their newest work!",
+   "vo_window": [
+    0.2,
+    2.33
+   ],
+   "caption_groups": [
+    [
+     "Their first card… vs their newest work!",
+     0.2,
+     2.33
+    ]
+   ],
+   "beat": "Shot 1"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_hook2",
+   "world_fn": "hook2",
+   "keys": [
+    [
+     0.25,
+     "ink floods to NOW"
+    ],
+    [
+     1.9,
+     "fan of 8"
+    ]
+   ],
+   "world": {
+    "at": 0.12,
+    "fan": 1.0
+   },
+   "trans": "glitch",
+   "xfade_in": 0.18,
+   "badges": [
+    {
+     "text": "THEIR LATEST WORK",
+     "at": 0.2
+    }
+   ],
+   "sfx": [
+    [
+     0.12,
+     "metal_whoosh",
+     0.35
+    ]
+   ],
+   "dur": 2.58,
+   "vo": "",
+   "caption": "Pokémon card artists, glowed up!",
+   "vo_window": [
+    0.05,
+    2.3
+   ],
+   "caption_groups": [
+    [
+     "Pokémon card artists, glowed up!",
+     0.05,
+     2.3
+    ]
+   ],
+   "beat": "Shot 2"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_rend1",
+   "world_fn": "intro",
+   "keys": [
+    [
+     0.5,
+     "gallery card + chip"
+    ]
+   ],
+   "world": {
+    "img": "d1_arcanine.png",
+    "key": "a1",
+    "who": "REND",
+    "yr": "DEBUT · 2022",
+    "worldn": "gallery",
+    "move": "push",
+    "h": [
+     960,
+     1010
+    ],
+    "chip_at": 0.15,
+    "chip_xy": [
+     215,
+     1225
+    ],
+    "foot": [
+     "ARCANINE · SWSH304 PROMO",
+     "ILLUSTRATION CONTEST 2022 · GRAND PRIZE"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.22,
+   "badges": [
+    {
+     "text": "01 / 06 · REND",
+     "at": 0.1,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0.15,
+     "tap",
+     0.35
+    ]
+   ],
+   "dur": 1.29,
+   "vo": "Pertama ada REND! Juara kontes ilustrasi Pokémon dua ribu dua puluh dua, lewat Arcanine yang lagi menguap.",
+   "caption": "First up, REND!",
+   "vo_window": [
+    0.18,
+    1.2
+   ],
+   "caption_groups": [
+    [
+     "First up, REND!",
+     0.18,
+     1.2
+    ]
+   ],
+   "beat": "Shot 3"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_stamp",
+   "world_fn": "parallax",
+   "world": {
+    "card": "stamp"
+   },
+   "keys": [
+    [
+     0.5,
+     "super close-up: contest stamp"
+    ],
+    [
+     2.4,
+     "stamp lifts off the card"
+    ]
+   ],
+   "trans": "zoom",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.1,
+     "metal_whoosh",
+     0.3
+    ],
+    [
+     1.2,
+     "reveal",
+     0.3
+    ]
+   ],
+   "dur": 2.71,
+   "vo": "",
+   "caption": "Winner of the 2022 Pokémon Illustration Contest,",
+   "vo_window": [
+    0.11,
+    2.61
+   ],
+   "caption_groups": [
+    [
+     "Winner of the 2022 Pokémon Illustration Contest,",
+     0.11,
+     2.61
+    ]
+   ],
+   "beat": "Shot 4"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_rend2",
+   "world_fn": "macro",
+   "keys": [
+    [
+     0.8,
+     "close-up: the yawn"
+    ]
+   ],
+   "world": {
+    "img": "arc_art_up.png",
+    "worldn": "noir",
+    "fx": [
+     0.62,
+     0.67
+    ],
+    "fy": [
+     0.485,
+     0.475
+    ],
+    "h": [
+     2000,
+     2200
+    ],
+    "yaw": [
+     0.06,
+     -0.04
+    ],
+    "focus": 1.4,
+    "foot": [
+     "ARCANINE · ILLUS. REND",
+     "A YAWN ON A SUNNY DAY"
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "dur": 1.573,
+   "vo": "",
+   "caption": "with a yawning Arcanine.",
+   "vo_window": [
+    0.05,
+    1.45
+   ],
+   "caption_groups": [
+    [
+     "with a yawning Arcanine.",
+     0.05,
+     1.45
+    ]
+   ],
+   "beat": "Shot 5"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_lucario",
+   "world_fn": "parallax",
+   "world": {
+    "card": "n1_lucario"
+   },
+   "keys": [
+    [
+     0.4,
+     "parallax: face"
+    ],
+    [
+     3.0,
+     "pull back"
+    ],
+    [
+     4.5,
+     "full card"
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0,
+     "metal_whoosh",
+     0.35
+    ]
+   ],
+   "dur": 4.845,
+   "vo": "Sekarang, dia gambar bintang utama Aura Seeker: Mega Lucario Z ex!!",
+   "caption": "Now: Aura Seeker's headliner, Mega Lucario Z ex.",
+   "vo_window": [
+    0.18,
+    4.62
+   ],
+   "caption_groups": [
+    [
+     "Now: Aura Seeker's headliner, Mega Lucario Z ex.",
+     0.18,
+     4.62
+    ]
+   ],
+   "beat": "Shot 6"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_hara1",
+   "world_fn": "hara",
+   "keys": [
+    [
+     0.5,
+     "cut-out rises"
+    ],
+    [
+     2.0,
+     "push"
+    ]
+   ],
+   "world": {
+    "foot": [
+     "TETSUO HARA",
+     "FIST OF THE NORTH STAR · SINCE 1983"
+    ]
+   },
+   "trans": "ink",
+   "xfade_in": 0.3,
+   "badges": [
+    {
+     "text": "02 / 06 · TETSUO HARA",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0.05,
+     "impact",
+     0.35
+    ]
+   ],
+   "dur": 2.715,
+   "vo": "Tetsuo Hara, komikus Fist of the North Star.",
+   "caption": "Tetsuo Hara, the Fist of the North Star manga artist.",
+   "vo_window": [
+    0.18,
+    2.59
+   ],
+   "caption_groups": [
+    [
+     "Tetsuo Hara, the Fist of the North Star manga artist.",
+     0.18,
+     2.59
+    ]
+   ],
+   "beat": "Shot 7"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_hara2",
+   "world_fn": "hit",
+   "keys": [
+    [
+     0.3,
+     "colour slam"
+    ],
+    [
+     2.0,
+     "rapid-punch hits"
+    ]
+   ],
+   "world": {
+    "img": "d2_palafin.png",
+    "worldn": "manga",
+    "impact": [
+     1.55,
+     1.8,
+     2.05,
+     2.3
+    ],
+    "lines_at": 1.5,
+    "h": [
+     1000,
+     1160
+    ],
+    "yaw": [
+     0.3,
+     -0.08
+    ],
+    "glow": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "foot": [
+     "PALAFIN ex · 151/131 SIR",
+     "PRISMATIC EVOLUTIONS · ILLUS. TETSUO HARA"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     1.55,
+     "impact",
+     0.35
+    ],
+    [
+     2.05,
+     "impact",
+     0.3
+    ]
+   ],
+   "dur": 3.959,
+   "vo": "Debutnya Palafin ex yang menghajar pakai pukulan beruntun ala Kenshiro.",
+   "caption": "His debut: Palafin ex, throwing Kenshiro-style rapid punches.",
+   "vo_window": [
+    0.18,
+    3.84
+   ],
+   "caption_groups": [
+    [
+     "His debut: Palafin ex, throwing Kenshiro-style rapid punches.",
+     0.18,
+     3.84
+    ]
+   ],
+   "beat": "Shot 8"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_crasher",
+   "world_fn": "parallax",
+   "world": {
+    "card": "n2_crasher"
+   },
+   "keys": [
+    [
+     0.4,
+     "parallax: Crasher Wake"
+    ],
+    [
+     2.2,
+     "full card"
+    ]
+   ],
+   "trans": "ink",
+   "xfade_in": 0.25,
+   "sfx": [
+    [
+     0.05,
+     "fire",
+     0.35
+    ]
+   ],
+   "dur": 2.487,
+   "vo": "Sekarang, giliran Crasher Wake yang membara.",
+   "caption": "Now it's Crasher Wake's turn to burn.",
+   "vo_window": [
+    0.18,
+    2.27
+   ],
+   "caption_groups": [
+    [
+     "Now it's Crasher Wake's turn to burn.",
+     0.18,
+     2.27
+    ]
+   ],
+   "beat": "Shot 9"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_gossan1",
+   "world_fn": "intro",
+   "keys": [
+    [
+     0.7,
+     "noir rain + chip"
+    ]
+   ],
+   "world": {
+    "img": "d3_crobat.png",
+    "key": "a3",
+    "who": "GOSSAN",
+    "yr": "DEBUT · 2021",
+    "worldn": "noir",
+    "move": "rise",
+    "bwc": true,
+    "bwc_to": 9,
+    "chip_xy": [
+     230,
+     1225
+    ],
+    "foot": [
+     "GOSSAN",
+     "FIRST CARDS · VMAX CLIMAX · 2021"
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "badges": [
+    {
+     "text": "03 / 06 · GOSSAN",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0.35,
+     "tap",
+     0.35
+    ]
+   ],
+   "dur": 2.581,
+   "vo": "GOSSAN debut tahun dua ribu dua puluh satu, dan salah satu kartu pertamanya langsung Character Super Rare: Crobat V.",
+   "caption": "GOSSAN debuted in 2021,",
+   "vo_window": [
+    0.18,
+    2.48
+   ],
+   "caption_groups": [
+    [
+     "GOSSAN debuted in 2021,",
+     0.18,
+     2.48
+    ]
+   ],
+   "beat": "Shot 10"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_gossan2",
+   "world_fn": "intro",
+   "keys": [
+    [
+     0.4,
+     "colour"
+    ],
+    [
+     2.4,
+     "drift"
+    ]
+   ],
+   "world": {
+    "img": "d3_crobat.png",
+    "key": "a3",
+    "who": null,
+    "yr": "CSR · 243/184",
+    "worldn": "arena",
+    "move": "drift",
+    "chip_at": 99,
+    "foot": [
+     "CROBAT V · CHARACTER SUPER RARE",
+     "VMAX CLIMAX (JP) · EN: TRAINER GALLERY TG20"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "dur": 3.448,
+   "vo": "",
+   "caption": "and one of their first cards was a Character Super Rare: Crobat V.",
+   "vo_window": [
+    0.05,
+    3.32
+   ],
+   "caption_groups": [
+    [
+     "and one of their first cards was a Character Super Rare: Crobat V.",
+     0.05,
+     3.32
+    ]
+   ],
+   "beat": "Shot 11"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_gossan3",
+   "world_fn": "hit",
+   "keys": [
+    [
+     0.35,
+     "Hawlucha dives in"
+    ],
+    [
+     1.4,
+     "sweep"
+    ]
+   ],
+   "world": {
+    "img": "n3_hawlucha.png",
+    "worldn": "ring",
+    "drop": true,
+    "impact": [
+     0.28
+    ],
+    "lines_at": 0.25,
+    "h": [
+     1040,
+     1120
+    ],
+    "yaw": [
+     -0.22,
+     0.05
+    ],
+    "glow": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "foot": [
+     "HAWLUCHA · 086/078 AR",
+     "AURA SEEKER (JP) · ILLUS. GOSSAN"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.2,
+   "badges": [
+    {
+     "text": "NOW · AURA SEEKER (JP)",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0.28,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 2.589,
+   "vo": "Sekarang, Hawlucha si pegulat siap terbang.",
+   "caption": "Now, Hawlucha the wrestler takes flight.",
+   "vo_window": [
+    0.18,
+    2.37
+   ],
+   "caption_groups": [
+    [
+     "Now, Hawlucha the wrestler takes flight.",
+     0.18,
+     2.37
+    ]
+   ],
+   "beat": "Shot 12"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_nuri1",
+   "world_fn": "intro",
+   "keys": [
+    [
+     0.7,
+     "studio + chip"
+    ]
+   ],
+   "world": {
+    "img": "d4_escavalier.png",
+    "key": "a4",
+    "who": "NURIKABE",
+    "yr": "DEBUT · 2022",
+    "worldn": "studio",
+    "move": "swing",
+    "chip_xy": [
+     860,
+     1225
+    ],
+    "chip_tilt": 5,
+    "foot": [
+     "ESCAVALIER · 101/172",
+     "BRILLIANT STARS · 2022"
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "badges": [
+    {
+     "text": "04 / 06 · NURIKABE",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0.35,
+     "tap",
+     0.35
+    ]
+   ],
+   "dur": 3.5,
+   "vo": "Nurikabe mulai dari Escavalier, si ksatria berbaju besi.",
+   "caption": "Nurikabe started with Escavalier, the armored knight.",
+   "vo_window": [
+    0.18,
+    3.38
+   ],
+   "caption_groups": [
+    [
+     "Nurikabe started with Escavalier, the armored knight.",
+     0.18,
+     3.38
+    ]
+   ],
+   "beat": "Shot 13"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_nuri_now",
+   "world_fn": "hit",
+   "keys": [
+    [
+     0.4,
+     "Blastoise on the beach"
+    ],
+    [
+     2.0,
+     "sweep"
+    ]
+   ],
+   "world": {
+    "img": "n4_blastoise.png",
+    "worldn": "sun",
+    "h": [
+     1000,
+     1080
+    ],
+    "yaw": [
+     0.24,
+     -0.06
+    ],
+    "glow": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "foot": [
+     "NOW · BLASTOISE · 081/078 AR",
+     "AURA SEEKER (JP) · ILLUS. NURIKABE"
+    ]
+   },
+   "trans": "page",
+   "xfade_in": 0.3,
+   "badges": [
+    {
+     "text": "NOW · AURA SEEKER (JP)",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     "swoosh",
+     0.3
+    ]
+   ],
+   "dur": 2.733,
+   "vo": "Sekarang? Blastoise yang lagi santai berjemur di pantai.",
+   "caption": "Now? Blastoise, sunbathing on the beach.",
+   "vo_window": [
+    0.18,
+    2.61
+   ],
+   "caption_groups": [
+    [
+     "Now? Blastoise, sunbathing on the beach.",
+     0.18,
+     2.61
+    ]
+   ],
+   "beat": "Shot 14"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_nuri2",
+   "world_fn": "pair",
+   "keys": [
+    [
+     0.3,
+     "battlefield"
+    ],
+    [
+     1.2,
+     "vacation"
+    ]
+   ],
+   "world": {
+    "b_at": 0.55,
+    "foot": [
+     "ESCAVALIER → BLASTOISE",
+     "NURIKABE · 2022 → 2026"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.55,
+     "tap",
+     0.35
+    ]
+   ],
+   "dur": 1.646,
+   "vo": "Dari medan perang, ke liburan.",
+   "caption": "From battlefield to vacation.",
+   "vo_window": [
+    0.18,
+    1.43
+   ],
+   "caption_groups": [
+    [
+     "From battlefield to vacation.",
+     0.18,
+     1.43
+    ]
+   ],
+   "beat": "Shot 15"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_mashu1",
+   "world_fn": "intro",
+   "keys": [
+    [
+     0.8,
+     "paper + chip"
+    ]
+   ],
+   "world": {
+    "img": "d5_galvantula.png",
+    "key": "a5",
+    "who": "mashu",
+    "yr": "DEBUT · 2024",
+    "worldn": "paper",
+    "move": "drift",
+    "bwc": true,
+    "bwc_to": 2.9,
+    "chip_xy": [
+     230,
+     1225
+    ],
+    "foot": [
+     "MASHU",
+     "ART LECTURER · KYOTO UNIVERSITY OF THE ARTS"
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "badges": [
+    {
+     "text": "05 / 06 · mashu",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0.35,
+     "tap",
+     0.35
+    ]
+   ],
+   "dur": 3.094,
+   "vo": "Lalu ada mashu, yang juga mengajar di kampus seni di Kyoto, debut lewat Galvantula.",
+   "caption": "Then there's mashu, who also teaches at an art university in Kyoto,",
+   "vo_window": [
+    0.18,
+    2.99
+   ],
+   "caption_groups": [
+    [
+     "Then there's mashu, who also teaches at an art university in Kyoto,",
+     0.18,
+     2.99
+    ]
+   ],
+   "beat": "Shot 16"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_mashu2",
+   "world_fn": "hit",
+   "keys": [
+    [
+     0.4,
+     "Galvantula pops"
+    ]
+   ],
+   "world": {
+    "img": "d5_galvantula.png",
+    "worldn": "bokeh",
+    "impact": [
+     0.1
+    ],
+    "h": [
+     1000,
+     1100
+    ],
+    "yaw": [
+     0.26,
+     -0.04
+    ],
+    "glow": [
+     0.18,
+     0.18,
+     0.18
+    ],
+    "foot": [
+     "GALVANTULA · 002/064",
+     "SHROUDED FABLE · 2024"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "tap",
+     0.35
+    ]
+   ],
+   "dur": 1.592,
+   "vo": "",
+   "caption": "debuted with Galvantula.",
+   "vo_window": [
+    0.05,
+    1.47
+   ],
+   "caption_groups": [
+    [
+     "debuted with Galvantula.",
+     0.05,
+     1.47
+    ]
+   ],
+   "beat": "Shot 17"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_mashu_now",
+   "world_fn": "hit",
+   "keys": [
+    [
+     0.4,
+     "Hatterene in the forest"
+    ],
+    [
+     2.2,
+     "sweep"
+    ]
+   ],
+   "world": {
+    "img": "n5_hatterene.png",
+    "worldn": "forest",
+    "h": [
+     1020,
+     1090
+    ],
+    "yaw": [
+     -0.26,
+     0.05
+    ],
+    "glow": [
+     0.2,
+     0.2,
+     0.2
+    ],
+    "foot": [
+     "NOW · HATTERENE · 084/078 AR",
+     "AURA SEEKER (JP) · ILLUS. MASHU"
+    ]
+   },
+   "trans": "focus",
+   "xfade_in": 0.3,
+   "badges": [
+    {
+     "text": "NOW · AURA SEEKER (JP)",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0,
+     "reveal",
+     0.3
+    ]
+   ],
+   "dur": 3.209,
+   "vo": "Sekarang, Hatterene tersenyum misterius di hutan fantasi.",
+   "caption": "Now, Hatterene smiles mysteriously in a fantasy forest.",
+   "vo_window": [
+    0.18,
+    2.99
+   ],
+   "caption_groups": [
+    [
+     "Now, Hatterene smiles mysteriously in a fantasy forest.",
+     0.18,
+     2.99
+    ]
+   ],
+   "beat": "Shot 18"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_maeya1",
+   "world_fn": "intro",
+   "keys": [
+    [
+     0.7,
+     "stars + chip"
+    ]
+   ],
+   "world": {
+    "img": "d6_deerling.png",
+    "key": "a6",
+    "who": "SUSUMU MAEYA",
+    "yr": "DEBUT · 2024",
+    "worldn": "stars",
+    "move": "rise",
+    "chip_xy": [
+     860,
+     1225
+    ],
+    "chip_tilt": 5,
+    "foot": [
+     "DEERLING · 165/162 IR",
+     "TEMPORAL FORCES · 2024"
+    ]
+   },
+   "trans": "ink",
+   "xfade_in": 0.3,
+   "badges": [
+    {
+     "text": "06 / 06 · SUSUMU MAEYA",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0.35,
+     "tap",
+     0.35
+    ]
+   ],
+   "dur": 3.921,
+   "vo": "Dan terakhir, Susumu Maeya debut lewat Deerling di hutan penuh warna.",
+   "caption": "And finally, Susumu Maeya debuted with Deerling in a colorful forest.",
+   "vo_window": [
+    0.18,
+    3.8
+   ],
+   "caption_groups": [
+    [
+     "And finally, Susumu Maeya debuted with Deerling in a colorful forest.",
+     0.18,
+     3.8
+    ]
+   ],
+   "beat": "Shot 19"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_maeya2",
+   "world_fn": "join",
+   "keys": [
+    [
+     0.4,
+     "Greninja slams"
+    ],
+    [
+     2.3,
+     "three cards join"
+    ],
+    [
+     4.6,
+     "panorama pan"
+    ]
+   ],
+   "world": {
+    "hero_at": 0.25,
+    "join_at": 1.3,
+    "pan_at": 3.3,
+    "mode": "slide",
+    "worldn": "water",
+    "names": [
+     "FROAKIE",
+     "FROGADIER",
+     "MEGA GRENINJA ex"
+    ],
+    "foot": [
+     "FROAKIE · FROGADIER · MEGA GRENINJA ex",
+     "CHAOS RISING · ONE CONNECTED SCENE"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.2,
+   "badges": [
+    {
+     "text": "NOW · CHAOS RISING",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0.25,
+     "impact",
+     0.4
+    ],
+    [
+     1.3,
+     "swoosh",
+     0.35
+    ],
+    [
+     2.0,
+     "tap",
+     0.3
+    ]
+   ],
+   "dur": 5.489,
+   "vo": "Sekarang, Mega Greninja ex-nya nyambung sama Froakie dan Frogadier, jadi satu lukisan laut.",
+   "caption": "Now, Mega Greninja ex links with Froakie and Frogadier into one ocean scene.",
+   "vo_window": [
+    0.18,
+    5.27
+   ],
+   "caption_groups": [
+    [
+     "Now, Mega Greninja ex links with Froakie and Frogadier into one ocean scene.",
+     0.18,
+     5.27
+    ]
+   ],
+   "beat": "Shot 20"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_cta",
+   "world_fn": "deal",
+   "keys": [
+    [
+     0.3,
+     "cards dealt in"
+    ],
+    [
+     2.6,
+     "sweep across"
+    ]
+   ],
+   "world": {
+    "cards": [
+     "g1.png",
+     "g2.png",
+     "g3.png",
+     "g4.png",
+     "g5.png",
+     "g6.png"
+    ],
+    "order": [
+     0,
+     1,
+     2,
+     4,
+     3,
+     5
+    ],
+    "at0": 0.1,
+    "gap": 0.22,
+    "foot": [
+     "JP PRINTS · PRE-ORDER AT KARD AVENUE",
+     "ARCANINE · PALAFIN · CROBAT · FROAKIE · GRENINJA · FROGADIER"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.2,
+   "badges": [
+    {
+     "text": "AT KARD AVENUE",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "sfx": [
+    [
+     0.1,
+     "metal_whoosh",
+     0.35
+    ],
+    [
+     0.32,
+     "impact",
+     0.3
+    ],
+    [
+     0.76,
+     "impact",
+     0.3
+    ]
+   ],
+   "dur": 4.094,
+   "vo": "Kenalan sama artis di balik pull favoritmu. Cek koleksinya di Kard Avenue.",
+   "caption": "Meet the artists behind your favorite pulls. Find them at Kard Avenue.",
+   "vo_window": [
+    0.18,
+    4.07
+   ],
+   "caption_groups": [
+    [
+     "Meet the artists behind your favorite pulls.",
+     0.18,
+     2.31
+    ],
+    [
+     "Find them at Kard Avenue.",
+     2.46,
+     4.07
+    ]
+   ],
+   "beat": "Shot 21"
+  },
+  {
+   "type": "end_card",
+   "img": "23_follow_us_cta.jpg",
+   "punch": 0.4,
+   "dur": 3.655,
+   "vo": "Follow Kard Avenue, dan download aplikasinya sekarang.",
+   "caption": "Follow Kard Avenue and download the app now.",
+   "vo_window": [
+    0.18,
+    2.92
+   ],
+   "caption_groups": [
+    [
+     "Follow Kard Avenue and download the app now.",
+     0.18,
+     2.92
+    ]
+   ],
+   "beat": "Shot 22"
+  }
+ ]
+}

@@ -669,3 +669,42 @@ ffmpeg ... concat p1+p2, amix eng.wav + clip_audio.wav, 12 Mbps H.264
 python3 kard_reel.py reel.json page <dir>     # editor page files
 ```
 To fix one shot, re-render only that time range with `clip` and splice it in.
+
+## 23. Video 20 "Glow Up" + Debut vs Now Vol. 1 (kit v3.9.3, engine v3.9.2), 2 Dec 2026
+
+Engine core unchanged. Full notes: `references/kard-reel-v3.9.3-notes.md`.
+
+### World modules (import chain)
+`worlds.py` ← `op16_worlds.py` ← `examples/video20/glow_worlds.py` ← `examples/dvn1/dvn_worlds.py`. Copy the whole chain into `work/`, then build the next video's `*_worlds.py` on top. Render with `WORLDS=<module>.py python3 tools/keys.py 0 2` (+ `1 2`) for stills, and `tools/render_parts.py 0 2 500` (+ `1 2 500`) for the full frames.
+
+### Reusable scenes
+- **Glow Up (Video 20):** `hook1`/`hook2` (debut grid → VS → ink flood → NOW fan), `intro` (+ chip, `bwc` colour-on-word), `macro`, `pair`, `join` (connecting art panorama), `hara` (full-body cut-out), `hit`. Worlds: `bokeh`, `stars`, `paper`, `forest`, `water`, `ring`, `sun`, `halftone`.
+- **Debut vs Now:**
+  - Hooks: `trio` (3 artist panels), `tease` (redacted box + "?").
+  - Per artist: `chapter` (outlined number + cut-out), `year` (year slam), `tm` (time machine odometer + cards rushing past + optional stamp), `split` (diagonal THEN/NOW; `bot=None` = "?").
+  - Specials: `design` (blueprint), `pixel` (8-bit photo), `dex` (retro scanner: scan → lock → glitch in the pause → doodle lifts → real photo), `eye` (eye opens on the card).
+  - Worlds: `tunnel`, `crt`, `blue`, `pmanga`.
+- **`pl.py`:** clean parallax (inpainted shadow plate, text lock, small shift).
+
+### Rules
+1. **Facts:** re-verify every claim with 2+ sources before stills, and check reprints when picking a "now" card. Flag mislabelled Kard Avenue listings.
+2. **Cards:** never stretched, recoloured or cropped when shown as cards; JP prints captioned "(JP)". B/w art crops only as background texture (`pmanga`: "more relatable" than abstract screentone).
+3. **People:**
+   - Trace on a green check. Remove furniture and background art; props they hold stay.
+   - Small photos → `upscale_edsr.py` first.
+   - Never fade a person out; use a black gradient from the bottom instead.
+4. **Parallax:** only 1–2 cards with a clean trace (include aura/tendrils). Remove parallax from everything else. Cut a scene that looks weird rather than patch it.
+5. **IP:** no drawn Pokédex, characters or logos. Effects use original UI (green CRT scanner).
+6. **VO length:**
+   - Below target → `vo_pad.py`: about 1.0 s at chapter changes, 1.3 s at the debut→now turn, 0.8 s on reveal pauses, 0.6 s on a one-word question, 0.5 s after names. Tell the user where.
+   - Map cues with `tl.mp()` from the `.tmap.json`.
+7. **Covers:**
+   - One-line headline.
+   - Full-screen card at about 30 % blur under a black gradient.
+   - Artists as big as the cards.
+   - One full-body cut-out kept solid.
+   - 3 cards, hero big and centred.
+   - Glow only on the cards behind.
+   - Tight, centred-high spacing.
+8. **Usage:** about 20 % of weekly usage per reel. Reuse the series module, take all assets + VO at once, run one batched stills round, and keep one heavy effect per video.
+
