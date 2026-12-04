@@ -150,7 +150,7 @@ The workspace cannot download from TCGplayer, TCG Collector, X or Google Images.
 
 ## 3. Build → check-in 2
 
-1. Start from `examples/op16/` (engine rule, playbook §22): copy `op16_worlds.py` next to `worlds.py`, build the config with `prerender` world scenes (`build_cfg6.py` pattern, timeline from the real VO), and point `assets_dir` and `sfx_dir` at the right folders. Use editorial `macro3d` scenes (copied from `example_editorial_arita.json`) for article and card-text beats; other engine scene types from the playbook §11 table are for the end card and special beats only.
+1. Start from `examples/op16/` (engine rule, playbook §22) — for anime-clip story reels start from `examples/op16_reel2/` (playbook §24) — copy the newest `op16_worlds.py` (`examples/op16_reel2/`) next to `worlds.py`, build the config with `prerender` world scenes (`build_cfg6.py` pattern, timeline from the real VO), and point `assets_dir` and `sfx_dir` at the right folders. Use editorial `macro3d` scenes (copied from `example_editorial_arita.json`) for article and card-text beats; other engine scene types from the playbook §11 table are for the end card and special beats only.
 2. `python3 kard_reel.py reel.json check` must print **OK**. Fix captions or durations until it does; never skip it.
 3. `python3 kard_reel.py reel.json stills stills.png`. The sheet shows each scene's **key moments** (reveal, zoom, highlight…), labelled. Look at it yourself, then send it to the user. **Stop for approval.** Collect all feedback in one batch.
 
