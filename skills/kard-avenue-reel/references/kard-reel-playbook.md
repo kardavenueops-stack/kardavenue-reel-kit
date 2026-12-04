@@ -799,3 +799,8 @@ Helpers: `put_stamp` (solid worn rubber stamp, `overlay=` for see-through), `mhi
 **Sounds (`sfx/`, 48 kHz stereo WAV, from the user's "More Sound Effects" pack)**
 `whoosh2` (metal whoosh), `bonecrack`, `flash` (camera flash — every stamp), `ding`, `glitch` (cuts into clips),
 `gdclick`, `pop`, `rizz` (villain grin), `uiclick` (label pops), `switch` (counter ticks).
+
+### Decisions (4 Dec 2026)
+- **Length:** the general default is now **60–75 s** (matches recent approved reels); anime-clip reels aim for 65–70 s within it. Script about 175–215 VO words. The engine `check` accepts 45–75 s so older reference configs still pass; `max_len` raises the limit for one video.
+- **Flashes:** the `burst` transition and `mhit` manga impact frames are exempt from the one-white-flash rule; `flash.wav` on stamps is a sound only. The limit still applies to full-screen white-outs elsewhere.
+- **Pace:** anime inserts may run 3–5 s; card/world shots keep "longest about 4 s".

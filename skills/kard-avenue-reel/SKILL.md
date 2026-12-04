@@ -1,11 +1,11 @@
 ---
 name: kard-avenue-reel
-description: Make a Kard Avenue card-story Instagram Reel (Bahasa voiceover, English captions, 45-60s) from card images using the Kard Avenue reel engine and playbook.
+description: Make a Kard Avenue card-story Instagram Reel (Bahasa voiceover, English captions, 60-75s) from card images using the Kard Avenue reel engine and playbook.
 ---
 
 # Kard Avenue Reel
 
-Produces a 9:16, 45–60s card-story Reel for Kard Avenue in the thefinecard style. A config-driven engine renders it, so a new video means writing one JSON config, not code.
+Produces a 9:16, 60–75s card-story Reel for Kard Avenue in the thefinecard style. A config-driven engine renders it, so a new video means writing one JSON config, not code.
 
 ## Engine rule (read first)
 
@@ -22,7 +22,7 @@ Approved by the boss on OP-16 Reel 2 "Es Lawan Magma" (4 Dec 2026): every simila
 - **When:** story/lore reels about a franchise with animation — One Piece → the One Piece anime; Pokémon → the Pokémon anime; Riftbound → League of Legends animation / Arcane. The user supplies the episode files (mp4); never download from streaming or piracy sites, ask for the files. Find the moments yourself with timestamped contact sheets (`ffmpeg … fps=1/8 … tile`), then zoom in at 1–2 fps.
 - **Story:** only 2–3 moments per reel (one linear story, simple for non-fans); split big lore into a series. A relatable framing works well (Reel 2 told a succession fight as an office promotion: candidates, "interview", HIRED / RESIGNED stamps). Every fact checked; wording never overstates.
 - **Product beats = collectible angle, never gameplay:** no card effects, cost/power, DON!! etc. Talk rarity, Manga Rare / alt-art design, "first set with…", Japanese prints in stock. Avoid obvious lines like "hard to pull from a box".
-- **Mix:** anime inserts of 3–5 s for story beats, v3.9 card worlds between them; cards still close the reel (collectible beats, big-battle lineup, end card). Length about 65–70 s (`"max_len": 75`); VO pauses tightened, voice never sped up.
+- **Mix:** anime inserts of 3–5 s for story beats, v3.9 card worlds between them; cards still close the reel (collectible beats, big-battle lineup, end card). Length about 65–70 s (within the 60–75 s default); VO pauses tightened, voice never sped up. Anime inserts may run 3–5 s; card/world shots keep "longest about 4 s".
 - **Anime clips (world `clipfs`):**
   - Full screen, cropped around the subject (`fx`/`fy`), slow push (≤1.08), only a light black gradient top and bottom. **No letterbox or cinema bars.**
   - Two or more subjects in one clip → top/bottom split screen, each half framed on its own subject: `split=[{cx, cy, h}, {cx, cy, h}]`. Subject too wide for 9:16 → `band=.62` (tall band over a blurred, dimmed fill of the same shot). Two framings in one shot: `fxs=[fx_first, fx_second, switch_frame]`.
@@ -107,7 +107,7 @@ If none of these is available, ask the user to attach the skill zip.
 - Also `payoff` (ring then fan of 3 cards), `battle` (arcade card battle) and the Video 19 story worlds `hook`, `war`, `escape`, `stand`, `legacy`.
 - Helper `mhit(c, t, at)`: manga impact frames (2 inverted b/w frames, 2 white frames, decaying shake), callable from any world.
 
-Patterns now also include **Rivalry Lore** (one story per reel, §19). Use the `card_wall` / moving `crowd` look at most once per video. `"max_len": 75` allows a longer cut when the user asks for one.
+Patterns now also include **Rivalry Lore** (one story per reel, §19). Use the `card_wall` / moving `crowd` look at most once per video. The default length is 60–75 s; `"max_len"` raises the limit for one video when the user asks for a longer cut.
 
 **The playbook always wins.** Old script docs (`claude/video-NN-*.md`) are content records only (facts, lines, asset lists). Voice, register ("kamu"), format, layout and workflow always come from the playbook, even where an old doc says otherwise (e.g. Video 01's "Zandhira" voice and "lo"). If this SKILL.md and the playbook differ, follow the playbook.
 
@@ -141,7 +141,7 @@ The workspace cannot download from TCGplayer, TCG Collector, X or Google Images.
 
 - Verify every fact with web search and keep the sources. Drop anything unconfirmed. Use exact numbers, and put "as of [date]" on PSA data.
 - Follow the structure: Hook → Origin → Detail → Twist → Artist → Proof → Payoff (soft call to action) → End card (FOLLOW US! call to action: follow Kard Avenue + download the app).
-- Voiceover in Bahasa, **"kamu"** register (never "lo"), calm storyteller, 135–170 words for 45–60s. Captions are an English translation, at most 3 lines, with no orphan last word.
+- Voiceover in Bahasa, **"kamu"** register (never "lo"), calm storyteller, about 175–215 words for 60–75 s. Captions are an English translation, at most 3 lines, with no orphan last word.
 - Never mention TGA.
 - **Stock:** the payoff line says the product is in stock at Kard Avenue. Only write it after the user confirms the product is in stock for this video (ask in the intake reply if they didn't say). Then set `"stock_confirmed": true`; `check` fails without it. If it isn't in stock, drop the stock line and the `cta_product` scene.
 - Post caption: set `"ig_handle"` in the config (the user gives it once; until then `check` warns). Pick hashtags by game from playbook §9.
@@ -167,7 +167,7 @@ The workspace cannot download from TCGplayer, TCG Collector, X or Google Images.
 
 - **Wait for the user's file.** They make it in whatever tool they like (Gemini TTS, CapCut, ElevenLabs, a human recording…). Don't generate a voiceover yourself unless the user explicitly asks; if they do, use whatever voice tool is connected and say which voice you picked.
 - *Optional:* the user may have a "Kard Avenue Narrator" voice clone as one source of the MP3. Mention it only if they ask about voice options.
-- With the MP3: copy it into the assets folder, find where each line starts (pauses via `ffmpeg -i vo.mp3 -af silencedetect=n=-35dB:d=0.35 -f null -`, or a transcription tool if connected), set each scene's `dur` to the voice timing (stay within 45–60s; if the voice runs long, cut script, never speed up the voice), set `"voiceover"` to the file, set `"caption_mode": "chunks"`, re-run `check`, then render again.
+- With the MP3: copy it into the assets folder, find where each line starts (pauses via `ffmpeg -i vo.mp3 -af silencedetect=n=-35dB:d=0.35 -f null -`, or a transcription tool if connected), set each scene's `dur` to the voice timing (stay within 60–75 s; if the voice runs long, cut script, never speed up the voice), set `"voiceover"` to the file, set `"caption_mode": "chunks"`, re-run `check`, then render again.
 
 ## 6. Deliver
 
@@ -191,7 +191,7 @@ The MP4, the cover, the editor page (link or zip), the script doc and the post c
 - **Highlights (v3.9):** coloured print → `style: 'lift'` with a mask traced by `tools/trace_mask.py`; highlight words in VO order (`silencedetect -32dB d=.08` for phrase gaps). `spot` sizes are pixels, never fractions.
 - **2-CPU workspace:** render `prerender` frames in two halves (`miss[part::2]`, or `python3 worlds.py NAME OUTDIR t1 t2 …`), each pass in the foreground and under 10 minutes; background jobs are killed when the reply ends. Put every preview and render on the editor page artifact.
 - **Anime clips (`clipfull`, playbook §22):** extract at native res, 30 fps, into `clip2fr/<name>/`; `fh0=1150` (never back to 1560, it over-crops); `fx` keeps the subject in frame; `push` at most (1.0, 1.05); `subs=True` only for clips with burned-in subtitles. Clips are 1–3 s inserts that strengthen a VO line — cards stay the focus. Mix clip audio low under the VO (rms ≈ 0.03, `build_audio.py`; amix with normalize=0 + alimiter). Never introduce a clip with lines like "dan ini ceritanya".
-- **Pace (Reel 1 "too slow" feedback):** tighten VO pauses instead of speeding up the voice (`tighten5.py`: 0.32 s between lines, 0.22 s inside lines, 0.42 s after the hook, 0.62 s only for an emotional beat). Shots 1–2 s, longest about 4 s; split long lines at their inner pause into two shots. Cut on hits: whip/glitch/zoom transitions 0.15–0.35 s, impact frames + SFX on key words. Two neighbouring shots never use the same world/style.
+- **Pace (Reel 1 "too slow" feedback):** tighten VO pauses instead of speeding up the voice (`tighten5.py`: 0.32 s between lines, 0.22 s inside lines, 0.42 s after the hook, 0.62 s only for an emotional beat). Shots 1–2 s, longest about 4 s (anime inserts in the anime-clip format may run 3–5 s); split long lines at their inner pause into two shots. Cut on hits: whip/glitch/zoom transitions 0.15–0.35 s, impact frames + SFX on key words. Two neighbouring shots never use the same world/style.
 - **Video 17 rules (playbook §20):** fill the frame (no big empty bands); close-ups frame head + body and never overlap the Kard Avenue logo; trace/outline the subject instead of a round spotlight; never show the same image across two scenes in a row (make it one continuous shot); glitch between hook scenes; highlights sit exactly on the text; camera moves never stop and start mid-beat.
 - **Trial Reel:** the user records only the new hook lines (+ optional bridge); splice them in front of the main VO (`retime_trial.py` / `gen_trial.py` pattern) and merge lines that share one image into one scene.
 - **Small fixes:** render only the changed range with `clip OUT.mp4 a:b` and splice it in with ffmpeg (`-t a` on the first input, `-ss b` on the third; never two `trim`s on one input), audio copied from the original.
@@ -201,7 +201,7 @@ The MP4, the cover, the editor page (link or zip), the script doc and the post c
 - Content is centred, there's a ≥60px gap above the caption, headings sit midway between the logo and the cards, and nothing important goes below y≈1680.
 - Every card named in the voiceover gets its own big frame. Detail callouts zoom in. The artist scene shows the avatar alone.
 - Kard Avenue logo centred at the top on every scene except the end card (same size and position as on the FOLLOW US! poster). No draft tags in deliverables.
-- Transitions per playbook §14 motion rules: whip pans and soft white light leaks (`leak_color`, §15), 0.15–0.35 s (all transitions); at most one white flash, no other coloured flashes.
+- Transitions per playbook §14 motion rules: whip pans and soft white light leaks (`leak_color`, §15), 0.15–0.35 s (all transitions); at most one full-screen white-out per video, no other coloured flashes. Exempt: the `burst` transition and `mhit` manga impact frames (and `flash.wav` on stamps is only a sound).
 - Never stretch any card, pack or image; 3D tilts use true rotation. Cut white scan corners before use.
 - Keep the approved Video 11 style (playbook §16 on top of §15, with §14 motion) until the user updates it: black #0a0a0a / white #fafafa only, white captions, one scene per product. Never leave a scene empty, but use the `card_wall` / moving `crowd` look at most once per video (§17).
 - Never draw Pokémon characters or store badges. Use the real card art and the official FOLLOW US! poster.

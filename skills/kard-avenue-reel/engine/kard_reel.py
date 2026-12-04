@@ -27,7 +27,7 @@ Scene types (see the scene functions' docstrings for fields):
   broll, hook_mystery, hero_stamp, product_intro, card_grid, card_lineup, reveal_zoom,
   artist, featured_cards, stat_chart, cta_product, end_card
   v3.3 (Video 12 'Ranked Countdown'): rank, bar_race, leaderboard, coverflow, deal, conveyor.
-  Config: "max_len" overrides the 60s length limit for one video (e.g. 75).
+  Config: "max_len" overrides the 75s length limit for one video.
 """
 import math, os, sys, json, subprocess, functools, wave, re, shutil, multiprocessing as mp
 import numpy as np
@@ -45,7 +45,7 @@ SAFE_BOTTOM = 1680           # Instagram UI covers below this
 SIDE_MARGIN = 30
 LOGO_W, LOGO_ALPHA = 370, 1.
 LOGO_POS = ((1080 - 370) // 2, 150)
-MIN_LEN, MAX_LEN = 45.0, 60.0
+MIN_LEN, MAX_LEN = 45.0, 75.0   # target 60-75 s (4 Dec 2026); 45 kept so older reference configs still pass
 PAPER, INK = (250, 250, 250), (10, 10, 10)   # Kard Avenue brand white #fafafa / black #0a0a0a
 YELLOW, PINK, RED, GREEN = (255, 216, 77), (255, 92, 170), (235, 45, 60), (40, 200, 110)
 def _find_font(name, *system_dirs):
@@ -1852,9 +1852,9 @@ def trans_page(prev, c, mix):
 
 
 def trans_burst(prev, nxt, mix):
-    import cv2
     """Burst cut (v3.9.3): the old shot punches toward camera while a white-hot shockwave ring bursts from the centre;
     the new shot is revealed inside the ring with radial speed streaks and a flash at the peak."""
+    import cv2
     a = np.asarray(prev.convert('RGB'), np.float32) / 255; b = np.asarray(nxt.convert('RGB'), np.float32) / 255
     hh, ww = a.shape[:2]; yy, xx = np.mgrid[0:hh, 0:ww].astype(np.float32); r = np.hypot(xx - ww / 2, yy - hh / 2)
     z = 1 + .4 * mix; M = np.float32([[z, 0, ww / 2 * (1 - z)], [0, z, hh / 2 * (1 - z)]])
