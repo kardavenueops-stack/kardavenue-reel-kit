@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Kard Avenue Reel engine v3.9 — config-driven. v3 adds the approved Video 05 3D style (macro3d, slam, wall, whip/leak, reflect, glitch, camera, plain captions). v3.9 (Video 18): prerender scenes, ink/focus/page/iris transitions, lift highlights with traced masks.
+Kard Avenue Reel engine v3.9 — config-driven. v3 adds the approved Video 05 3D style (macro3d, slam, wall, whip/leak, reflect, glitch, camera, plain captions). v3.9 (Video 18): prerender scenes, ink/focus/page/iris transitions, lift highlights with traced masks. v3.9.3 (OP-16 Reel 2): burst transition (trans="burst"), per-scene footer, caption_groups check.
 
 A new video = one JSON config (script + images + scene types). No code edits.
 
@@ -1850,6 +1850,26 @@ def trans_page(prev, c, mix):
     out = c.copy(); dark = Image.new('RGBA', (W, H), (0, 0, 0, int(120 * (1 - mix)))); out.alpha_composite(dark); out.alpha_composite(pg); return out
 
 
+
+def trans_burst(prev, nxt, mix):
+    import cv2
+    """Burst cut (v3.9.3): the old shot punches toward camera while a white-hot shockwave ring bursts from the centre;
+    the new shot is revealed inside the ring with radial speed streaks and a flash at the peak."""
+    a = np.asarray(prev.convert('RGB'), np.float32) / 255; b = np.asarray(nxt.convert('RGB'), np.float32) / 255
+    hh, ww = a.shape[:2]; yy, xx = np.mgrid[0:hh, 0:ww].astype(np.float32); r = np.hypot(xx - ww / 2, yy - hh / 2)
+    z = 1 + .4 * mix; M = np.float32([[z, 0, ww / 2 * (1 - z)], [0, z, hh / 2 * (1 - z)]])
+    a = cv2.warpAffine(a, M, (ww, hh), borderMode=cv2.BORDER_REFLECT)
+    R = 1150 * (mix ** .8)
+    inside = np.clip((R - r) / 40, 0, 1)[..., None]
+    out = a * (1 - inside) + b * inside
+    rim = np.exp(-((r - R) / (18 + 50 * (1 - mix))) ** 2)[..., None] * (1 - mix * .6)
+    ang = np.arctan2(yy - hh / 2, xx - ww / 2)
+    streak = (np.sin(ang * 60) > .75).astype(np.float32) * np.clip(r / 1100, 0, 1) * math.sin(math.pi * mix)
+    out = 1 - (1 - out) * (1 - rim * 1.2) * (1 - streak[..., None] * .55)
+    pk = max(0., 1 - abs(mix - .35) / .2); out = out * (1 - pk * .7) + pk * .7
+    return Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8)).convert('RGBA')
+
+
 def trans_iris(prev, c, mix):
     """Spotlight iris: the old shot closes to a point of light, the new one opens from it."""
     yy, xx = np.mgrid[0:H, 0:W].astype(np.float32); d = np.hypot(xx - W / 2, yy - H * .46)
@@ -1941,6 +1961,7 @@ def frame(t):
         elif tr == 'focus': c = trans_focus(prev, c, mix)
         elif tr == 'page': c = trans_page(prev, c, mix)
         elif tr == 'iris': c = trans_iris(prev, c, mix)
+        elif tr == 'burst': c = trans_burst(prev, c, mix)
         else: c = Image.blend(prev, c, mix)
         if tr == 'leak':   # warm light-leak flare across the cut
             c.alpha_composite(leak_layer(int(math.sin(math.pi * mix) * 20)))

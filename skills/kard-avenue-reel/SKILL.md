@@ -9,15 +9,35 @@ Produces a 9:16, 45–60s card-story Reel for Kard Avenue in the thefinecard sty
 
 ## Engine rule (read first)
 
-- Always use `kard_reel.py` **v3.9** (currently v3.9.2; kit release **v3.9.3** adds world libraries + tools, engine unchanged) with the prerender **worlds** system: `worlds.py` + a custom `*_worlds.py` world library, rendered as `prerender` scenes. Chain: `worlds.py` ← `examples/op16/op16_worlds.py` ← `examples/video20/glow_worlds.py` ← `examples/dvn1/dvn_worlds.py`; start a new video from the newest module that fits (multi-artist / debut-vs-now → `dvn_worlds.py`) and add a new `*_worlds.py` on top for its new motion.
+- Always use `kard_reel.py` **v3.9** (currently **v3.9.3**: adds the `burst` transition; kit v3.9.3 also adds the world libraries and tools) with the prerender **worlds** system: `worlds.py` + a custom `*_worlds.py` world library, rendered as `prerender` scenes. Chain: `worlds.py` ← `op16_worlds.py` (use `examples/op16_reel2/op16_worlds.py`, a backward-compatible superset of `examples/op16/`'s) ← `examples/video20/glow_worlds.py` ← `examples/dvn1/dvn_worlds.py`; start a new video from the newest module that fits (multi-artist / debut-vs-now → `dvn_worlds.py`) and add a new `*_worlds.py` on top for its new motion.
 - Do NOT use older engines or the old editing style (coverflow-only shots, basic pans and zooms without worlds). **Exception: the Video 11 editorial scene style stays approved** (`macro3d` article/card-text shots with `highlight` / `lift`, `follow` camera, `noir` + `spot`), and can be mixed with world shots.
 - Every other shot is a v3.9 world: 3D cards in noir / arena / ink / manga worlds, focus lines, impact frames, ink bursts, light sweeps, whip / glitch / zoom cuts.
 - Before building, check the version line at the top of `engine/kard_reel.py`. If it isn't v3.9, stop and ask the user for the latest kit instead of continuing.
 - Anime clips (if used): near full screen but not over-cropped (show at least about half the frame width); the bottom gradient covers burned-in subtitles only.
 
+## Anime-clip reel format (default for One Piece / Pokémon / Riftbound story reels, playbook §24)
+
+Approved by the boss on OP-16 Reel 2 "Es Lawan Magma" (4 Dec 2026): every similar reel follows this format.
+
+- **When:** story/lore reels about a franchise with animation — One Piece → the One Piece anime; Pokémon → the Pokémon anime; Riftbound → League of Legends animation / Arcane. The user supplies the episode files (mp4); never download from streaming or piracy sites, ask for the files. Find the moments yourself with timestamped contact sheets (`ffmpeg … fps=1/8 … tile`), then zoom in at 1–2 fps.
+- **Story:** only 2–3 moments per reel (one linear story, simple for non-fans); split big lore into a series. A relatable framing works well (Reel 2 told a succession fight as an office promotion: candidates, "interview", HIRED / RESIGNED stamps). Every fact checked; wording never overstates.
+- **Product beats = collectible angle, never gameplay:** no card effects, cost/power, DON!! etc. Talk rarity, Manga Rare / alt-art design, "first set with…", Japanese prints in stock. Avoid obvious lines like "hard to pull from a box".
+- **Mix:** anime inserts of 3–5 s for story beats, v3.9 card worlds between them; cards still close the reel (collectible beats, big-battle lineup, end card). Length about 65–70 s (`"max_len": 75`); VO pauses tightened, voice never sped up.
+- **Anime clips (world `clipfs`):**
+  - Full screen, cropped around the subject (`fx`/`fy`), slow push (≤1.08), only a light black gradient top and bottom. **No letterbox or cinema bars.**
+  - Two or more subjects in one clip → top/bottom split screen, each half framed on its own subject: `split=[{cx, cy, h}, {cx, cy, h}]`. Subject too wide for 9:16 → `band=.62` (tall band over a blurred, dimmed fill of the same shot). Two framings in one shot: `fxs=[fx_first, fx_second, switch_frame]`.
+  - Clean the frames: `clean_clips.py <clip>` removes burned-in subtitles and the corner watermark (`subclean.py`). Extract at 1080p (`scale=-2:1080`).
+  - The clip must clearly show what the VO says; if the key object isn't obviously the character's, open on the character's face first, then the object.
+  - Character's own line as an anime subtitle: `animesub=[[text, t0, t1, y]]` (white text, thick black outline) on the shot where they talk.
+  - Stamps over clips blend as an overlay (5th stamp value = overlay strength, e.g. `.9`).
+  - Real clip sound: keep the original audio audible on key moments (per-clip gain as the 5th value of a `timeline.json` clip, e.g. `.085`); elsewhere the ambience sits low (rms ≈ .03) under the VO (`build_audio.py`).
+  - Credit footer on every clip, e.g. `ONE PIECE · EPISODE 1115` / `© EIICHIRO ODA / SHUEISHA, TOEI ANIMATION`.
+- **Next to try (boss request):** VO breaks for the character's own sound — pause the VO and play the character's signature audio from the episode (One Piece: a laugh, famous line or move shout, e.g. Blackbeard's laugh on his intro; Pokémon: the Pokémon's cry; Riftbound: an Arcane dialogue line). Plan it in the script: leave a gap in the recording block and mark it `[SFX: Blackbeard laugh, ep X mm:ss]`.
+- **Delivery:** upload finished reels to Google Drive (when a Drive connection is available).
+
 ## 0. Load the house rules and engine (do this first, once per chat)
 
-**Before starting any reel:** read the project memory file `areas/kard-avenue-reels.md` and playbook §16–§23. **After the user approves a video:** write what was learned (revisions asked for, what worked) back to that memory file and to the playbook, so the same revision never has to be asked twice.
+**Before starting any reel:** read the project memory file `areas/kard-avenue-reels.md` and playbook §16–§24. **After the user approves a video:** write what was learned (revisions asked for, what worked) back to that memory file and to the playbook, so the same revision never has to be asked twice.
 
 The files come from one of these places. Use the first that exists:
 
@@ -29,9 +49,9 @@ The files come from one of these places. Use the first that exists:
 | File (skill folder) | Save locally as |
 |---|---|
 | `references/kard-reel-playbook.md` (also `claude/kard-reel-playbook.md` in the Project) | read only — all rules (layout, branding, script, sound, checklist) |
-| `engine/kard_reel.py` (v3.9.2) + `engine/worlds.py` + `engine/living.py` | `work/` (keep all three and `fonts/` together; `living.py` imports `worlds.py`) |
+| `engine/kard_reel.py` (v3.9.3) + `engine/worlds.py` + `engine/living.py` | `work/` (keep all three and `fonts/` together; `living.py` imports `worlds.py`) |
 | `engine/editor_template.html` | `work/editor_template.html` |
-| `assets/sfx/*.wav` (the user's sound pack) | copy into `work/sfx/` (no synthesized sounds; never run an old make_sfx.py) |
+| `assets/sfx/*.wav` (the user's sound pack, incl. v3.9.3 `whoosh2`, `bonecrack`, `flash` (every stamp), `ding`, `glitch` (cuts into clips), `gdclick`, `pop`, `rizz` (villain grin), `uiclick` (label pops), `switch` (counter ticks)) | copy into `work/sfx/` (no synthesized sounds; never run an old make_sfx.py) |
 | `engine/example_editorial_arita.json` | pattern for the editorial scenes (Video 11: article / card-text shots with highlights, `noir` + `spot`); copy these scenes into the world-based config |
 | `engine/example_countdown_most_graded.json` | reference for top-N / data-story reels (Video 12 "Ranked Countdown"; card file names are placeholders) |
 | `engine/example_rivalry_lore_vendetta.json` | reference for story/lore reels (Video 15 "Rivalry Lore": `versus`, `versus_rows`, `diptych`, `shadow_clones`, `seal`, rain slam, editorial marker on card text) |
@@ -49,6 +69,8 @@ The files come from one of these places. Use the first that exists:
 | `examples/dvn1/` (`dvn_worlds.py`, `build_cfg.py`, `tl.py`, `reel.json`, `vo_gaps.json`, `vo_kw.json`) | Debut vs Now Vol. 1: worlds `tunnel/crt/blue/pmanga`, scenes `trio/tease/chapter/year/tm/split/design/pixel/dex/eye`; keyword-timed cues via `tl.mp()` |
 | `tools/vo_kws.py`, `tools/vo_pad.py`, `tools/vo_tighten.py` | VO landmarks (pocketsphinx), lengthen by stretching pauses with room tone, tighten pauses |
 | `tools/cutout_person.py`, `tools/trace_sam.py`, `tools/merge_mask.py`, `tools/grab.py`, `tools/trace_hero.py`, `tools/trace_doodle.py`, `tools/upscale_edsr.py` | person cut-outs, SAM/GrabCut traces for parallax and props, doodle masks, 4× EDSR upscale |
+| `examples/op16_reel2/` (`op16_worlds.py`, `build_cfg.py`, `reel.json`, `tighten2.py`, `build_audio.py`, `clean_clips.py`, `subclean.py`, `cover_reel2.py`) | **reference build for the anime-clip format** (OP-16 Reel 2, playbook §24). `op16_worlds.py` here is the newest `op16_worlds` (all Reel 1 worlds + Reel 2 worlds): copy it into `work/`. `tighten2.py` splices a re-recorded VO into the main VO and writes `timeline.json`; `cover_reel2.py` = cover with a split-screen anime still behind the card layout. Scripts use Reel 2's working paths: adjust before reuse |
+| `references/kard-reel-v3.9.3-anime-clip-handoff.md` | full anime-clip format handoff (playbook §24) |
 | `tools/keys.py`, `tools/render_parts.py` | key frames for `stills`; resumable budgeted frame render (`WORLDS=<module>.py`) |
 | `engine/example_brand_mono_delta_reign.json` | reference only (Video 06) |
 | `engine/example_3d_illustration_contest.json` | reference only (Video 05) |
@@ -59,6 +81,19 @@ If none of these is available, ask the user to attach the skill zip.
 **Default style (approved, keep until the user says otherwise):** the Video 11 editorial style in playbook §16, on top of the Video 06 "brand mono" base in §15 (black #0a0a0a / white #fafafa, the user's sound pack), built from `engine/example_editorial_arita.json` (engine v3.9, which keeps the v3.2 features: glitch + zoom transitions, `macro3d` with `"card": false`, editorial `highlight` with `follow` camera, `noir` + `spot` detective look, fly-over `plane` mode, artist `cutout`, `card_wall` scene; `mono_ui` turns all accents white, no navy/purple tints). Since v3.9.2 (engine rule above), start new reels from `examples/op16/` (`op16_worlds.py` + `reel.json` / `build_cfg6.py`) with card shots as prerender worlds, and keep using the editorial scenes from `engine/example_editorial_arita.json` for article and card-text beats. Use only the files in this skill folder; if `engine/` is missing here, use the GitHub repo, never an older Project copy.
 
 **A different pattern per topic (playbook §17).** Keep the pillar and the approved look, but do not repeat the previous video's pattern: pick Artist Spotlight, Set preview or Ranked Countdown by topic, and build at least one motion that is new for this video. Engine v3.3 adds `rank`, `bar_race`, `leaderboard`, `coverflow`, `deal` and `conveyor`; v3.4–v3.6 add `versus`, `versus_rows`, `diptych`, `shadow_clones`, `seal`, the falling-cards `rain` slam and `"caption_shadow": "strong"` (playbook §18–§19); v3.7–v3.8 add `stage_table`, `player_freeze`, `spotlight` (trace mode + logo drive-through), `flip` and `spot_groups` (`mask_fmt`/`rim_fmt`), plus `card_lineup` `rows: 2`/`bg_img`, highlight `style: 'band'`, `caption_groups` and `chunk_list` (playbook §20); v3.9 adds the `prerender` scene type (plays a folder of JPG frames made by `worlds.py` — monochrome worlds, `card3d`, `S_versus` / `S_flip` / `S_payoff` recipes — or `living.py` layered 2.5D living cards, camera-only motion), `ink` / `focus` / `page` / `iris` transitions, `lift` highlights on `macro3d` (real colours on a dimmed noir page, exact letters via a traced `mask`), `hl_boost` / `hl_glow`, and `caption_groups` on any scene (playbook §21). v3.9.2 adds a per-scene `"footer": ["LINE 1", "LINE 2"]` credit footer and checks every `caption_groups` entry. v3.9.3 (libraries, playbook §23) adds the time-machine counter `tm`, diagonal THEN/NOW `split`, chapter cards, the retro scanner `dex`, the eye-opening reveal `eye`, `trio`/`tease` hooks, Pokémon manga panels (`pmanga`), clean parallax `pl.py`, and VO padding (`vo_pad.py`).
+
+**Reel 2 worlds (`examples/op16_reel2/op16_worlds.py`, playbook §24):**
+- `clipfs` — full-screen anime insert (split / band / fxs / animesub / overlay stamps / impact frames).
+- `vacant2` — cinematic hook: lightning reveal, a boss card rises from smoke and shatters, VACANT stamp, ice + fire storms carry two cards in, lightning clash.
+- `stampcard` — card "file" in a world with rubber stamps (CANDIDATE #1, HIRED, RESIGNED…), labels, drop-in, drain to b/w with frost.
+- `days` — DAY 1→10 counter slamming while two cards trade hits (start `t0` after the incoming transition).
+- `fireice` — world split diagonally into ice (snow) and fire (embers) with a card in each half.
+- `bigbattle` — big-battle lineup: one side charges down, the other up, lightning + shockwave, VS, hold the line.
+- `vault` — collector's vault: Manga Rare in a glass case, volumetric beams + dust, "AMONG THE RAREST" → red reticle lock + camera flashes "MOST WANTED".
+- `comicpage` — manga panels fly in b/w and lock into the card, gutters close, colour floods in.
+- `mangaglide` (macro glide across panels), `tenth` (card in front of a boss card + stamp), `rule2` (card-text spotlight in phases, only for non-collectible content).
+- Helpers: `put_stamp` (solid worn rubber stamp, `overlay=` for see-through), `mhit`, `_ring` (shockwave), `_crop` (sharpened crop for clips).
+- Engine transition `trans: "burst"` (`xfade_in` ≈ .3): old shot punches in, white-hot shockwave ring + radial streaks + flash, new shot revealed inside the ring. Use into big battle/clash beats, with about 0.5 s extra hold on the shot before it.
 
 **World library (`examples/op16/op16_worlds.py`, playbook §22).** Render a world with `python3 op16_worlds.py NAME w_NAME --part 0/2` and `--part 1/2` (two halves in parallel, each pass under 10 min); in the config: `{"type": "prerender", "frames": "../w_NAME", "world_fn": "<fn>", "world": {...}}` (the runner reads the config from env `REEL` or `reel.json`). Worlds:
 - `cardw` — generic card shot: 3D card in a noir/arena/studio/ink world, continuous camera move, optional focus lines, punch-in, impact frames, light sweep (`img, world, h, yaw, pitch, x, y, lines, punch, hit, sweep, foot, glow, card`; `card=False` for boxes).

@@ -1,0 +1,1464 @@
+{
+ "assets_dir": "assets",
+ "sfx_dir": "sfx",
+ "logo": "07_kard_logo.png",
+ "caption_mode": "chunks",
+ "chunk_words": 4,
+ "highlight_words": [],
+ "forbidden_words": [
+  "TGA"
+ ],
+ "sfx_gain": 0.6,
+ "sfx_style": "soft",
+ "xfade": 0.22,
+ "stock_confirmed": true,
+ "ig_handle": "@kardavenue",
+ "open_decisions": [],
+ "bokeh": [
+  [
+   250,
+   250,
+   250
+  ],
+  [
+   150,
+   150,
+   150
+  ],
+  [
+   210,
+   210,
+   210
+  ]
+ ],
+ "highlight_sfx_once": true,
+ "camera": {
+  "punch": 0.03,
+  "punch_t": 0.5,
+  "breathe": 0.01,
+  "drift": 4,
+  "base": 1.02,
+  "grade": {
+   "sat": 1.1,
+   "contrast": 1.08
+  }
+ },
+ "badge_sfx": "shutter",
+ "cut_sfx": "swoosh",
+ "caption_style": "plain",
+ "caption_size": 50,
+ "bg_color": [
+  [
+   26,
+   26,
+   26
+  ],
+  [
+   10,
+   10,
+   10
+  ]
+ ],
+ "mono_ui": true,
+ "slam_tint": [
+  20,
+  20,
+  20
+ ],
+ "slam_color": [
+  250,
+  250,
+  250
+ ],
+ "leak_color": [
+  250,
+  250,
+  250
+ ],
+ "voiceover_offset": 0,
+ "max_len": 75,
+ "caption_shadow": "strong",
+ "voiceover": "vo_reel2.wav",
+ "title": "Reel 2 — Es Lawan Magma (OP-16)",
+ "scenes": [
+  {
+   "type": "prerender",
+   "frames": "../w_vac2",
+   "world_fn": "vacant2",
+   "keys": [
+    [
+     0.15,
+     "lightning reveals the hall"
+    ],
+    [
+     0.6,
+     "boss's card rises from smoke"
+    ],
+    [
+     2.0,
+     "card shatters, shockwave"
+    ],
+    [
+     2.25,
+     "VACANT"
+    ],
+    [
+     2.7,
+     "ice + fire storms"
+    ],
+    [
+     3.35,
+     "cards collide, lightning"
+    ]
+   ],
+   "sfx": [
+    [
+     0.15,
+     "impact",
+     0.35
+    ],
+    [
+     0.2,
+     "glitch",
+     0.25
+    ],
+    [
+     2.0,
+     "bonecrack",
+     0.4
+    ],
+    [
+     2.02,
+     "impact",
+     0.45
+    ],
+    [
+     2.25,
+     "flash",
+     0.55
+    ],
+    [
+     2.7,
+     "whoosh2",
+     0.45
+    ],
+    [
+     2.75,
+     "fire",
+     0.3
+    ],
+    [
+     3.35,
+     "impact",
+     0.6
+    ],
+    [
+     3.37,
+     "glitch",
+     0.3
+    ]
+   ],
+   "dur": 5.024,
+   "vo": "Bayangin: bos kamu pensiun, dan kamu harus rebutan jabatannya sama rekan kerja.",
+   "caption": "Imagine: your boss retires, and you have to fight a coworker for his job.",
+   "vo_window": [
+    0.25,
+    4.75
+   ],
+   "beat": "Shot 1"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_war",
+   "world_fn": "war",
+   "keys": [
+    [
+     0.3,
+     "manga space"
+    ],
+    [
+     1.2,
+     "ink to colour"
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.35,
+     "impact",
+     0.3
+    ]
+   ],
+   "world": {
+    "at": 0.35,
+    "foot": [
+     "THE PARAMOUNT WAR · MARINEFORD",
+     "AFTER THE WAR, ONE SEAT OPENS"
+    ]
+   },
+   "dur": 2.925,
+   "vo": "Itu yang terjadi di Marine setelah perang Marineford,",
+   "caption": "That's what happened in the Marines after the Marineford war,",
+   "vo_window": [
+    0.18,
+    2.92
+   ],
+   "beat": "Shot 2"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_box",
+   "world_fn": "cardw",
+   "keys": [
+    [
+     0.2,
+     "box slams in"
+    ],
+    [
+     1.6,
+     "sweep"
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.08,
+     "impact",
+     0.35
+    ]
+   ],
+   "badges": [
+    {
+     "text": "OP-16 · THE TIME OF BATTLE",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "world": {
+    "img": "op16_box_jp.png",
+    "world": "ink",
+    "card": false,
+    "lines": true,
+    "h": [
+     1080,
+     1220
+    ],
+    "yaw": [
+     -0.38,
+     0.08
+    ],
+    "pitch": [
+     0.08,
+     0.02
+    ],
+    "hit": 0.08,
+    "sweep": [
+     0.2,
+     1.5
+    ],
+    "foot": [
+     "ONE PIECE CARD GAME",
+     "BOOSTER PACK OP-16"
+    ]
+   },
+   "dur": 3.563,
+   "vo": "perang yang diangkat dalam OP-16, The Time of Battle.",
+   "caption": "the war behind OP-16, The Time of Battle.",
+   "vo_window": [
+    0.02,
+    3.38
+   ],
+   "beat": "Shot 3"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_cand1",
+   "world_fn": "stampcard",
+   "keys": [
+    [
+     0.3,
+     "Kuzan file"
+    ],
+    [
+     1.25,
+     "CANDIDATE #1 stamp"
+    ],
+    [
+     1.9,
+     "Sengoku's pick"
+    ]
+   ],
+   "trans": "zoom",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     1.2,
+     "flash",
+     0.55
+    ],
+    [
+     1.85,
+     "uiclick",
+     0.5
+    ]
+   ],
+   "world": {
+    "img": "kuzan_manga.png",
+    "world": "noir",
+    "stamps": [
+     [
+      "CANDIDATE #1",
+      1.2,
+      560,
+      1230,
+      -11,
+      [
+       0.86,
+       0.13,
+       0.12
+      ],
+      84
+     ]
+    ],
+    "labels": [
+     [
+      "SENGOKU'S PICK",
+      1.85,
+      330
+     ]
+    ],
+    "glow": [
+     0.2,
+     0.26,
+     0.34
+    ],
+    "foot": [
+     "KUZAN · AOKIJI",
+     "ADMIRAL · NAVY"
+    ]
+   },
+   "dur": 3.697,
+   "vo": "Kandidat pertama: Aokiji. Pilihan Sengoku, bos lama.",
+   "caption": "Candidate one: Aokiji. The old boss Sengoku's pick.",
+   "vo_window": [
+    0.18,
+    3.52
+   ],
+   "caption_groups": [
+    [
+     "Candidate one: Aokiji.",
+     0.18,
+     1.66
+    ],
+    [
+     "The old boss Sengoku's pick.",
+     1.66,
+     3.52
+    ]
+   ],
+   "beat": "Shot 4"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_cand2",
+   "world_fn": "stampcard",
+   "keys": [
+    [
+     0.3,
+     "Sakazuki file"
+    ],
+    [
+     1.25,
+     "CANDIDATE #2 stamp"
+    ],
+    [
+     1.9,
+     "backed by the higher-ups"
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     1.2,
+     "flash",
+     0.55
+    ],
+    [
+     1.95,
+     "uiclick",
+     0.5
+    ]
+   ],
+   "world": {
+    "img": "sakazuki_manga.png",
+    "world": "noir",
+    "yaw": [
+     -0.28,
+     0.06
+    ],
+    "stamps": [
+     [
+      "CANDIDATE #2",
+      1.2,
+      520,
+      1230,
+      11,
+      [
+       0.86,
+       0.13,
+       0.12
+      ],
+      84
+     ]
+    ],
+    "labels": [
+     [
+      "BACKED BY THE HIGHER-UPS",
+      1.95,
+      330
+     ]
+    ],
+    "glow": [
+     0.32,
+     0.16,
+     0.12
+    ],
+    "foot": [
+     "SAKAZUKI · AKAINU",
+     "ADMIRAL · NAVY"
+    ]
+   },
+   "dur": 3.128,
+   "vo": "Kandidat kedua: Akainu. Didukung para petinggi.",
+   "caption": "Candidate two: Akainu. Backed by the higher-ups.",
+   "vo_window": [
+    0.18,
+    2.95
+   ],
+   "caption_groups": [
+    [
+     "Candidate two: Akainu.",
+     0.18,
+     1.8
+    ],
+    [
+     "Backed by the higher-ups.",
+     1.8,
+     2.95
+    ]
+   ],
+   "beat": "Shot 5"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_cfog",
+   "world_fn": "clipfs",
+   "keys": [
+    [
+     0.05,
+     "clip: Akainu, magma outline (ep 1114)"
+    ],
+    [
+     1.9,
+     "cut on impact: Aokiji, ice outline"
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0,
+     "glitch",
+     0.4
+    ],
+    [
+     0.35,
+     "flash",
+     0.55
+    ]
+   ],
+   "world": {
+    "src": "c_neon_cl",
+    "off": 0,
+    "rate": 1.0,
+    "fxs": [
+     0.31,
+     0.63,
+     57
+    ],
+    "fy": 0.5,
+    "push": [
+     1.0,
+     1.08
+    ],
+    "impact": [
+     0.05,
+     1.9
+    ],
+    "lines": true,
+    "stamps": [
+     [
+      "INTERVIEW",
+      0.35,
+      540,
+      1150,
+      0.9
+     ]
+    ],
+    "tag": [
+     "PUNK HAZARD · 10 DAYS",
+     1.0
+    ],
+    "foot": [
+     "ONE PIECE · EPISODE 1114",
+     "© EIICHIRO ODA / SHUEISHA, TOEI ANIMATION"
+    ]
+   },
+   "dur": 4.027,
+   "vo": "Wawancaranya? Duel sepuluh hari di Punk Hazard.",
+   "caption": "The interview? A ten-day duel on Punk Hazard.",
+   "vo_window": [
+    0.18,
+    3.35
+   ],
+   "beat": "Shot 6"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_days",
+   "world_fn": "days",
+   "keys": [
+    [
+     0.1,
+     "DAY 1"
+    ],
+    [
+     1.7,
+     "DAY 10"
+    ]
+   ],
+   "trans": "burst",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0,
+     "impact",
+     0.45
+    ],
+    [
+     0.05,
+     "whoosh2",
+     0.35
+    ],
+    [
+     0.28,
+     "switch",
+     0.5
+    ],
+    [
+     0.38,
+     "switch",
+     0.5
+    ],
+    [
+     0.48000000000000004,
+     "switch",
+     0.5
+    ],
+    [
+     0.5800000000000001,
+     "switch",
+     0.5
+    ],
+    [
+     0.68,
+     "switch",
+     0.5
+    ],
+    [
+     0.78,
+     "switch",
+     0.5
+    ],
+    [
+     0.8800000000000001,
+     "switch",
+     0.5
+    ],
+    [
+     0.9800000000000001,
+     "switch",
+     0.5
+    ],
+    [
+     1.08,
+     "switch",
+     0.5
+    ],
+    [
+     1.1800000000000002,
+     "switch",
+     0.5
+    ],
+    [
+     1.75,
+     "ding",
+     0.35
+    ]
+   ],
+   "world": {
+    "t0": 0.28
+   },
+   "dur": 1.521,
+   "vo": "Tanpa jeda. Tanpa cuti.",
+   "caption": "No breaks. No days off.",
+   "vo_window": [
+    0,
+    1.4
+   ],
+   "beat": "Shot 7"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_cice",
+   "world_fn": "clipfs",
+   "keys": [
+    [
+     0.3,
+     "split: ice side top / fire side bottom"
+    ],
+    [
+     1.4,
+     "hit"
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0,
+     "glitch",
+     0.35
+    ],
+    [
+     0.05,
+     "fire",
+     0.35
+    ],
+    [
+     0.9,
+     "impact",
+     0.35
+    ]
+   ],
+   "world": {
+    "src": "c_icefire_cl",
+    "off": 0.5,
+    "rate": 0.92,
+    "push": [
+     1.0,
+     1.07
+    ],
+    "split": [
+     {
+      "cx": 0.14,
+      "cy": 0.64,
+      "h": 0.5
+     },
+     {
+      "cx": 0.84,
+      "cy": 0.66,
+      "h": 0.58
+     }
+    ],
+    "impact": [
+     0.9
+    ],
+    "foot": [
+     "ONE PIECE · EPISODE 1114",
+     "© EIICHIRO ODA / SHUEISHA, TOEI ANIMATION"
+    ]
+   },
+   "dur": 3.209,
+   "vo": "Es lawan magma... sampai pulaunya terbelah dua:",
+   "caption": "Ice against magma... until the island split in two:",
+   "vo_window": [
+    0.18,
+    3.21
+   ],
+   "beat": "Shot 8"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_split",
+   "world_fn": "fireice",
+   "keys": [
+    [
+     0.15,
+     "seam opens"
+    ],
+    [
+     1.0,
+     "half frozen / half burning"
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.15,
+     "impact",
+     0.4
+    ]
+   ],
+   "world": {
+    "at": 0.15
+   },
+   "dur": 2.238,
+   "vo": "setengah terbakar, setengah membeku.",
+   "caption": "half burning, half frozen.",
+   "vo_window": [
+    0.02,
+    2.06
+   ],
+   "beat": "Shot 9"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_cakai",
+   "world_fn": "clipfs",
+   "keys": [
+    [
+     0.4,
+     "clip: Akainu in flames, full screen"
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0,
+     "glitch",
+     0.35
+    ],
+    [
+     0.05,
+     "fire",
+     0.35
+    ]
+   ],
+   "world": {
+    "src": "c_akainu_cl",
+    "off": 0.1,
+    "rate": 0.9,
+    "fx": 0.5,
+    "fy": 0.45,
+    "push": [
+     1.0,
+     1.06
+    ],
+    "foot": [
+     "ONE PIECE · EPISODE 1114",
+     "© EIICHIRO ODA / SHUEISHA, TOEI ANIMATION"
+    ]
+   },
+   "dur": 1.732,
+   "vo": "Yang dapat kursi: Akainu.",
+   "caption": "Who got the seat: Akainu.",
+   "vo_window": [
+    0.18,
+    1.73
+   ],
+   "beat": "Shot 10"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_hired",
+   "world_fn": "stampcard",
+   "keys": [
+    [
+     0.15,
+     "HIRED stamp"
+    ],
+    [
+     0.6,
+     "FLEET ADMIRAL"
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.1,
+   "sfx": [
+    [
+     0.18,
+     "flash",
+     0.5
+    ],
+    [
+     0.2,
+     "ding",
+     0.55
+    ]
+   ],
+   "world": {
+    "img": "sakazuki_manga.png",
+    "world": "arena",
+    "drop": true,
+    "yaw": [
+     -0.2,
+     0.04
+    ],
+    "stamps": [
+     [
+      "HIRED",
+      0.18,
+      540,
+      1240,
+      -10,
+      [
+       0.86,
+       0.13,
+       0.12
+      ],
+      130
+     ]
+    ],
+    "labels": [
+     [
+      "FLEET ADMIRAL",
+      0.5,
+      330
+     ]
+    ],
+    "lines": true,
+    "glow": [
+     0.34,
+     0.16,
+     0.1
+    ],
+    "foot": [
+     "SAKAZUKI · AKAINU",
+     "NEW FLEET ADMIRAL"
+    ]
+   },
+   "dur": 1.424,
+   "vo": "Jadi Fleet Admiral.",
+   "caption": "He became Fleet Admiral.",
+   "vo_window": [
+    0.02,
+    1.24
+   ],
+   "beat": "Shot 11"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_kintro",
+   "world_fn": "clipfs",
+   "keys": [
+    [
+     0.3,
+     "clip: Kuzan at the bar (ep 1115)"
+    ],
+    [
+     1.2,
+     "cut: his prosthetic leg drops on the table"
+    ],
+    [
+     2.68,
+     "RESIGNED stamp"
+    ]
+   ],
+   "trans": "zoom",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     1.85,
+     "bonecrack",
+     0.5
+    ],
+    [
+     2.9,
+     "flash",
+     0.55
+    ]
+   ],
+   "world": {
+    "src": "c_leg_cl",
+    "off": 0,
+    "rate": 1.0,
+    "fx": 0.6,
+    "fy": 0.55,
+    "band": 0.62,
+    "push": [
+     1.0,
+     1.04
+    ],
+    "impact": [
+     1.85
+    ],
+    "stamps": [
+     [
+      "RESIGNED",
+      2.9,
+      540,
+      1180
+     ]
+    ],
+    "animesub": [
+     [
+      "Sekarang kakiku cuma satu.",
+      0.15,
+      1.38,
+      1370
+     ]
+    ],
+    "foot": [
+     "ONE PIECE · EPISODE 1115",
+     "© EIICHIRO ODA / SHUEISHA, TOEI ANIMATION"
+    ]
+   },
+   "dur": 3.504,
+   "vo": "Yang kalah? Kehilangan sebagian kakinya... lalu resign,",
+   "caption": "The loser? Lost part of his leg... then quit,",
+   "vo_window": [
+    0.18,
+    3.5
+   ],
+   "beat": "Shot 12"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_cwalk",
+   "world_fn": "clipfs",
+   "keys": [
+    [
+     0.4,
+     "clip: Aokiji walks away, full screen"
+    ]
+   ],
+   "trans": "leak",
+   "xfade_in": 0.2,
+   "world": {
+    "src": "c_walk_cl",
+    "off": 0.4,
+    "rate": 0.95,
+    "fx": 0.42,
+    "push": [
+     1.0,
+     1.05
+    ],
+    "foot": [
+     "ONE PIECE · EPISODE 1114",
+     "© EIICHIRO ODA / SHUEISHA, TOEI ANIMATION"
+    ]
+   },
+   "dur": 1.769,
+   "vo": "ogah jadi bawahan Akainu.",
+   "caption": "rather than work under Akainu.",
+   "vo_window": [
+    0.02,
+    1.63
+   ],
+   "beat": "Shot 13"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_cbar",
+   "world_fn": "clipfs",
+   "keys": [
+    [
+     0.4,
+     "clip: Kuzan drinking at the bar"
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "world": {
+    "src": "c_kuzanbar_cl",
+    "off": 0.45,
+    "rate": 1.0,
+    "fx": 0.45,
+    "fy": 0.5,
+    "push": [
+     1.0,
+     1.05
+    ],
+    "foot": [
+     "ONE PIECE · EPISODE 1115",
+     "© EIICHIRO ODA / SHUEISHA, TOEI ANIMATION"
+    ]
+   },
+   "dur": 2.019,
+   "vo": "Lalu dia direkrut kompetitor:",
+   "caption": "Then a rival hired him:",
+   "vo_window": [
+    0.18,
+    2.02
+   ],
+   "beat": "Shot 14"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_cteach",
+   "world_fn": "clipfs",
+   "keys": [
+    [
+     0.3,
+     "clip: Blackbeard grins"
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.1,
+   "sfx": [
+    [
+     0.05,
+     "rizz",
+     0.55
+    ]
+   ],
+   "world": {
+    "src": "c_teach_cl",
+    "off": 0.9,
+    "rate": 0.9,
+    "fx": 0.62,
+    "fy": 0.45,
+    "push": [
+     1.0,
+     1.06
+    ],
+    "impact": [
+     0.05
+    ],
+    "foot": [
+     "ONE PIECE · EPISODE 1115",
+     "© EIICHIRO ODA / SHUEISHA, TOEI ANIMATION"
+    ]
+   },
+   "dur": 1.011,
+   "vo": "Blackbeard.",
+   "caption": "Blackbeard.",
+   "vo_window": [
+    0.02,
+    1.01
+   ],
+   "beat": "Shot 15"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_kcapt",
+   "world_fn": "clipfs",
+   "keys": [
+    [
+     0.3,
+     "clip: Kuzan, Blackbeard captain (ep 1115)"
+    ],
+    [
+     1.3,
+     "10TH SHIP stamp"
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0,
+     "glitch",
+     0.3
+    ],
+    [
+     1.3,
+     "flash",
+     0.55
+    ]
+   ],
+   "world": {
+    "src": "c_kcapt_cl",
+    "off": 0,
+    "rate": 1.0,
+    "fx": 0.42,
+    "fy": 0.45,
+    "push": [
+     1.0,
+     1.07
+    ],
+    "impact": [
+     0.05
+    ],
+    "stamps": [
+     [
+      "10TH SHIP",
+      1.3,
+      540,
+      1250
+     ]
+    ],
+    "foot": [
+     "ONE PIECE · EPISODE 1115",
+     "© EIICHIRO ODA / SHUEISHA, TOEI ANIMATION"
+    ]
+   },
+   "dur": 2.751,
+   "vo": "Sekarang, Aokiji kapten kapal kesepuluhnya.",
+   "caption": "Now Aokiji captains his tenth ship.",
+   "vo_window": [
+    0.02,
+    2.57
+   ],
+   "beat": "Shot 16"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ink",
+   "world_fn": "inkcard",
+   "keys": [
+    [
+     0.2,
+     "white"
+    ],
+    [
+     0.6,
+     "ink floods the JP Kuzan"
+    ]
+   ],
+   "trans": "leak",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.3,
+     "metal_whoosh",
+     0.35
+    ]
+   ],
+   "world": {
+    "img": "jp_kuzan_manga.png",
+    "at": 0.3,
+    "foot": [
+     "KUZAN · OP16-063",
+     "JAPANESE PRINT · MANGA RARE"
+    ]
+   },
+   "dur": 1.68,
+   "vo": "Ini kartu dua kandidatnya:",
+   "caption": "Here are both candidates:",
+   "vo_window": [
+    0.18,
+    1.68
+   ],
+   "beat": "Shot 17"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_duel",
+   "world_fn": "duel",
+   "keys": [
+    [
+     0.4,
+     "cards slam in, VS"
+    ],
+    [
+     2.0,
+     "names"
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.3,
+     "impact",
+     0.45
+    ]
+   ],
+   "world": {
+    "a": "jp_sakazuki_manga.png",
+    "b": "jp_kuzan_manga.png",
+    "names": [
+     "AKAINU",
+     "AOKIJI"
+    ],
+    "vs_at": 0.3,
+    "foot": [
+     "OP16-065 · OP16-063",
+     "MANGA RARE VERSIONS · JAPANESE PRINTS"
+    ]
+   },
+   "dur": 2.47,
+   "vo": "Akainu dan Aokiji, versi Manga Rare.",
+   "caption": "Akainu and Aokiji, Manga Rare versions.",
+   "vo_window": [
+    0.02,
+    2.29
+   ],
+   "beat": "Shot 18"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_vault",
+   "world_fn": "vault",
+   "keys": [
+    [
+     0.15,
+     "crack of light"
+    ],
+    [
+     0.9,
+     "Manga Rare in a glass case, beams + dust"
+    ],
+    [
+     2.0,
+     "AMONG THE RAREST"
+    ],
+    [
+     5.85,
+     "reticle locks, camera flashes: MOST WANTED"
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.15,
+     "impact",
+     0.35
+    ],
+    [
+     0.2,
+     "whoosh2",
+     0.3
+    ],
+    [
+     5.8,
+     "switch",
+     0.5
+    ],
+    [
+     6.15,
+     "flash",
+     0.45
+    ],
+    [
+     6.47,
+     "flash",
+     0.4
+    ],
+    [
+     6.75,
+     "flash",
+     0.4
+    ]
+   ],
+   "world": {
+    "want": 5.8
+   },
+   "dur": 7.44,
+   "vo": "Kenapa Manga Rare spesial? Ini salah satu kartu yang paling langka di One Piece Card Game, dan paling diburu kolektor.",
+   "caption": "Why are Manga Rares special? They're among the rarest cards in the One Piece Card Game, and the most hunted by collectors.",
+   "vo_window": [
+    0.18,
+    7.44
+   ],
+   "caption_groups": [
+    [
+     "Why are Manga Rares special?",
+     0.18,
+     1.48
+    ],
+    [
+     "They're among the rarest cards in the One Piece Card Game,",
+     1.48,
+     5.73
+    ],
+    [
+     "and the most hunted by collectors.",
+     5.73,
+     7.44
+    ]
+   ],
+   "beat": "Shot 19"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_comic",
+   "world_fn": "comicpage",
+   "keys": [
+    [
+     0.1,
+     "manga panels fly in, b/w"
+    ],
+    [
+     1.2,
+     "gutters close, colour floods"
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.35
+    ],
+    [
+     1.3,
+     "ding",
+     0.3
+    ]
+   ],
+   "dur": 1.99,
+   "vo": "Latarnya penuh panel manga, kayak halaman komik yang jadi kartu!",
+   "caption": "The background is full of manga panels, like a comic page turned into a card!",
+   "vo_window": [
+    0.02,
+    1.81
+   ],
+   "beat": "Shot 20"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ring",
+   "world_fn": "payoff",
+   "keys": [
+    [
+     0.4,
+     "ring"
+    ],
+    [
+     2.4,
+     "fan"
+    ]
+   ],
+   "trans": "iris",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.1,
+     "whoosh2",
+     0.3
+    ],
+    [
+     1.8,
+     "ding",
+     0.3
+    ]
+   ],
+   "badges": [
+    {
+     "text": "MANGA RARE · COMIC PARALLEL",
+     "at": 0.2,
+     "hl": true
+    }
+   ],
+   "world": {
+    "at": [
+     0.1,
+     0.6,
+     1.1
+    ],
+    "fan": 1.8,
+    "cards": [
+     "jp_kuzan_manga.png",
+     "jp_borsalino_manga.png",
+     "jp_sakazuki_manga.png"
+    ],
+    "sub": "3 MANGA RARES · ONE SET · A FIRST"
+   },
+   "dur": 5.2,
+   "vo": "Dan OP-16 jadi set pertama dengan tiga Manga Rare sekaligus: tiga admiral Marineford!",
+   "caption": "And OP-16 is the first set with three Manga Rares at once: the three admirals of Marineford!",
+   "vo_window": [
+    0.18,
+    5.02
+   ],
+   "caption_groups": [
+    [
+     "And OP-16 is the first set with three Manga Rares at once:",
+     0.18,
+     3.48
+    ],
+    [
+     "the three admirals of Marineford!",
+     3.48,
+     5.02
+    ]
+   ],
+   "beat": "Shot 21"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_battle",
+   "world_fn": "bigbattle",
+   "keys": [
+    [
+     0.3,
+     "two armies charge"
+    ],
+    [
+     0.62,
+     "clash: lightning + shockwave"
+    ],
+    [
+     1.5,
+     "hold the line, sweep"
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.45
+    ],
+    [
+     0.62,
+     "impact",
+     0.6
+    ],
+    [
+     0.64,
+     "glitch",
+     0.3
+    ],
+    [
+     1.5,
+     "ding",
+     0.3
+    ]
+   ],
+   "badges": [
+    {
+     "text": "IN STOCK · KARD AVENUE",
+     "at": 0.9,
+     "hl": true
+    }
+   ],
+   "world": {
+    "clash": 0.62
+   },
+   "dur": 3.606,
+   "vo": "Kartunya, dan kartu OP-16 lainnya, ada di Kard Avenue!",
+   "caption": "These cards, and more OP-16, are at Kard Avenue!",
+   "vo_window": [
+    0.18,
+    3.43
+   ],
+   "beat": "Shot 22"
+  },
+  {
+   "type": "end_card",
+   "img": "23_follow_us_cta.jpg",
+   "punch": 0.4,
+   "dur": 3.622,
+   "vo": "Follow Kard Avenue, dan download aplikasinya sekarang.",
+   "caption": "Follow Kard Avenue, and download the app now.",
+   "vo_window": [
+    0.18,
+    3.13
+   ],
+   "beat": "Shot 23"
+  }
+ ],
+ "post_caption": "Bayangin rebutan jabatan... tapi wawancaranya duel sepuluh hari. 🧊🌋\n\nKuzan (OP16-063) dan Sakazuki (OP16-065) Manga Rare dari One Piece Card Game OP-16 The Time of Battle, versi Jepang, ada di Kard Avenue.\n\nKamu tim Aokiji atau tim Akainu? Tulis di komentar 👇\n\nDownload Kard Avenue di Google Play & App Store\n\n#kardavenue #reels #onepiececardgame #onepiecetcg #optcg #op16 #thetimeofbattle #aokiji #akainu #kuzan #punkhazard #tcgindonesia"
+}
