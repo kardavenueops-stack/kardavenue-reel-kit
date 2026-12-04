@@ -13,7 +13,7 @@ Produces a 9:16, 45–60s card-story Reel for Kard Avenue in the thefinecard sty
 - Do NOT use older engines or the old editing style (coverflow-only shots, basic pans and zooms without worlds). **Exception: the Video 11 editorial scene style stays approved** (`macro3d` article/card-text shots with `highlight` / `lift`, `follow` camera, `noir` + `spot`), and can be mixed with world shots.
 - Every other shot is a v3.9 world: 3D cards in noir / arena / ink / manga worlds, focus lines, impact frames, ink bursts, light sweeps, whip / glitch / zoom cuts.
 - Before building, check the version line at the top of `engine/kard_reel.py`. If it isn't v3.9, stop and ask the user for the latest kit instead of continuing.
-- Anime clips (if used): near full screen but not over-cropped (show at least about half the frame width); the bottom gradient covers burned-in subtitles only.
+- Anime clips (if used): follow the anime-clip format below (`clipfs`: full screen around the subject, no letterbox, subtitles and watermark cleaned out). The older `clipfull` rules (Hard rules) are only for short Reel 1-style inserts.
 
 ## Anime-clip reel format (default for One Piece / Pokémon / Riftbound story reels, playbook §24)
 
