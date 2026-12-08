@@ -656,24 +656,6 @@ Approved on 26 Nov 2026 (Video 18 v4). This builds on v3.8.1 from `kardavenueops
 - **`tools/cover_v18.py`:** the Video 18 cover (card-focused layout, B/W manga-cover wall). The hero can be a person cut-out, with the held art swapped for a card through a perspective warp. Clean any leftover photo background from the mask, and check the body isn't chopped.
 - **`examples/video18/reel_trial.json`:** the trial config. The first two main scenes are replaced by one 6.0s hook, and the VO is the new hook plus the main VO from 7.04s.
 
-## `living.py` (new)
-
-- **Layers:**
-  - the character layer, traced along its black outline (whole character, no straight cuts)
-  - an inpainted plate (`grow`, `sharp=True` for tight clean fills)
-  - locked text and frame on top
-- **Camera-only motion.** The rigs, bounces, trails and ghost hands are off because they looked funny. `use_rig` must be set explicitly to use a rig. `sharp=True` on a shot turns the focus band off.
-- **`reveal=(t0, t1, n)`:** the background art lights up wedge by wedge around the figure. It was used for "the hands kept multiplying" on Crasher Wake's Passion.
-- **Run:** `python3 living.py NAME OUTDIR [--stills | t1 t2 …]`.
-
-## Workflow notes learned on Video 18
-
-- The workspace has only 2 CPUs. Render prerender frames in two halves (`miss[part::2]`), and run each pass in the foreground under 10 minutes. Background jobs get killed when the reply ends.
-- Article highlights: segment the glyph columns of each text line, map the highlighted words to what the VO says at that moment (`silencedetect -32dB d=.08` gives phrase gaps), and highlight in VO order.
-- The top text badge must never overlap the main object, and name titles stay clear of the caption.
-- Canva AI video refuses Pokémon characters (`moderation_rejected`) but makes b-roll without characters. Its download host is blocked in the workspace, so the user has to download the clip.
-- Every preview and render goes on the editor page artifact.
-
 ## 22. Video 19 OP-16 / Reel 1 "Ace vs Akainu" (engine v3.9.2), 1 Dec 2026
 Builds on §16–§21. Full handoff: `references/kard-reel-v3.9.2-handoff.md`. Reference build: `examples/op16/`.
 
