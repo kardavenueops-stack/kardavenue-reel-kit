@@ -50,7 +50,7 @@ The files come from one of these places. Use the first that exists:
 
 | File (skill folder) | Save locally as |
 |---|---|
-| `references/kard-reel-playbook.md` (also `claude/kard-reel-playbook.md` in the Project) | read only — all rules (layout, branding, script, sound, checklist) |
+| `references/kard-reel-playbook.md` (also `claude/kard-reel-playbook.md` in the Project) | read only — all rules (layout, branding, script, sound, checklist); start with §0 Current rules |
 | `engine/kard_reel.py` (v3.9.3) + `engine/worlds.py` + `engine/living.py` | `work/` (keep all three and `fonts/` together; `living.py` imports `worlds.py`) |
 | `engine/editor_template.html` | `work/editor_template.html` |
 | `assets/sfx/*.wav` (the user's sound pack, incl. v3.9.3 `whoosh2`, `bonecrack`, `flash` (every stamp), `ding`, `glitch` (cuts into clips), `gdclick`, `pop`, `rizz` (villain grin), `uiclick` (label pops), `switch` (counter ticks)) | copy into `work/sfx/` (no synthesized sounds; never run an old make_sfx.py) |
@@ -112,7 +112,7 @@ If none of these is available, ask the user to attach the skill zip.
 
 Patterns now also include **Rivalry Lore** (one story per reel, §19). Use the `card_wall` / moving `crowd` look at most once per video. The default length is 60–75 s; `"max_len"` raises the limit for one video when the user asks for a longer cut.
 
-**The playbook always wins.** Old script docs (`claude/video-NN-*.md`) are content records only (facts, lines, asset lists). Voice, register ("kamu"), format, layout and workflow always come from the playbook, even where an old doc says otherwise (e.g. Video 01's "Zandhira" voice and "lo"). If this SKILL.md and the playbook differ, follow the playbook.
+**The playbook always wins.** Old script docs (`claude/video-NN-*.md`) are content records only (facts, lines, asset lists). Voice, register ("kamu"), format, layout and workflow always come from the playbook, even where an old doc says otherwise (e.g. Video 01's "Zandhira" voice and "lo"). If this SKILL.md and the playbook differ, follow the playbook (§0 Current rules first).
 
 **Brand images:** copy `assets/07_kard_logo.png` (white logo, transparent) and `assets/23_follow_us_cta.jpg` (the "FOLLOW US!" call-to-action poster with App Store and Google Play badges) into the video's assets folder. Only if they're missing, ask the user to attach them, once.
 
