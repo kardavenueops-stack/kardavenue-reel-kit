@@ -1,0 +1,2044 @@
+{
+ "assets_dir": "assets",
+ "sfx_dir": "sfx",
+ "logo": "07_kard_logo.png",
+ "caption_mode": "chunks",
+ "chunk_words": 4,
+ "highlight_words": [],
+ "forbidden_words": [
+  "TGA"
+ ],
+ "sfx_gain": 0.6,
+ "sfx_style": "soft",
+ "xfade": 0.2,
+ "stock_confirmed": false,
+ "ig_handle": "@kardavenue",
+ "open_decisions": [],
+ "bokeh": [
+  [
+   250,
+   250,
+   250
+  ],
+  [
+   150,
+   150,
+   150
+  ],
+  [
+   210,
+   210,
+   210
+  ]
+ ],
+ "highlight_sfx_once": true,
+ "camera": {
+  "punch": 0.02,
+  "punch_t": 0.5,
+  "breathe": 0.008,
+  "drift": 3,
+  "base": 1.01,
+  "grade": {
+   "sat": 1.06,
+   "contrast": 1.06
+  }
+ },
+ "badge_sfx": "shutter",
+ "cut_sfx": "swoosh",
+ "caption_style": "plain",
+ "caption_size": 50,
+ "bg_color": [
+  [
+   26,
+   26,
+   26
+  ],
+  [
+   10,
+   10,
+   10
+  ]
+ ],
+ "mono_ui": true,
+ "slam_tint": [
+  20,
+  20,
+  20
+ ],
+ "slam_color": [
+  250,
+  250,
+  250
+ ],
+ "leak_color": [
+  250,
+  250,
+  250
+ ],
+ "voiceover_offset": 0,
+ "max_len": 75,
+ "caption_shadow": "strong",
+ "voiceover": "vo_trial_tight.wav",
+ "title": "Video 25 — Counterfeit Check (Pokémon) — TRIAL",
+ "scenes": [
+  {
+   "type": "prerender",
+   "frames": "../w_binder",
+   "world_fn": "binder3",
+   "keys": [
+    [
+     0.6,
+     "page 1 flips"
+    ],
+    [
+     1.7,
+     "page 2 flips"
+    ],
+    [
+     2.6,
+     "last page"
+    ],
+    [
+     3.64,
+     "fakes revealed: red flash, stamps"
+    ]
+   ],
+   "world": {
+    "pages": [
+     [
+      "show1_c.png",
+      "show2_c.png",
+      "show3_c.png",
+      "jirachi_real_c.png",
+      "show5_c.png",
+      "charizard_real_c.png",
+      "show4_c.png",
+      "show6_c.png",
+      "ultra_real_c.png"
+     ],
+     [
+      "charizard_real_c.png",
+      "show6_c.png",
+      "show5_c.png",
+      "show3_c.png",
+      "ultra_real_c.png",
+      "show1_c.png",
+      "jirachi_real_c.png",
+      "show2_c.png",
+      "show4_c.png"
+     ],
+     [
+      "show4_c.png",
+      "jirachi_real_c.png",
+      "show1_c.png",
+      "show6_c.png",
+      "charizard_real_c.png",
+      "show2_c.png",
+      "show5_c.png",
+      "ultra_real_c.png",
+      "show3_c.png"
+     ],
+     [
+      "show2_c.png",
+      "show3_c.png",
+      "ultra_real_c.png",
+      "show5_c.png",
+      "show4_c.png",
+      "jirachi_real_c.png",
+      "show6_c.png",
+      "charizard_real_c.png",
+      "show1_c.png"
+     ],
+     [
+      "show1_c.png",
+      "caterpie_card.png",
+      "show2_c.png",
+      "jirachi_real_c.png",
+      "fk_jol.png",
+      "show3_c.png",
+      "charizard_real_c.png",
+      "show5_c.png",
+      "fk_ult.png"
+     ]
+    ],
+    "fakes": [
+     1,
+     4,
+     8
+    ],
+    "flips": [
+     [
+      0,
+      0.7
+     ],
+     [
+      0.7,
+      1.4
+     ],
+     [
+      1.4,
+      2.1
+     ],
+     [
+      2.1,
+      2.85
+     ]
+    ],
+    "fake_at": 3.27,
+    "gap": 0.14
+   },
+   "sfx": [
+    [
+     0.05,
+     "swoosh",
+     0.35
+    ],
+    [
+     0.75,
+     "swoosh",
+     0.35
+    ],
+    [
+     1.45,
+     "swoosh",
+     0.35
+    ],
+    [
+     2.15,
+     "swoosh",
+     0.35
+    ],
+    [
+     3.07,
+     "glitch",
+     0.3
+    ],
+    [
+     3.21,
+     "glitch",
+     0.3
+    ],
+    [
+     3.35,
+     "glitch",
+     0.3
+    ],
+    [
+     3.27,
+     "impact",
+     0.5
+    ],
+    [
+     3.27,
+     "flash",
+     0.5
+    ],
+    [
+     3.41,
+     "flash",
+     0.5
+    ],
+    [
+     3.55,
+     "flash",
+     0.5
+    ]
+   ],
+   "dur": 4.15,
+   "vo": "Bayangin, sebagian kartu yang kamu punya sekarang… ternyata palsu!",
+   "caption": "Imagine some of the cards you own right now… are fake!",
+   "vo_window": [
+    0.21,
+    3.86
+   ],
+   "caption_groups": [
+    [
+     "Imagine some of the cards you own right now…",
+     0.21,
+     2.66
+    ],
+    [
+     "are fake!",
+     2.89,
+     4.01
+    ]
+   ],
+   "beat": "Shot 1"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_portT",
+   "world_fn": "port",
+   "keys": [
+    [
+     0.3,
+     "night port, customs scan beam"
+    ],
+    [
+     1.9,
+     "doors open: boxes inside"
+    ]
+   ],
+   "world": {
+    "open_at": 1.0,
+    "scan": [
+     0.15,
+     0.95
+    ],
+    "tag_at": 1.6
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.15,
+     "reveal",
+     0.3
+    ],
+    [
+     1.0,
+     "metal_whoosh",
+     0.45
+    ],
+    [
+     1.6,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 2.61,
+   "vo": "Bulan lalu, bea cukai Belanda menemukan",
+   "caption": "Last month, Dutch customs found",
+   "vo_window": [
+    0.16,
+    2.61
+   ],
+   "caption_groups": [
+    [
+     "Last month,",
+     0.16,
+     0.9
+    ],
+    [
+     "Dutch customs found",
+     0.93,
+     2.61
+    ]
+   ],
+   "beat": "Shot 2"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_swarmT",
+   "world_fn": "swarm",
+   "keys": [
+    [
+     0.3,
+     "card storm"
+    ],
+    [
+     1.6,
+     "counter runs"
+    ],
+    [
+     3.2,
+     "1.719.000 · IN ONE CONTAINER"
+    ]
+   ],
+   "world": {
+    "counter": {
+     "a": 0.15,
+     "b": 1.7,
+     "n": 1719000,
+     "y": 1240,
+     "label": "FAKE POKÉMON CARDS"
+    }
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "badges": [
+    {
+     "text": "IN ONE CONTAINER",
+     "at": 2.96,
+     "hl": false
+    }
+   ],
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.4
+    ],
+    [
+     0.2,
+     "switch",
+     0.35
+    ],
+    [
+     0.35,
+     "switch",
+     0.35
+    ],
+    [
+     0.5,
+     "switch",
+     0.35
+    ],
+    [
+     0.6499999999999999,
+     "switch",
+     0.35
+    ],
+    [
+     0.8,
+     "switch",
+     0.35
+    ],
+    [
+     0.95,
+     "switch",
+     0.35
+    ],
+    [
+     1.0999999999999999,
+     "switch",
+     0.35
+    ],
+    [
+     1.25,
+     "switch",
+     0.35
+    ],
+    [
+     1.4,
+     "switch",
+     0.35
+    ],
+    [
+     1.5499999999999998,
+     "switch",
+     0.35
+    ],
+    [
+     1.7,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 3.93,
+   "vo": "satu koma tujuh juta kartu Pokémon palsu, di satu kontainer.",
+   "caption": "1.7 million fake Pokémon cards, in one container.",
+   "vo_window": [
+    0.16,
+    3.79
+   ],
+   "caption_groups": [
+    [
+     "1.7 million fake Pokémon cards,",
+     0.16,
+     2.89
+    ],
+    [
+     "in one container.",
+     2.96,
+     3.93
+    ]
+   ],
+   "beat": "Shot 3"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_tower",
+   "world_fn": "tower",
+   "keys": [
+    [
+     0.3,
+     "stack rising"
+    ],
+    [
+     1.8,
+     "515 M"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.1,
+     "whoosh2",
+     0.4
+    ],
+    [
+     0.2,
+     "switch",
+     0.3
+    ],
+    [
+     0.4,
+     "switch",
+     0.3
+    ],
+    [
+     0.6000000000000001,
+     "switch",
+     0.3
+    ],
+    [
+     0.8,
+     "switch",
+     0.3
+    ],
+    [
+     1.0,
+     "switch",
+     0.3
+    ],
+    [
+     1.2,
+     "switch",
+     0.3
+    ],
+    [
+     1.4000000000000001,
+     "switch",
+     0.3
+    ],
+    [
+     1.6,
+     "switch",
+     0.3
+    ],
+    [
+     1.8,
+     "switch",
+     0.3
+    ],
+    [
+     2.0,
+     "ding",
+     0.3
+    ]
+   ],
+   "dur": 2.55,
+   "vo": "Kalau ditumpuk, lebih tinggi dari lima ratus meter!",
+   "caption": "Stacked up, they'd be over 500 metres tall!",
+   "vo_window": [
+    0.16,
+    2.41
+   ],
+   "beat": "Shot 4"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_quiz",
+   "world_fn": "shell",
+   "keys": [
+    [
+     0.3,
+     "shell game: real + fake backs"
+    ],
+    [
+     1.3,
+     "REAL OR FAKE?"
+    ]
+   ],
+   "world": {
+    "swaps": [
+     0.1,
+     0.6
+    ],
+    "q_at": 0.95
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "swoosh",
+     0.35
+    ],
+    [
+     0.35,
+     "swoosh",
+     0.35
+    ],
+    [
+     0.95,
+     "uiclick",
+     0.4
+    ]
+   ],
+   "dur": 1.63,
+   "vo": "Sekilas, kelihatan asli.",
+   "caption": "At first glance, they look real.",
+   "vo_window": [
+    0.16,
+    1.44
+   ],
+   "beat": "Shot 5"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_list",
+   "world_fn": "deck",
+   "keys": [
+    [
+     0.6,
+     "five checks dealt into a fan"
+    ],
+    [
+     2.5,
+     "SAVE THIS"
+    ]
+   ],
+   "world": {
+    "at": 0.15,
+    "gap": 0.17,
+    "save_at": 2.25
+   },
+   "trans": "page",
+   "xfade_in": 0.25,
+   "sfx": [
+    [
+     0.15,
+     "pop",
+     0.3
+    ],
+    [
+     0.32,
+     "pop",
+     0.3
+    ],
+    [
+     0.49,
+     "pop",
+     0.3
+    ],
+    [
+     0.66,
+     "pop",
+     0.3
+    ],
+    [
+     0.8300000000000001,
+     "pop",
+     0.3
+    ],
+    [
+     2.25,
+     "tap",
+     0.5
+    ],
+    [
+     2.27,
+     "ding",
+     0.3
+    ]
+   ],
+   "dur": 3.06,
+   "vo": "Gimana cara ngeceknya? Ini lima caranya, save video ini!",
+   "caption": "So how do you check? Here are five ways. Save this!",
+   "vo_window": [
+    0.16,
+    2.9
+   ],
+   "caption_groups": [
+    [
+     "So how do you check?",
+     0.16,
+     1.2
+    ],
+    [
+     "Here are five ways. Save this!",
+     1.25,
+     3.05
+    ]
+   ],
+   "beat": "Shot 6"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ch1",
+   "world_fn": "chap",
+   "keys": [
+    [
+     0.1,
+     "01 slams"
+    ],
+    [
+     0.9,
+     "THE BACK"
+    ]
+   ],
+   "world": {
+    "n": "01",
+    "title": "THE BACK",
+    "img": "back_official_c.png",
+    "imgh": 1000,
+    "seed": 5
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.03,
+     "impact",
+     0.45
+    ],
+    [
+     0.2,
+     "whoosh2",
+     0.3
+    ]
+   ],
+   "dur": 1.42,
+   "vo": "Satu, bagian belakang.",
+   "caption": "1. The back.",
+   "vo_window": [
+    0.16,
+    1.38
+   ],
+   "beat": "Shot 7"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_back",
+   "world_fn": "evid",
+   "keys": [
+    [
+     0.4,
+     "print: two backs, FAKE | REAL"
+    ],
+    [
+     2.3,
+     "close-up: real border"
+    ],
+    [
+     3.0,
+     "super close-up: crisp edge"
+    ],
+    [
+     4.7,
+     "super close-up: fake faded edge"
+    ]
+   ],
+   "world": {
+    "img": "ven_c.png",
+    "h": 980,
+    "cam": [
+     [
+      0,
+      755,
+      510,
+      1
+     ],
+     [
+      1.7,
+      790,
+      480,
+      1
+     ],
+     [
+      2.15,
+      820,
+      430,
+      2.4
+     ],
+     [
+      2.9,
+      805,
+      470,
+      4.0
+     ],
+     [
+      3.55,
+      805,
+      600,
+      4.1
+     ],
+     [
+      3.9,
+      705,
+      470,
+      3.0
+     ],
+     [
+      4.6,
+      712,
+      480,
+      4.0
+     ],
+     [
+      5.9,
+      712,
+      610,
+      4.2
+     ]
+    ],
+    "chips": [
+     [
+      "FAKE",
+      "fake",
+      385,
+      25,
+      0.3,
+      1.8
+     ],
+     [
+      "REAL",
+      "real",
+      1123,
+      25,
+      0.45,
+      1.8
+     ]
+    ],
+    "labels": [
+     [
+      "REAL · CRISP BORDER",
+      2.3,
+      1440,
+      36,
+      3.6
+     ],
+     [
+      "FAKE · FADED, INK BLEEDING",
+      4.1,
+      1440
+     ]
+    ],
+    "foot": [
+     "PHOTO: TCGPLAYER",
+     "HOW TO SPOT FAKE POKÉMON CARDS"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.3,
+     "uiclick",
+     0.35
+    ],
+    [
+     2.1,
+     "whoosh2",
+     0.35
+    ],
+    [
+     3.75,
+     "swoosh",
+     0.45
+    ]
+   ],
+   "dur": 5.88,
+   "vo": "Bandingkan dengan kartu asli. Yang asli pinggirannya tegas. Yang palsu pudar, tintanya meluber.",
+   "caption": "Compare it with a real card. The real one has crisp borders. The fake looks faded, with ink bleeding.",
+   "vo_window": [
+    0.16,
+    5.72
+   ],
+   "caption_groups": [
+    [
+     "Compare it with a real card.",
+     0.16,
+     1.52
+    ],
+    [
+     "The real one has crisp borders.",
+     1.91,
+     3.44
+    ],
+    [
+     "The fake looks faded,",
+     3.59,
+     4.9
+    ],
+    [
+     "with ink bleeding.",
+     4.95,
+     5.87
+    ]
+   ],
+   "beat": "Shot 8"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ch2",
+   "world_fn": "chap",
+   "keys": [
+    [
+     0.1,
+     "02 slams"
+    ],
+    [
+     0.6,
+     "SPELLING"
+    ]
+   ],
+   "world": {
+    "n": "02",
+    "title": "SPELLING",
+    "seed": 8
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.03,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 0.88,
+   "vo": "Dua, ejaan.",
+   "caption": "2. Spelling.",
+   "vo_window": [
+    0.16,
+    0.82
+   ],
+   "beat": "Shot 9"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_cater",
+   "world_fn": "pair",
+   "keys": [
+    [
+     0.3,
+     "fake | official"
+    ],
+    [
+     1.0,
+     "lift: Caterpie"
+    ],
+    [
+     1.9,
+     "lift: Charizard art"
+    ]
+   ],
+   "world": {
+    "a": "caterpie_card.png",
+    "b": "charizard_real_c.png",
+    "h": 640,
+    "lifts": [
+     [
+      0,
+      0.07,
+      0.06,
+      0.55,
+      0.15,
+      0.71,
+      1.51
+     ],
+     [
+      0,
+      0.06,
+      0.14,
+      0.96,
+      0.6,
+      2.06,
+      0
+     ],
+     [
+      1,
+      0.06,
+      0.1,
+      0.95,
+      0.53,
+      2.06,
+      0
+     ]
+    ],
+    "names": [
+     "FAKE PHOTO",
+     "OFFICIAL CARD"
+    ],
+    "foot": [
+     "FAKE: PHOTO TCGPLAYER",
+     "REAL: CHARIZARD-EX · XY EVOLUTIONS 12/108"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     1.0,
+     "tap",
+     0.4
+    ],
+    [
+     1.9,
+     "tap",
+     0.4
+    ]
+   ],
+   "dur": 2.56,
+   "vo": "Kartu ini namanya Caterpie, tapi gambarnya Charizard.",
+   "caption": "This one says Caterpie, but the art is Charizard.",
+   "vo_window": [
+    0.16,
+    2.52
+   ],
+   "caption_groups": [
+    [
+     "This one says Caterpie,",
+     0.16,
+     1.46
+    ],
+    [
+     "but the art is Charizard.",
+     1.51,
+     2.56
+    ]
+   ],
+   "beat": "Shot 10"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_jolt",
+   "world_fn": "evid",
+   "keys": [
+    [
+     0.4,
+     "print: fake Jolteon"
+    ],
+    [
+     2.4,
+     "close-up: Reevee"
+    ],
+    [
+     3.1,
+     "super close-up: Reevee"
+    ],
+    [
+     4.5,
+     "super close-up: Pokemon (no é)"
+    ],
+    [
+     5.3,
+     "WATCH OUT"
+    ]
+   ],
+   "world": {
+    "img": "jol_c.png",
+    "h": 980,
+    "cam": [
+     [
+      0,
+      490,
+      533,
+      1
+     ],
+     [
+      1.7,
+      474,
+      300,
+      1
+     ],
+     [
+      2.05,
+      474,
+      150,
+      2.6
+     ],
+     [
+      2.8,
+      474,
+      150,
+      4.2
+     ],
+     [
+      3.25,
+      480,
+      160,
+      4.3
+     ],
+     [
+      3.6,
+      532,
+      840,
+      2.8
+     ],
+     [
+      4.3,
+      532,
+      840,
+      4.2
+     ],
+     [
+      5.65,
+      532,
+      840,
+      4.5
+     ]
+    ],
+    "labels": [
+     [
+      "EVOLVES FROM \"REEVEE\"?",
+      2.15,
+      1440,
+      36,
+      3.25
+     ],
+     [
+      "\"POKEMON\" · NO É",
+      3.8,
+      1440
+     ]
+    ],
+    "stamps": [
+     [
+      "WATCH OUT",
+      4.93,
+      540,
+      1260,
+      -9,
+      92
+     ]
+    ],
+    "impact": [
+     4.93
+    ],
+    "foot": [
+     "PHOTO: TCGPLAYER",
+     "HOW TO SPOT FAKE POKÉMON CARDS"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     2.0,
+     "whoosh2",
+     0.4
+    ],
+    [
+     3.45,
+     "swoosh",
+     0.4
+    ],
+    [
+     4.93,
+     "flash",
+     0.6
+    ]
+   ],
+   "dur": 5.65,
+   "vo": "Jolteon ini berevolusi dari \"Reevee\". Dan Pokémon tanpa aksen di huruf e? Waspada!",
+   "caption": "This Jolteon \"evolves from Reevee\". And Pokémon with no accent on the e? Watch out!",
+   "vo_window": [
+    0.16,
+    5.49
+   ],
+   "caption_groups": [
+    [
+     "This Jolteon \"evolves from Reevee\".",
+     0.16,
+     2.91
+    ],
+    [
+     "And Pokémon with no accent on the e?",
+     2.96,
+     4.88
+    ],
+    [
+     "Watch out!",
+     4.93,
+     5.64
+    ]
+   ],
+   "beat": "Shot 11"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ch3",
+   "world_fn": "chap",
+   "keys": [
+    [
+     0.1,
+     "03 slams"
+    ],
+    [
+     0.7,
+     "SMALL DETAILS"
+    ]
+   ],
+   "world": {
+    "n": "03",
+    "title": "SMALL DETAILS",
+    "img": "jirachi_real_c.png",
+    "imgh": 980,
+    "yaw": [
+     -0.8,
+     0.2
+    ],
+    "seed": 11
+   },
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.03,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 1.03,
+   "vo": "Tiga, detail kecil.",
+   "caption": "3. Small details.",
+   "vo_window": [
+    0.16,
+    0.91
+   ],
+   "beat": "Shot 12"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_jfake",
+   "world_fn": "split",
+   "keys": [
+    [
+     0.6,
+     "split fake/real, both cards"
+    ],
+    [
+     2.0,
+     "art beyond the frame"
+    ],
+    [
+     3.3,
+     "height"
+    ],
+    [
+     4.3,
+     "\"Active\" line break"
+    ],
+    [
+     6.6,
+     "PocketMonster vs Pokémon"
+    ]
+   ],
+   "world": {
+    "img": "jir_c.png",
+    "spots": [
+     [
+      0,
+      358,
+      330,
+      1110,
+      320,
+      "",
+      2.3,
+      0
+     ],
+     [
+      1.45,
+      394,
+      140,
+      1144,
+      116,
+      "ART BEYOND THE FRAME"
+     ],
+     [
+      2.82,
+      420,
+      478,
+      1162,
+      470,
+      "HEIGHT · HT 1'0\" VS HT 1'"
+     ],
+     [
+      3.75,
+      118,
+      600,
+      872,
+      594,
+      "\"ACTIVE\" LINE BREAK",
+      1.6,
+      175
+     ],
+     [
+      5.05,
+      474,
+      572,
+      1219,
+      568,
+      "\"POCKETMONSTER\" VS \"POKÉMON\"",
+      1.45,
+      190
+     ]
+    ],
+    "foot": [
+     "PHOTO: TCGPLAYER",
+     "HOW TO SPOT FAKE POKÉMON CARDS"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     1.45,
+     "swoosh",
+     0.3
+    ],
+    [
+     2.82,
+     "swoosh",
+     0.3
+    ],
+    [
+     3.75,
+     "swoosh",
+     0.3
+    ],
+    [
+     5.05,
+     "swoosh",
+     0.3
+    ]
+   ],
+   "dur": 7.48,
+   "vo": "Di Jirachi palsu ini, gambarnya nggak keluar bingkai, tingginya beda, dan letak teksnya geser. Bahkan ada tulisan \"PocketMonster\"!",
+   "caption": "On this fake Jirachi, the art doesn't break the frame, the height is wrong, and the text is shifted. It even says \"PocketMonster\"!",
+   "vo_window": [
+    0.16,
+    7.32
+   ],
+   "caption_groups": [
+    [
+     "On this fake Jirachi,",
+     0.16,
+     1.57
+    ],
+    [
+     "the art doesn't break the frame,",
+     1.6,
+     2.94
+    ],
+    [
+     "the height is wrong,",
+     2.97,
+     3.87
+    ],
+    [
+     "and the text is shifted.",
+     3.9,
+     5.13
+    ],
+    [
+     "It even says \"PocketMonster\"!",
+     5.2,
+     7.47
+    ]
+   ],
+   "beat": "Shot 13"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ch4",
+   "world_fn": "chap",
+   "keys": [
+    [
+     0.1,
+     "04 slams"
+    ],
+    [
+     0.6,
+     "FOIL PATTERN"
+    ]
+   ],
+   "world": {
+    "n": "04",
+    "title": "FOIL PATTERN",
+    "seed": 14
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.03,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 1.14,
+   "vo": "Empat, pola foil.",
+   "caption": "4. Foil pattern.",
+   "vo_window": [
+    0.16,
+    1.1
+   ],
+   "beat": "Shot 14"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ultra",
+   "world_fn": "evid",
+   "keys": [
+    [
+     0.3,
+     "print: fake | real gold Ultra Ball"
+    ],
+    [
+     1.2,
+     "close-up: real card"
+    ],
+    [
+     2.2,
+     "super close-up: gold texture"
+    ],
+    [
+     3.2,
+     "whip: fake foil"
+    ],
+    [
+     4.4,
+     "super close-up: fake pattern"
+    ]
+   ],
+   "world": {
+    "img": "ult_c.png",
+    "h": 980,
+    "cam": [
+     [
+      0,
+      780,
+      495,
+      1
+     ],
+     [
+      0.45,
+      1175,
+      470,
+      1
+     ],
+     [
+      0.9,
+      1175,
+      470,
+      2.2
+     ],
+     [
+      1.6,
+      1150,
+      400,
+      3.8
+     ],
+     [
+      2.6,
+      1215,
+      540,
+      4.2
+     ],
+     [
+      2.9,
+      400,
+      450,
+      3.0
+     ],
+     [
+      3.5,
+      380,
+      450,
+      3.8
+     ],
+     [
+      4.94,
+      420,
+      570,
+      4.2
+     ]
+    ],
+    "chips": [
+     [
+      "FAKE",
+      "fake",
+      380,
+      20,
+      0.2,
+      0.8
+     ],
+     [
+      "REAL",
+      "real",
+      1175,
+      20,
+      0.25,
+      0.8
+     ]
+    ],
+    "labels": [
+     [
+      "REAL · TEXTURED GOLD",
+      1.0,
+      1440,
+      36,
+      2.75
+     ],
+     [
+      "FAKE · DIFFERENT PATTERN",
+      3.05,
+      1440
+     ]
+    ],
+    "foot": [
+     "PHOTO: TCGPLAYER",
+     "HOW TO SPOT FAKE POKÉMON CARDS"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.2,
+     "uiclick",
+     0.35
+    ],
+    [
+     0.9,
+     "whoosh2",
+     0.35
+    ],
+    [
+     2.75,
+     "swoosh",
+     0.45
+    ]
+   ],
+   "dur": 4.94,
+   "vo": "Ultra Ball emas yang asli punya kilau emas bertekstur. Yang palsu? Polanya beda total.",
+   "caption": "The real gold Ultra Ball has a textured gold shine. The fake? A totally different pattern.",
+   "vo_window": [
+    0.16,
+    4.78
+   ],
+   "caption_groups": [
+    [
+     "The real gold Ultra Ball has a textured gold shine.",
+     0.16,
+     2.87
+    ],
+    [
+     "The fake?",
+     2.92,
+     3.51
+    ],
+    [
+     "A totally different pattern.",
+     3.66,
+     4.93
+    ]
+   ],
+   "beat": "Shot 15"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ch5",
+   "world_fn": "chap",
+   "keys": [
+    [
+     0.1,
+     "05 slams"
+    ],
+    [
+     0.6,
+     "CORE LAYER"
+    ]
+   ],
+   "world": {
+    "n": "05",
+    "title": "CORE LAYER",
+    "seed": 19
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.03,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 1.14,
+   "vo": "Lima, lapisan tengah.",
+   "caption": "5. The core layer.",
+   "vo_window": [
+    0.16,
+    1.1
+   ],
+   "beat": "Shot 16"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_edge",
+   "world_fn": "evid",
+   "keys": [
+    [
+     0.3,
+     "print: real vs fake edge"
+    ],
+    [
+     1.5,
+     "loupe: thin dark line"
+    ]
+   ],
+   "world": {
+    "img": "edge.png",
+    "h": 620,
+    "loupe": [
+     [
+      0,
+      410,
+      690,
+      0,
+      2.8
+     ],
+     [
+      0.45,
+      410,
+      690,
+      0,
+      2.8
+     ],
+     [
+      0.7,
+      410,
+      690,
+      210,
+      2.8
+     ],
+     [
+      2.5,
+      400,
+      700,
+      210,
+      2.8
+     ]
+    ],
+    "labels": [
+     [
+      "THIN DARK LINE",
+      1.4,
+      1440
+     ]
+    ],
+    "foot": [
+     "PHOTO: SAYS",
+     "REAL CARD (LEFT) · FAKE (RIGHT) · SIDE EDGE"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.7,
+     "swoosh",
+     0.4
+    ]
+   ],
+   "dur": 2.48,
+   "vo": "Di sisi kartu asli ada garis gelap tipis,",
+   "caption": "Real cards show a thin dark line on the edge,",
+   "vo_window": [
+    0.16,
+    2.44
+   ],
+   "beat": "Shot 17"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_layers",
+   "world_fn": "layers2",
+   "keys": [
+    [
+     0.2,
+     "layers split"
+    ],
+    [
+     0.9,
+     "light from below"
+    ],
+    [
+     2.0,
+     "real blocks / fake glows"
+    ]
+   ],
+   "world": {
+    "beam_at": 0.4
+   },
+   "trans": "focus",
+   "xfade_in": 0.25,
+   "sfx": [
+    [
+     0.1,
+     "whoosh2",
+     0.3
+    ],
+    [
+     0.4,
+     "reveal",
+     0.35
+    ]
+   ],
+   "dur": 2.67,
+   "vo": "yang bikin kartunya hampir nggak tembus cahaya.",
+   "caption": "so they barely let light through.",
+   "vo_window": [
+    0.16,
+    2.51
+   ],
+   "beat": "Shot 18"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_latios",
+   "world_fn": "evid",
+   "keys": [
+    [
+     0.3,
+     "print: original vs counterfeit, hard to tell"
+    ],
+    [
+     1.6,
+     "light sweep"
+    ]
+   ],
+   "world": {
+    "img": "latios.png",
+    "h": 760,
+    "yaw": [
+     -0.12,
+     0.06
+    ],
+    "foot": [
+     "PHOTO: CARDMARKET",
+     "GOOD FAKES LOOK ALMOST THE SAME"
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0,
+     "glitch",
+     0.35
+    ]
+   ],
+   "dur": 2.11,
+   "vo": "Tapi ingat, kartu palsu sekarang makin rapi.",
+   "caption": "But remember, fakes keep getting better.",
+   "vo_window": [
+    0.16,
+    2.07
+   ],
+   "caption_groups": [
+    [
+     "But remember,",
+     0.16,
+     0.7
+    ],
+    [
+     "fakes keep getting better.",
+     0.75,
+     2.11
+    ]
+   ],
+   "beat": "Shot 19"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_checkall",
+   "world_fn": "deck2",
+   "keys": [
+    [
+     0.4,
+     "ticks"
+    ],
+    [
+     1.4,
+     "all five"
+    ]
+   ],
+   "world": {
+    "ticks": [
+     0.15,
+     0.3,
+     0.45,
+     0.6,
+     0.75
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.15,
+     "gdclick",
+     0.4
+    ],
+    [
+     0.3,
+     "gdclick",
+     0.4
+    ],
+    [
+     0.44999999999999996,
+     "gdclick",
+     0.4
+    ],
+    [
+     0.6,
+     "gdclick",
+     0.4
+    ],
+    [
+     0.75,
+     "gdclick",
+     0.4
+    ]
+   ],
+   "dur": 1.7,
+   "vo": "Satu tes saja belum cukup.",
+   "caption": "One test isn't enough.",
+   "vo_window": [
+    0.16,
+    1.54
+   ],
+   "beat": "Shot 20"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_micro",
+   "world_fn": "photo",
+   "keys": [
+    [
+     0.2,
+     "pan left"
+    ],
+    [
+     1.3,
+     "pan middle"
+    ],
+    [
+     2.3,
+     "pan right"
+    ]
+   ],
+   "world": {
+    "img": "ka_micro.jpg",
+    "wobble": false,
+    "path": [
+     [
+      0,
+      420,
+      800,
+      1380,
+      0
+     ],
+     [
+      2.6,
+      1180,
+      800,
+      1380,
+      0
+     ]
+    ],
+    "foot": [
+     "KARD AVENUE",
+     "EVERY CARD CHECKED BEFORE IT SHIPS"
+    ]
+   },
+   "trans": "leak",
+   "xfade_in": 0.25,
+   "sfx": [
+    [
+     0.2,
+     "whoosh2",
+     0.3
+    ]
+   ],
+   "dur": 2.52,
+   "vo": "Cara paling aman? Beli dari tempat yang jelas.",
+   "caption": "Safest way? Buy from a trusted place.",
+   "vo_window": [
+    0.16,
+    2.46
+   ],
+   "caption_groups": [
+    [
+     "Safest way?",
+     0.16,
+     1.08
+    ],
+    [
+     "Buy from a trusted place.",
+     1.13,
+     2.52
+    ]
+   ],
+   "beat": "Shot 21"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ring",
+   "world_fn": "ring",
+   "keys": [
+    [
+     0.4,
+     "showcase ring"
+    ],
+    [
+     2.45,
+     "AUTHENTIC"
+    ]
+   ],
+   "world": {
+    "stamp_at": 2.16
+   },
+   "trans": "zoom",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.1,
+     "whoosh2",
+     0.35
+    ],
+    [
+     2.16,
+     "flash",
+     0.6
+    ],
+    [
+     2.18,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 2.87,
+   "vo": "Di Kard Avenue, setiap kartu dijamin authentic.",
+   "caption": "At Kard Avenue, every card is guaranteed authentic.",
+   "vo_window": [
+    0.16,
+    2.78
+   ],
+   "caption_groups": [
+    [
+     "At Kard Avenue,",
+     0.16,
+     1.04
+    ],
+    [
+     "every card is guaranteed authentic.",
+     1.02,
+     2.87
+    ]
+   ],
+   "beat": "Shot 22"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_guar",
+   "world_fn": "photo",
+   "keys": [
+    [
+     0.2,
+     "close on KARD AVENUE lettering"
+    ],
+    [
+     1.0,
+     "pull back + tilt down"
+    ],
+    [
+     1.7,
+     "GUARANTEED"
+    ]
+   ],
+   "world": {
+    "img": "ka_box.jpg",
+    "path": [
+     [
+      0,
+      1080,
+      330,
+      620,
+      0
+     ],
+     [
+      2.3,
+      900,
+      900,
+      1500,
+      0
+     ]
+    ],
+    "stamps": [
+     [
+      "GUARANTEED",
+      1.38,
+      540,
+      1180,
+      -8,
+      100
+     ]
+    ],
+    "impact": [
+     1.38
+    ],
+    "foot": [
+     "KARD AVENUE",
+     "AUTHENTIC. GUARANTEED."
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     1.38,
+     "flash",
+     0.6
+    ],
+    [
+     1.4,
+     "impact",
+     0.5
+    ]
+   ],
+   "dur": 2.26,
+   "vo": "Seratus persen asli, guaranteed!",
+   "caption": "100% real, guaranteed!",
+   "vo_window": [
+    0.16,
+    2.1
+   ],
+   "caption_groups": [
+    [
+     "100% real,",
+     0.16,
+     1.28
+    ],
+    [
+     "guaranteed!",
+     1.38,
+     2.25
+    ]
+   ],
+   "beat": "Shot 23"
+  },
+  {
+   "type": "end_card",
+   "img": "23_follow_us_cta.jpg",
+   "punch": 0.4,
+   "dur": 3.62,
+   "vo": "Follow Kard Avenue, dan download aplikasinya sekarang!",
+   "caption": "Follow Kard Avenue, and download the app now.",
+   "vo_window": [
+    0.16,
+    3.12
+   ],
+   "beat": "Shot 24"
+  }
+ ],
+ "post_caption": "1,7 juta kartu Pokémon palsu ketahuan di satu kontainer 😳\n\nIni 5 cara cek kartu palsu: bagian belakang, ejaan, detail kecil, pola foil, dan lapisan tengah. Save biar nggak ketipu!\n\nDi Kard Avenue, setiap kartu authentic & guaranteed. Download Kard Avenue di Google Play & App Store\n\nSumber: Douane Nederland (Nov 2026) · Foto: TCGplayer, SAYS, Cardmarket\n\n#kardavenue #reels #pokemon #pokemontcg #pokemonindonesia"
+}

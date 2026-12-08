@@ -804,3 +804,14 @@ Helpers: `put_stamp` (solid worn rubber stamp, `overlay=` for see-through), `mhi
 - **Length:** the general default is now **60–75 s** (matches recent approved reels); anime-clip reels aim for 65–70 s within it. Script about 135–170 VO words (measured: Reel 1 = 125 words / 56 s, Reel 2 = 161 words / 69.5 s, ≈2.2–2.3 words/s with tightened pauses); anime-clip reels ≈145–165 words, leaving room for clip sound and character moments. The engine `check` accepts 45–75 s so older reference configs still pass; `max_len` raises the limit for one video.
 - **Flashes:** the `burst` transition and `mhit` manga impact frames are exempt from the one-white-flash rule; `flash.wav` on stamps is a sound only. The limit still applies to full-screen white-outs elsewhere.
 - **Pace:** anime inserts may run 3–5 s; card/world shots keep "longest about 4 s".
+
+## 25. Video 25 Counterfeit Check (main + trial, `cf_worlds.py`, engine v3.9.3), approved 8 Dec 2026
+
+Full notes: `examples/video25/README.md`.
+- **Animated/vector explainer worlds (the user loved them):** `swarm` (3D card storm + counter), `dive`, `port` (drawn 3D container + scan), `tower` (metre counter), `shell`, `deck`/`deck2`, `chap`, `layers2` (full-frame card cross-section), `binder3` (3D page-turning binder), `ring`. Use one whenever a line has no strong photo.
+- **Hook rule (boss):** relate to the viewer first (their own collection), then the news as proof.
+- **Camera:** nonstop movement (no stop-start, no camera that moves only while something else animates); gentle ~1 s pushes onto details; tiny shake; try new viewpoints (frog's eye → first-person POV).
+- **Physics and continuity:** objects never vanish (turned pages stay on the left); check mirrored text/backs on full-resolution crops before rendering.
+- **Evidence photos:** close-up → super close-up on the real photographed card; light only what the VO names; split screens and diagrams cover the full canvas; one magnifier spot active at a time.
+- **Workflow:** revised shots alone on the Revised Shots page → approval → full render; preview re-encoded under 32 MiB.
+
