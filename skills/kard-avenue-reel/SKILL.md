@@ -39,7 +39,7 @@ Approved by the boss on OP-16 Reel 2 "Es Lawan Magma" (4 Dec 2026): every simila
 
 ## 0. Load the house rules and engine (do this first, once per chat)
 
-**Before starting any reel:** read the project memory file `areas/kard-avenue-reels.md` and playbook §16–§25. **After the user approves a video:** write what was learned (revisions asked for, what worked) back to that memory file and to the playbook, so the same revision never has to be asked twice.
+**Before starting any reel:** read the project memory file `areas/kard-avenue-reels.md`, playbook **§0 Current rules** (the summary of everything in force) and the newest numbered section (now §25); open the older sections only for the details a video needs. **After the user approves a video:** write what was learned (revisions asked for, what worked) back to that memory file and to the playbook (a new numbered section **and** an update to §0 Current rules in the same commit), so the same revision never has to be asked twice.
 
 The files come from one of these places. Use the first that exists:
 

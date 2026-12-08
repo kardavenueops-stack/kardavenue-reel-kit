@@ -4,11 +4,96 @@ Instructions for making Kard Avenue card-story Reels with Claude. Read this firs
 
 **This playbook always wins.** Older script docs (`claude/video-NN-*.md`) are content records only: their facts, lines and assets can be reused, but voice, register ("kamu"), format, layout and workflow always come from this file, even where an old doc says otherwise (e.g. Video 01's "Zandhira" / "lo").
 
-Reference style: `claude/reference-thefinecard-style.md`.
-Engine (v2.1, config-driven): `claude/kard-reel-renderer.py` (save as `kard_reel.py`) + `claude/kard-reel-editor-template.html` (save as `editor_template.html` next to it) + `claude/kard-reel-sfx.py`.
-Example config: `claude/kard-reel-example-config.json` (the Chinese Sylveon reel).
+Reference style: `references/reference-thefinecard-style.md`.
+Engine, world libraries, tools and example configs live in the GitHub repo `kardavenueops-stack/kardavenue-reel-kit` (`skills/kard-avenue-reel/`); see §0.
 
 ---
+
+## 0. CURRENT RULES (read first) — updated 8 Dec 2026
+
+This section is the summary of what applies now. Where an older section disagrees, this one wins; §13–§25 below are the history and the detailed notes behind each rule. **Whoever adds a new numbered section must update this section in the same commit.** Also read the project memory file `areas/kard-avenue-reels.md` (per-video feedback) and the newest numbered section.
+
+### Engine and worlds
+- `engine/kard_reel.py` **v3.9.3** with prerender worlds (repo `kardavenueops-stack/kardavenue-reel-kit`, `skills/kard-avenue-reel/`). If the version line isn't v3.9, stop and ask for the latest kit. Never use the old Project engine files.
+- World libraries: `worlds.py` → `op16_worlds.py` (the `examples/op16_reel2/` copy) → `glow_worlds.py` → `dvn_worlds.py`; `cf_worlds.py` also builds on `op16_worlds.py`. Start from the newest library that fits; put any new motion in a new `*_worlds.py` on top. Never edit the engine core in a video chat; engine changes go through the skill-update chat.
+- The Video 11 editorial scenes stay approved and mix with world shots: article / card-text close-ups with the highlighter, camera following the text, noir + spotlight (§16, §18).
+- Animated/vector explainer worlds (`cf_worlds.py`) whenever a line has no strong photo: numbers, places, processes, the viewer's own collection (§25).
+
+### Pick the format by topic (never the same pattern twice in a row)
+| Topic | Format |
+|---|---|
+| One Piece / Pokémon / Riftbound story or lore | **Anime-clip reel** (§24), 2–3 moments, split big lore into a series |
+| News, how-to, education ("your collection") | Explainer worlds (§25) |
+| One illustrator / mangaka | Artist Spotlight (§16, §21) |
+| Several artists, then vs now | Debut vs Now / Glow Up (§23) |
+| Top-N, data | Ranked Countdown (§17) |
+| Rivals / one lore story | Rivalry Lore (§19) |
+| New set and its products | Set preview (§15) |
+| Engagement polls | "Pilih Satu" this-or-that (memory, Video 24) |
+Every video gets at least one new motion and one heavy effect. Mix eras and cards; don't repeat the same card scene after scene.
+
+### Hook
+- **Relate to the viewer first** (their collection, their cards, something they do), **then the news or fact as proof**. Boss rule, 8 Dec 2026.
+- Don't make it too obvious: hide the answer, lead with the surprise; never tell viewers they already know it. News hooks must be fresh (not months old).
+- A card opener is a **reversed fly-over** (starts close, pulls back and tips away), or a new move that fits the video; no lens flare on the opening. The opening must never feel empty: use real images, not only motion graphics.
+
+### Script
+- Bahasa, **"kamu"** register (never "lo"), calm storyteller; poll/engagement reels energetic and friendly. Numbers written as words for the recording. Captions English, max 3 lines, no orphan word, names kept on one line (`chunk_list` / non-breaking space).
+- **About 135–170 words for 60–75 s**; anime-clip reels about 145–165 words (≈2.2–2.3 words/s with tightened pauses).
+- Structure: Hook → story beats → proof → payoff (soft CTA) → FOLLOW US! end card. Story simple and linear for non-fans; context facts (dates) in both VO and caption.
+- Facts: 2+ sources (lore: the official biography + 2 more), exact numbers, "as of [date]" on PSA/data, never overclaim ("considered", "standard art"), monthly figures never shown as all-time, averages labelled. Don't reuse facts already used on the same subject.
+- Product beats = **collectible angle, never gameplay** (no card effects, cost/power, box odds). Talk rarity, art, "first set with…", Japanese prints in stock.
+- "In stock at Kard Avenue" only after the user confirms; never claim consignment cards as stock. Prices only in **Rupiah**; **no prices in Riftbound reels** ("segera hadir" until stock arrives). Never mention TGA.
+
+### Voiceover and timing
+- The user's own recording (any tool). Map every line to the real recording; never estimate. Visuals start exactly on the spoken word; nothing reveals early.
+- Tighten pauses (0.32 s between lines, 0.22 s inside, 0.42 s after the hook, 0.62 s only for an emotional beat); never speed up the voice. Too short → `vo_pad.py`, and tell the user where.
+- Anime-clip reels: plan VO breaks for the character's own sound (laugh, cry, famous line), marked `[SFX: …, ep X mm:ss]` in the recording block.
+- Trial Reel: only the new hook lines (+ optional bridge) are recorded and spliced in front of the main VO; the rest stays the same. Once the main Reel is approved it is never re-rendered while working on the trial. Trials get no cover.
+
+### Pace and motion
+- Shots 1–2 s, at most about 4 s; anime inserts 3–5 s. Long lines split at their inner pause.
+- The camera never stops (no stop-start, no stutter); gentle ~1 s pushes onto details; tiny shake only. Prefer zooming on from the previous shot over a choppy cut.
+- Neighbouring shots never use the same world or style; never the same image in two scenes in a row (make it one continuous shot). Vary 3D moves by axis (yaw, pitch, roll, push, pull).
+- Transitions **0.15–0.35 s**, mixed (whip, glitch, zoom, leak, ink, focus, page, burst); `burst` into big clashes with ~0.5 s extra hold before it. Iris read as "eyes closing" in poll reels.
+- At most one full-screen white-out per video (`burst` and `mhit` impact frames don't count).
+- Card wall / moving crowd at most once per video. Scenes never feel empty: fill the frame with depth and real images.
+- Physics and continuity: objects never vanish (turned pages stay visible).
+
+### Look
+- Black #0a0a0a and white #fafafa only (backgrounds, UI, captions); colour comes from the card art (plus the yellow highlighter). Premium, limited palette; colourful confetti/rays/pastel looks were rejected. Backgrounds match the scene's mood and differ between videos (mix-and-match background module).
+- Telegraf for all text. Kard Avenue logo centred at the top on every scene (poster size and position), never overlapped; the top badge never overlaps the main object.
+- Captions plain white with `caption_shadow: strong`, never a box; `caption_groups` in long scenes; ≥60 px gap above the caption; nothing important below y≈1680.
+- The bottom band is never blank: the two-line tracked credit footer.
+- Depth: cut-outs get shadows and a soft rim light; cards sit straight unless a 3D move tilts them.
+- End on the FOLLOW US! poster.
+
+### Cards, people and assets
+- Never stretch, crop or recolour a card shown as a card; cut white scan corners; label Japanese prints "(JP)". B/w art crops only as background texture.
+- Close-up art details only on high-rarity / full-art cards; signed cards → zoom on the signature. Upscale blurry scans before zooming. Zoom on the real photographed card for texture beats, and show only what the VO names.
+- People: trace precisely (whole head and hair kept; trim a clean arc rather than invent hair), never fade them out (black gradient from the bottom), full-body cut-outs with equal head sizes in groups; `popout()` for photo frames. Parallax on 1–2 cleanly traced cards only.
+- Never draw characters, IP devices or store badges; use official art, official renders or the user's own photos (never another shop's product photos).
+- Assets: give the user image links plus one ready-to-paste download prompt (for the Chrome extension); stock-check prompts use English/romaji names and also search the Japanese prints. Anime clips: the user supplies episode files; find episode + timestamp for each moment; never download from streaming/piracy sites.
+
+### Highlights (editorial)
+- The marker sits exactly on the spoken words (OCR or traced boxes), in VO order, one smooth stroke per line with the camera following; text keeps normal weight. Coloured print → `lift` with a traced mask. Show the source on screen. No highlighter sound (removed in Video 18).
+
+### Sound and music
+- Only the user's sound pack (`assets/sfx/`, maps in §15 and §24); light sounds on every motion, nothing harsh. No music baked into main Reels. If a song is used (trials), keep one steady volume (no ducking), start straight into the music, cut on scene changes, end with the video.
+
+### Cover (main Reel only)
+- Card topics: hero card straight and bigger, standing higher than two mirrored ±8° cards behind, blurred 3D card wall lit in the hero's colour, kicker + title (Video 13 layout).
+- Artist topics: large artist cut-out with two glowing cards behind (Arita/Nishida layout); Debut vs Now: one-line headline, artists as big as the cards.
+- Always: background different from earlier covers and never empty, glow only on the cards behind, block centred with balanced spacing, one-line or tight two-line headline.
+
+### Workflow
+- Script locked → storyboard → stills (one batched round of notes) → render. Every preview goes on the editor page artifact. Revised shots are shown alone for approval, then spliced into the full video (`clip` + ffmpeg).
+- 2-CPU workspace: render frames in two halves, each pass in the foreground under 10 minutes.
+- Deliver: MP4, cover, editor page, script doc to the Project, post caption; upload to Google Drive when connected.
+- Usage: about 20 % of weekly usage per reel; reuse the series module, take all assets + VO at once.
+
+---
+
 
 ## 1. How to start a new video (token-efficient workflow)
 
