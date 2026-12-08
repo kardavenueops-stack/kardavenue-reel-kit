@@ -69,7 +69,8 @@ Every video gets at least one new motion and one heavy effect. Mix eras and card
 - End on the FOLLOW US! poster.
 
 ### Cards, people and assets
-- Never stretch, crop or recolour a card shown as a card; cut white scan corners; label Japanese prints "(JP)". B/w art crops only as background texture.
+- Never stretch, crop or recolour a card shown as a card; label Japanese prints "(JP)". B/w art crops only as background texture.
+- Card corners follow the real card: cut away any white/square scan background in the corners, but never add a rounded mask the card doesn't have; if a scan's own corners are pointy (often old cards), keep them pointy.
 - Close-up art details only on high-rarity / full-art cards; signed cards → zoom on the signature. Upscale blurry scans before zooming. Zoom on the real photographed card for texture beats, and show only what the VO names.
 - People: trace precisely (whole head and hair kept; trim a clean arc rather than invent hair), never fade them out (black gradient from the bottom), full-body cut-outs with equal head sizes in groups; `popout()` for photo frames. Parallax on 1–2 cleanly traced cards only.
 - Never draw characters, IP devices or store badges; use official art, official renders or the user's own photos (never another shop's product photos).
