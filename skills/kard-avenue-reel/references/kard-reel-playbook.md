@@ -337,7 +337,7 @@ Approved 29 Oct 2026 on Video 05 (Illustration Contest 2024). Every new reel sta
 - `"xfade": .35`. Per-scene `"trans": "whip"` (motion-blur slide, `xfade_in` .25–.35) or `"leak"` (warm orange light leak, `xfade_in` .45). Mix them; don't use the same one twice in a row.
 - Sound: `sfx_style: soft`, `badge_sfx: "pop"`, `cut_sfx: "swoosh"`, `sfx_gain` ~.55, `highlight_sfx_once: true` (circle/tag highlight sound only the first time).
 - **Never stretch anything.** All 3D uses true rotation (proportions kept). Full-bleed close-ups scale evenly to cover; objects shown whole use `"cover": false`.
-- Card scans: cut the white scan corners to transparent PNG before use (flood-fill from corners).
+- Card scans: cut the white scan corners to transparent PNG before use (flood-fill from corners). If the card itself has pointy corners, so be it: keep them pointy, never add a rounded mask (§0).
 
 **Scene types added in v3**
 | Type | Use | Key fields |
