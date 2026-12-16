@@ -1,0 +1,1582 @@
+{
+ "assets_dir": "assets",
+ "sfx_dir": "sfx",
+ "logo": "07_kard_logo.png",
+ "caption_mode": "chunks",
+ "chunk_words": 4,
+ "highlight_words": [],
+ "forbidden_words": [
+  "TGA"
+ ],
+ "sfx_gain": 0.8,
+ "sfx_style": "soft",
+ "xfade": 0.2,
+ "stock_confirmed": true,
+ "ig_handle": "@kardavenue",
+ "open_decisions": [],
+ "bokeh": [
+  [
+   250,
+   250,
+   250
+  ],
+  [
+   150,
+   150,
+   150
+  ],
+  [
+   210,
+   210,
+   210
+  ]
+ ],
+ "highlight_sfx_once": true,
+ "camera": {
+  "punch": 0.02,
+  "punch_t": 0.5,
+  "breathe": 0.008,
+  "drift": 3,
+  "base": 1.01,
+  "grade": {
+   "sat": 1.06,
+   "contrast": 1.06
+  }
+ },
+ "badge_sfx": "shutter",
+ "cut_sfx": "swoosh",
+ "caption_style": "plain",
+ "caption_size": 50,
+ "bg_color": [
+  [
+   26,
+   26,
+   26
+  ],
+  [
+   10,
+   10,
+   10
+  ]
+ ],
+ "mono_ui": true,
+ "slam_tint": [
+  20,
+  20,
+  20
+ ],
+ "slam_color": [
+  250,
+  250,
+  250
+ ],
+ "leak_color": [
+  250,
+  250,
+  250
+ ],
+ "voiceover_offset": 0,
+ "max_len": 75,
+ "caption_shadow": "strong",
+ "voiceover": "vo_trial.wav",
+ "title": "Video 29 TRIAL — Kazuki Minami",
+ "scenes": [
+  {
+   "type": "prerender",
+   "frames": "../w_trialhook",
+   "world_fn": "trialhook",
+   "keys": [
+    [
+     0.4,
+     "storm + lightning, Rayquaza rises"
+    ],
+    [
+     2.3,
+     "flash pops + reticles + MOST WANTED"
+    ],
+    [
+     3.95,
+     "flip"
+    ],
+    [
+     4.6,
+     "doodle draws itself"
+    ],
+    [
+     5.2,
+     "?"
+    ]
+   ],
+   "world": {},
+   "sfx": [
+    [
+     0,
+     "whoosh2",
+     0.4
+    ],
+    [
+     0.26,
+     "impact",
+     0.5
+    ],
+    [
+     0.53,
+     "impact",
+     0.35
+    ],
+    [
+     0.9,
+     "rizz",
+     0.4
+    ],
+    [
+     1.41,
+     "flash",
+     0.45
+    ],
+    [
+     2.04,
+     "flash",
+     0.45
+    ],
+    [
+     2.17,
+     "uiclick",
+     0.5
+    ],
+    [
+     2.27,
+     "flash",
+     0.5
+    ],
+    [
+     2.3,
+     "tap",
+     0.5
+    ],
+    [
+     3.08,
+     "flash",
+     0.45
+    ],
+    [
+     3.12,
+     "ding",
+     0.45
+    ],
+    [
+     3.72,
+     "metal_whoosh",
+     0.55
+    ],
+    [
+     3.9,
+     "impact",
+     0.5
+    ],
+    [
+     4.22,
+     "pop",
+     0.5
+    ],
+    [
+     4.5,
+     "gdclick",
+     0.4
+    ],
+    [
+     4.8,
+     "gdclick",
+     0.4
+    ],
+    [
+     5.08,
+     "pop",
+     0.6
+    ],
+    [
+     5.1,
+     "bit8",
+     0.4
+    ]
+   ],
+   "dur": 5.35,
+   "vo": "Siapa sangka… salah satu kartu paling dicari tahun ini, awalnya cuma suka gambar iseng?",
+   "caption": "Who would've thought… one of this year's most wanted cards started as just a doodle?",
+   "vo_window": [
+    0.08,
+    5.25
+   ],
+   "beat": "Hook",
+   "caption_groups": [
+    [
+     "Who would've thought…",
+     0.08,
+     1.41
+    ],
+    [
+     "one of this year's most wanted cards",
+     1.41,
+     3.76
+    ],
+    [
+     "started as just a doodle?",
+     3.76,
+     5.3
+    ]
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_minami",
+   "world_fn": "minami",
+   "keys": [
+    [
+     0.3,
+     "winners photo, noir spot"
+    ],
+    [
+     1.6,
+     "KAZUKI MINAMI"
+    ]
+   ],
+   "world": {},
+   "trans": "glitch",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0,
+     "glitch",
+     0.41
+    ],
+    [
+     0.3,
+     "flash",
+     0.41
+    ],
+    [
+     0.34,
+     "shutter",
+     0.41
+    ],
+    [
+     0.5,
+     "pop",
+     0.41
+    ],
+    [
+     0.55,
+     "rizz",
+     0.47
+    ]
+   ],
+   "dur": 2.14,
+   "vo": "Itu yang kejadian sama Kazuki Minami.",
+   "caption": "That’s what happened to Kazuki Minami.",
+   "vo_window": [
+    0.14,
+    1.97
+   ],
+   "beat": "Shot 2"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_entry",
+   "world_fn": "entry",
+   "keys": [
+    [
+     0.4,
+     "2024 + entry card"
+    ],
+    [
+     1.6,
+     "FIRST TIME stamp"
+    ]
+   ],
+   "world": {
+    "first_at": 1.85
+   },
+   "trans": "ink",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0,
+     "impact",
+     0.41
+    ],
+    [
+     0.08,
+     "whoosh2",
+     0.41
+    ],
+    [
+     1.85,
+     "flash",
+     0.68
+    ],
+    [
+     1.87,
+     "impact",
+     0.61
+    ],
+    [
+     1.88,
+     "bonecrack",
+     0.27
+    ],
+    [
+     1.93,
+     "ding",
+     0.41
+    ]
+   ],
+   "dur": 3.574,
+   "vo": "Tahun dua ribu dua puluh empat, dia pertama kali ikut kontes ilustrasi Pokémon.",
+   "caption": "In 2024, they entered a Pokémon illustration contest for the first time.",
+   "vo_window": [
+    0.14,
+    3.42
+   ],
+   "beat": "Shot 3"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_blank",
+   "world_fn": "notes",
+   "keys": [
+    [
+     0.25,
+     "BOOM: DRAGON?"
+    ],
+    [
+     0.55,
+     "BOOM: BATTLE?"
+    ],
+    [
+     0.95,
+     "cha-chaa"
+    ],
+    [
+     1.6,
+     "??? note"
+    ]
+   ],
+   "world": {
+    "q_at": 1.07
+   },
+   "trans": "page",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.0,
+     "whoosh2",
+     0.27
+    ],
+    [
+     0.18,
+     "impact",
+     0.81
+    ],
+    [
+     0.3,
+     "swoosh",
+     0.41
+    ],
+    [
+     0.46,
+     "impact",
+     0.81
+    ],
+    [
+     0.58,
+     "swoosh",
+     0.41
+    ],
+    [
+     0.72,
+     "tap",
+     0.68
+    ],
+    [
+     0.73,
+     "pop",
+     0.54
+    ],
+    [
+     0.87,
+     "tap",
+     0.74
+    ],
+    [
+     0.88,
+     "pop",
+     0.61
+    ],
+    [
+     1.07,
+     "impact",
+     0.61
+    ],
+    [
+     1.09,
+     "ding",
+     0.47
+    ]
+   ],
+   "dur": 2.482,
+   "vo": "Masalahnya… dia nggak tahu mau gambar apa.",
+   "caption": "The problem? They had no idea what to draw.",
+   "vo_window": [
+    0.14,
+    2.32
+   ],
+   "beat": "Shot 4"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_art",
+   "world_fn": "par",
+   "keys": [
+    [
+     0.3,
+     "medium close, pan left"
+    ],
+    [
+     2.2,
+     "pan, parallax forest"
+    ],
+    [
+     4.0,
+     "pan right: ear scratch"
+    ]
+   ],
+   "world": {
+    "tag_at": 0.9
+   },
+   "trans": "leak",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.38
+    ],
+    [
+     2.0,
+     "swoosh",
+     0.27
+    ],
+    [
+     3.4,
+     "swoosh",
+     0.24
+    ]
+   ],
+   "dur": 4.288,
+   "vo": "Sampai dia lihat anjingnya sendiri lagi nguap, sambil garuk-garuk telinga.",
+   "caption": "Until they saw their own dog yawning and scratching its ear.",
+   "vo_window": [
+    0.14,
+    4.12
+   ],
+   "beat": "Shot 5"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_pcard",
+   "world_fn": "hero",
+   "keys": [
+    [
+     0.5,
+     "card in front of its own artwork"
+    ],
+    [
+     2.6,
+     "light sweep, pollen"
+    ]
+   ],
+   "world": {
+    "img": "pika_promo.png",
+    "foot": [
+     "PIKACHU · SVP 214",
+     "ILLUSTRATION CONTEST 2024 PROMO"
+    ]
+   },
+   "trans": "burst",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.05,
+     "reveal",
+     0.47
+    ],
+    [
+     0.1,
+     "pop",
+     0.47
+    ],
+    [
+     0.4,
+     "swoosh",
+     0.34
+    ],
+    [
+     0.85,
+     "ding",
+     0.2
+    ],
+    [
+     2.5,
+     "whoosh2",
+     0.27
+    ]
+   ],
+   "dur": 4.366,
+   "vo": "Jadilah Pikachu ini. Santai, polos, kayak anjingnya di rumah.",
+   "caption": "And this Pikachu was born. Relaxed, innocent, just like the dog at home.",
+   "vo_window": [
+    0.14,
+    4.2
+   ],
+   "beat": "Shot 6"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_frames",
+   "world_fn": "map",
+   "keys": [
+    [
+     0.6,
+     "cartoon world map, pins pop"
+    ],
+    [
+     1.8,
+     "entries fly to Japan"
+    ],
+    [
+     3.2,
+     "10.000+ ENTRIES"
+    ]
+   ],
+   "world": {
+    "counter": [
+     0.87,
+     2.67
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.02,
+     "whoosh2",
+     0.54
+    ],
+    [
+     0.87,
+     "pop",
+     0.34
+    ],
+    [
+     0.98,
+     "gdclick",
+     0.34
+    ],
+    [
+     1.09,
+     "pop",
+     0.34
+    ],
+    [
+     1.21,
+     "gdclick",
+     0.34
+    ],
+    [
+     1.32,
+     "pop",
+     0.34
+    ],
+    [
+     1.43,
+     "gdclick",
+     0.34
+    ],
+    [
+     1.54,
+     "pop",
+     0.34
+    ],
+    [
+     1.66,
+     "gdclick",
+     0.34
+    ],
+    [
+     1.77,
+     "pop",
+     0.34
+    ],
+    [
+     1.88,
+     "gdclick",
+     0.34
+    ],
+    [
+     2.0,
+     "pop",
+     0.34
+    ],
+    [
+     2.11,
+     "gdclick",
+     0.34
+    ],
+    [
+     2.22,
+     "pop",
+     0.34
+    ],
+    [
+     2.33,
+     "gdclick",
+     0.34
+    ],
+    [
+     2.44,
+     "pop",
+     0.34
+    ],
+    [
+     2.56,
+     "gdclick",
+     0.34
+    ],
+    [
+     2.67,
+     "ding",
+     0.47
+    ],
+    [
+     2.72,
+     "coin",
+     0.61
+    ]
+   ],
+   "dur": 4.072,
+   "vo": "Lawannya? Lebih dari sepuluh ribu karya dari seluruh dunia.",
+   "caption": "The competition? Over 10,000 entries from around the world.",
+   "vo_window": [
+    0.14,
+    3.9
+   ],
+   "beat": "Shot 7"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_fdive",
+   "world_fn": "fdive",
+   "keys": [
+    [
+     0.6,
+     "dive to one frame"
+    ],
+    [
+     2.2,
+     "starburst + GRAND PRIZE"
+    ],
+    [
+     2.9,
+     "contest stamp, confetti, sparkles"
+    ]
+   ],
+   "world": {
+    "win_at": 1.71
+   },
+   "trans": "zoom",
+   "xfade_in": 0.22,
+   "sfx": [
+    [
+     0.05,
+     "swoosh",
+     0.47
+    ],
+    [
+     0.5,
+     "whoosh2",
+     0.47
+    ],
+    [
+     1.71,
+     "flash",
+     0.81
+    ],
+    [
+     1.73,
+     "impact",
+     0.74
+    ],
+    [
+     1.75,
+     "bonecrack",
+     0.47
+    ],
+    [
+     1.81,
+     "pop",
+     0.47
+    ],
+    [
+     1.86,
+     "reveal",
+     0.41
+    ],
+    [
+     2.01,
+     "pop",
+     0.41
+    ],
+    [
+     2.16,
+     "flash",
+     0.68
+    ],
+    [
+     2.18,
+     "impact",
+     0.61
+    ],
+    [
+     2.26,
+     "pop",
+     0.41
+    ],
+    [
+     2.31,
+     "coin",
+     0.54
+    ]
+   ],
+   "dur": 3.316,
+   "vo": "Dan Pikachu sederhana itu… menang Grand Prize.",
+   "caption": "And that simple Pikachu… won the Grand Prize.",
+   "vo_window": [
+    0.14,
+    3.14
+   ],
+   "beat": "Shot 8"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_quote",
+   "world_fn": "minami",
+   "keys": [
+    [
+     0.5,
+     "winners photo"
+    ],
+    [
+     2.0,
+     "spot: Minami + trophy"
+    ]
+   ],
+   "world": {
+    "path": [
+     [
+      0,
+      520,
+      600,
+      1083,
+      0
+     ],
+     [
+      2.7,
+      600,
+      520,
+      900,
+      0
+     ]
+    ],
+    "name": "",
+    "spot": [
+     640,
+     420,
+     300,
+     460
+    ],
+    "foot": [
+     "KAZUKI MINAMI · GRAND PRIZE",
+     "SOURCE: OFFICIAL CONTEST RESULTS"
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.1,
+     "shutter",
+     0.41
+    ],
+    [
+     0.14,
+     "flash",
+     0.34
+    ],
+    [
+     1.1,
+     "shutter",
+     0.3
+    ]
+   ],
+   "dur": 2.741,
+   "vo": "Katanya, \"Hadiah ini juga punya anjing saya.\"",
+   "caption": "In their words: “This prize belongs to my dog too.”",
+   "vo_window": [
+    0.14,
+    2.57
+   ],
+   "beat": "Shot 9"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_feed",
+   "world_fn": "feed",
+   "keys": [
+    [
+     0.6,
+     "comment 1"
+    ],
+    [
+     2.4,
+     "spam flood starts"
+    ],
+    [
+     3.9,
+     "feed buried in comments"
+    ]
+   ],
+   "world": {
+    "at": [
+     0.3,
+     2.69,
+     9
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.3,
+     "uiclick",
+     0.54
+    ],
+    [
+     1.2,
+     "pop",
+     0.41
+    ],
+    [
+     1.52,
+     "uiclick",
+     0.27
+    ],
+    [
+     1.8,
+     "pop",
+     0.27
+    ],
+    [
+     2.05,
+     "gdclick",
+     0.27
+    ],
+    [
+     2.26,
+     "uiclick",
+     0.27
+    ],
+    [
+     2.45,
+     "pop",
+     0.27
+    ],
+    [
+     2.62,
+     "gdclick",
+     0.27
+    ],
+    [
+     2.69,
+     "uiclick",
+     0.54
+    ],
+    [
+     2.77,
+     "uiclick",
+     0.27
+    ],
+    [
+     2.9,
+     "pop",
+     0.27
+    ],
+    [
+     3.01,
+     "gdclick",
+     0.27
+    ],
+    [
+     3.11,
+     "uiclick",
+     0.27
+    ],
+    [
+     3.2,
+     "bonecrack",
+     0.34
+    ],
+    [
+     3.2,
+     "pop",
+     0.27
+    ],
+    [
+     3.27,
+     "gdclick",
+     0.27
+    ],
+    [
+     3.34,
+     "uiclick",
+     0.27
+    ],
+    [
+     3.4,
+     "pop",
+     0.27
+    ],
+    [
+     3.45,
+     "gdclick",
+     0.27
+    ],
+    [
+     3.5,
+     "glitch",
+     0.47
+    ],
+    [
+     3.6,
+     "glitch",
+     0.27
+    ]
+   ],
+   "dur": 4.175,
+   "vo": "Tapi nggak semua orang terima. Ada juga yang protes, \"Masa Pikachu doang menang?\"",
+   "caption": "But not everyone agreed. Some complained, “A Pikachu won? Really?”",
+   "vo_window": [
+    0.14,
+    4.0
+   ],
+   "beat": "Shot 10"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_reply",
+   "world_fn": "reply",
+   "keys": [
+    [
+     1.0,
+     "reply typing"
+    ],
+    [
+     2.3,
+     "erased"
+    ],
+    [
+     3.6,
+     "hidden card spins in"
+    ]
+   ],
+   "world": {
+    "card_at": 3.34
+   },
+   "trans": "glitch",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.3,
+     "tap",
+     0.18
+    ],
+    [
+     0.39,
+     "tap",
+     0.18
+    ],
+    [
+     0.48,
+     "tap",
+     0.18
+    ],
+    [
+     0.57,
+     "tap",
+     0.18
+    ],
+    [
+     0.66,
+     "tap",
+     0.18
+    ],
+    [
+     0.75,
+     "tap",
+     0.18
+    ],
+    [
+     0.84,
+     "tap",
+     0.18
+    ],
+    [
+     0.93,
+     "tap",
+     0.18
+    ],
+    [
+     1.02,
+     "tap",
+     0.18
+    ],
+    [
+     1.11,
+     "tap",
+     0.18
+    ],
+    [
+     1.2,
+     "tap",
+     0.18
+    ],
+    [
+     1.29,
+     "tap",
+     0.18
+    ],
+    [
+     1.8,
+     "gdclick",
+     0.14
+    ],
+    [
+     1.87,
+     "gdclick",
+     0.14
+    ],
+    [
+     1.94,
+     "gdclick",
+     0.14
+    ],
+    [
+     2.01,
+     "gdclick",
+     0.14
+    ],
+    [
+     2.08,
+     "gdclick",
+     0.14
+    ],
+    [
+     2.15,
+     "gdclick",
+     0.14
+    ],
+    [
+     2.22,
+     "gdclick",
+     0.14
+    ],
+    [
+     2.29,
+     "gdclick",
+     0.14
+    ],
+    [
+     3.24,
+     "glitch",
+     0.54
+    ],
+    [
+     3.39,
+     "whoosh2",
+     0.54
+    ],
+    [
+     3.69,
+     "reveal",
+     0.41
+    ],
+    [
+     3.74,
+     "rizz",
+     0.61
+    ]
+   ],
+   "dur": 4.355,
+   "vo": "Minami nggak balas di kolom komentar. Dia balas lewat kartu.",
+   "caption": "Minami didn’t reply in the comments. They replied with a card.",
+   "vo_window": [
+    0.14,
+    4.21
+   ],
+   "caption_groups": [
+    [
+     "Minami didn’t reply in the comments.",
+     0.14,
+     3.05
+    ],
+    [
+     "They replied with a card.",
+     3.34,
+     4.36
+    ]
+   ],
+   "beat": "Shot 11"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_reveal",
+   "world_fn": "dragon",
+   "keys": [
+    [
+     0.35,
+     "storm: lightning shows the dragon"
+    ],
+    [
+     1.1,
+     "card bursts out of the storm"
+    ],
+    [
+     2.6,
+     "energy vortex, embers"
+    ]
+   ],
+   "world": {},
+   "trans": "burst",
+   "xfade_in": 0.32,
+   "sfx": [
+    [
+     0.0,
+     "switch",
+     0.43
+    ],
+    [
+     0.15,
+     "switch",
+     0.43
+    ],
+    [
+     0.3,
+     "switch",
+     0.43
+    ],
+    [
+     0.33,
+     "impact",
+     0.54
+    ],
+    [
+     0.35,
+     "flash",
+     0.54
+    ],
+    [
+     0.58,
+     "impact",
+     0.47
+    ],
+    [
+     0.6,
+     "glitch",
+     0.27
+    ],
+    [
+     0.8,
+     "flash",
+     0.81
+    ],
+    [
+     0.82,
+     "impact",
+     0.81
+    ],
+    [
+     0.84,
+     "bonecrack",
+     0.41
+    ],
+    [
+     0.9,
+     "metal_whoosh",
+     0.47
+    ],
+    [
+     1.0,
+     "reveal",
+     0.47
+    ],
+    [
+     1.05,
+     "fire_long",
+     0.3
+    ]
+   ],
+   "dur": 3.4,
+   "vo": "Dua tahun kemudian, muncul Mega Rayquaza ex Special Illustration Rare…",
+   "caption": "Two years later: Mega Rayquaza ex Special Illustration Rare…",
+   "vo_window": [
+    0.14,
+    3.27
+   ],
+   "beat": "Shot 12"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_chase",
+   "world_fn": "chase2",
+   "keys": [
+    [
+     0.56,
+     "lightning, energy serpent"
+    ],
+    [
+     1.4,
+     "#1 CHASE"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.05,
+     "pop",
+     0.27
+    ],
+    [
+     0.15,
+     "pop",
+     0.27
+    ],
+    [
+     0.2,
+     "fire",
+     0.34
+    ],
+    [
+     0.25,
+     "pop",
+     0.27
+    ],
+    [
+     0.35,
+     "whoosh2",
+     0.47
+    ],
+    [
+     0.55,
+     "impact",
+     0.68
+    ],
+    [
+     0.56,
+     "flash",
+     0.47
+    ],
+    [
+     0.9,
+     "ding",
+     0.41
+    ],
+    [
+     0.92,
+     "coin",
+     0.61
+    ]
+   ],
+   "dur": 1.936,
+   "vo": "chase card nomor satu di Delta Reign.",
+   "caption": "the #1 chase card in Delta Reign.",
+   "vo_window": [
+    0.14,
+    1.76
+   ],
+   "beat": "Shot 13"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_dsplit",
+   "world_fn": "scenery",
+   "keys": [
+    [
+     0.6,
+     "sunny garden: 2024 Pikachu"
+    ],
+    [
+     2.6,
+     "storm sky: 2026 Rayquaza"
+    ]
+   ],
+   "world": {
+    "b_at": 1.65
+   },
+   "trans": "ink",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.05,
+     "swoosh",
+     0.41
+    ],
+    [
+     0.1,
+     "pop",
+     0.41
+    ],
+    [
+     1.6,
+     "impact",
+     0.47
+    ],
+    [
+     1.65,
+     "flash",
+     0.41
+    ],
+    [
+     1.7,
+     "whoosh2",
+     0.54
+    ]
+   ],
+   "dur": 3.78,
+   "vo": "Dari Pikachu yang ngantuk… ke naga legendaris yang bersinar emas.",
+   "caption": "From a sleepy Pikachu… to a legendary dragon glowing gold.",
+   "vo_window": [
+    0.14,
+    3.61
+   ],
+   "beat": "Shot 14"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_macro",
+   "world_fn": "macro",
+   "keys": [
+    [
+     0.6,
+     "macro glide over Rayquaza"
+    ],
+    [
+     2.4,
+     "Pikachu art"
+    ]
+   ],
+   "world": {
+    "swap": 1.84
+   },
+   "trans": "focus",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.34
+    ],
+    [
+     1.64,
+     "reveal",
+     0.41
+    ]
+   ],
+   "dur": 3.041,
+   "vo": "Gaya beda, rasa sama: Pokémon yang terasa hidup.",
+   "caption": "Different style, same feeling: Pokémon that feel alive.",
+   "vo_window": [
+    0.14,
+    2.88
+   ],
+   "beat": "Shot 15"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_vault",
+   "world_fn": "vault",
+   "keys": [
+    [
+     0.9,
+     "card rises out of the box"
+    ],
+    [
+     3.6,
+     "card leaves, close-up on box"
+    ],
+    [
+     4.6,
+     "READY AT KARD AVENUE"
+    ]
+   ],
+   "world": {
+    "box_at": 3.47
+   },
+   "trans": "whip",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.05,
+     "reveal",
+     0.47
+    ],
+    [
+     0.3,
+     "whoosh2",
+     0.47
+    ],
+    [
+     2.87,
+     "swoosh",
+     0.47
+    ],
+    [
+     2.97,
+     "metal_whoosh",
+     0.34
+    ],
+    [
+     3.47,
+     "ding",
+     0.47
+    ],
+    [
+     3.52,
+     "coin",
+     0.61
+    ],
+    [
+     3.55,
+     "shutter",
+     0.34
+    ]
+   ],
+   "dur": 5.143,
+   "vo": "Rayquaza-nya ada di Storm Emeralda, versi Jepang Delta Reign. Box-nya ready di Kard Avenue!",
+   "caption": "This Rayquaza is in Storm Emeralda, the Japanese version of Delta Reign. The box is ready at Kard Avenue!",
+   "vo_window": [
+    0.14,
+    4.97
+   ],
+   "caption_groups": [
+    [
+     "This Rayquaza is in Storm Emeralda, the Japanese version of Delta Reign.",
+     0.14,
+     3.33
+    ],
+    [
+     "The box is ready at Kard Avenue!",
+     3.47,
+     5.12
+    ]
+   ],
+   "beat": "Shot 16"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_promo",
+   "world_fn": "hero",
+   "keys": [
+    [
+     0.5,
+     "Pikachu 242/SV-P (JP)"
+    ],
+    [
+     2.0,
+     "PRE-ORDER"
+    ]
+   ],
+   "world": {
+    "img": "pika_jp242.png",
+    "h": [
+     1050,
+     1130
+    ],
+    "yaw": [
+     -0.25,
+     0.08
+    ],
+    "sweep": [
+     0.3,
+     1.5
+    ],
+    "drift": [
+     -40,
+     10
+    ],
+    "chip_at": 1.5,
+    "chip_txt": "PRE-ORDER",
+    "foot": [
+     "PIKACHU 242/SV-P (JP)",
+     "ILLUSTRATION CONTEST 2024 PROMO"
+    ]
+   },
+   "trans": "burst",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.05,
+     "swoosh",
+     0.41
+    ],
+    [
+     1.5,
+     "uiclick",
+     0.61
+    ],
+    [
+     1.55,
+     "ding",
+     0.34
+    ],
+    [
+     1.6,
+     "bit8",
+     0.41
+    ]
+   ],
+   "dur": 2.863,
+   "vo": "Pikachu pemenang kontesnya? Bisa kamu pre-order juga!",
+   "caption": "The contest-winning Pikachu? You can pre-order it too!",
+   "vo_window": [
+    0.14,
+    2.69
+   ],
+   "beat": "Shot 17"
+  },
+  {
+   "type": "end_card",
+   "img": "23_follow_us_cta.jpg",
+   "punch": 0.4,
+   "dur": 2.75,
+   "vo": "Follow Kard Avenue dan download aplikasinya sekarang!",
+   "caption": "Follow Kard Avenue and download the app now!",
+   "vo_window": [
+    0.14,
+    2.59
+   ],
+   "beat": "Shot 18"
+  }
+ ],
+ "post_caption": "Gambar iseng → kartu paling dicari di Delta Reign 🐉\n\nKazuki Minami pertama kali ikut Pokémon TCG Illustration Contest 2024, terinspirasi anjingnya sendiri, dan menang Grand Prize dari 10.830 karya. Dua tahun kemudian: Mega Rayquaza ex Special Illustration Rare.\n\nStorm Emeralda (JP) box ready, Pikachu 242/SV-P bisa pre-order di Kard Avenue. Download Kard Avenue di Google Play & App Store\n\nSumber: Pokémon TCG Illustration Contest 2024 (official results), Pokémon.com, Dexerto\n\n#kardavenue #reels #pokemon #pokemontcg #pokemonindonesia #deltareign #pokemonart"
+}
