@@ -1,0 +1,1863 @@
+{
+ "assets_dir": "assets",
+ "sfx_dir": "sfx",
+ "logo": "07_kard_logo.png",
+ "caption_mode": "chunks",
+ "chunk_words": 4,
+ "highlight_words": [],
+ "forbidden_words": [
+  "TGA"
+ ],
+ "sfx_gain": 0.6,
+ "sfx_style": "soft",
+ "xfade": 0.2,
+ "stock_confirmed": false,
+ "ig_handle": "@kardavenue",
+ "open_decisions": [],
+ "bokeh": [
+  [
+   250,
+   250,
+   250
+  ],
+  [
+   150,
+   150,
+   150
+  ],
+  [
+   210,
+   210,
+   210
+  ]
+ ],
+ "highlight_sfx_once": true,
+ "camera": {
+  "punch": 0.02,
+  "punch_t": 0.5,
+  "breathe": 0.008,
+  "drift": 3,
+  "base": 1.01,
+  "grade": {
+   "sat": 1.06,
+   "contrast": 1.06
+  }
+ },
+ "badge_sfx": "shutter",
+ "cut_sfx": "swoosh",
+ "caption_style": "plain",
+ "caption_size": 50,
+ "bg_color": [
+  [
+   26,
+   26,
+   26
+  ],
+  [
+   10,
+   10,
+   10
+  ]
+ ],
+ "mono_ui": true,
+ "slam_tint": [
+  20,
+  20,
+  20
+ ],
+ "slam_color": [
+  250,
+  250,
+  250
+ ],
+ "leak_color": [
+  250,
+  250,
+  250
+ ],
+ "voiceover_offset": 0,
+ "max_len": 75,
+ "caption_shadow": "strong",
+ "voiceover": "vo60.wav",
+ "title": "Video 26 v2 — Nintendo resmi di Indonesia: Switch Pikachu & Eevee Edition",
+ "post_caption": "Nintendo resmi masuk Indonesia 10 Desember 2026! 🎮⚡\n\nNintendo Switch Pikachu & Eevee Edition (pertama rilis 2018) akhirnya dijual resmi di sini, bundle dengan Pokémon: Let's Go, Pikachu! (harga retail yang disarankan Rp4.450.000), stok terbatas di toko resmi tertentu.\n\nPeluncurannya di Central Park Mall Jakarta, 10 Desember 2026 – 3 Januari 2027: Nintendo Pop-Up Store pertama di Indonesia + Pikachu's Indonesia Journey.\n\nKamu bakal datang? Tag teman yang mau kamu ajak! 👇\n\nSumber: Nintendo Indonesia, The Pokémon Company\n\n#kardavenue #reels #pokemon #pokemonindonesia #nintendoswitch #nintendoindonesia #pikachu #eevee",
+ "scenes": [
+  {
+   "type": "prerender",
+   "frames": "../w2_notify",
+   "world_fn": "notify",
+   "keys": [
+    [
+     0.4,
+     "wishlist page, first notification"
+    ],
+    [
+     1.5,
+     "notification storm"
+    ],
+    [
+     2.25,
+     "screen cracks"
+    ],
+    [
+     2.65,
+     "box bursts out"
+    ]
+   ],
+   "world": {
+    "crack_at": 2.15,
+    "burst_at": 2.38
+   },
+   "sfx": [
+    [
+     0.1,
+     "pop",
+     0.35
+    ],
+    [
+     0.5,
+     "pop",
+     0.35
+    ],
+    [
+     0.85,
+     "pop",
+     0.35
+    ],
+    [
+     1.15,
+     "pop",
+     0.35
+    ],
+    [
+     1.4,
+     "pop",
+     0.35
+    ],
+    [
+     1.6,
+     "pop",
+     0.35
+    ],
+    [
+     1.76,
+     "pop",
+     0.35
+    ],
+    [
+     2.15,
+     "bonecrack",
+     0.45
+    ],
+    [
+     2.16,
+     "impact",
+     0.5
+    ],
+    [
+     2.38,
+     "whoosh2",
+     0.45
+    ]
+   ],
+   "dur": 2.83,
+   "vo": "Sudah ngidam Switch edisi Pikachu dan Eevee dari lama?",
+   "caption": "Been craving the Pikachu & Eevee Switch for ages?",
+   "vo_window": [
+    0,
+    2.65
+   ],
+   "beat": "Shot 1"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_cal",
+   "world_fn": "cal2",
+   "keys": [
+    [
+     0.2,
+     "days flip 01.."
+    ],
+    [
+     0.7,
+     "10 DESEMBER slam"
+    ]
+   ],
+   "world": {
+    "flips": [
+     0.0,
+     0.62
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.0,
+     "switch",
+     0.25
+    ],
+    [
+     0.062,
+     "switch",
+     0.25
+    ],
+    [
+     0.124,
+     "switch",
+     0.25
+    ],
+    [
+     0.186,
+     "switch",
+     0.25
+    ],
+    [
+     0.248,
+     "switch",
+     0.25
+    ],
+    [
+     0.31,
+     "switch",
+     0.25
+    ],
+    [
+     0.372,
+     "switch",
+     0.25
+    ],
+    [
+     0.434,
+     "switch",
+     0.25
+    ],
+    [
+     0.496,
+     "switch",
+     0.25
+    ],
+    [
+     0.558,
+     "switch",
+     0.25
+    ],
+    [
+     0.63,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 1.14,
+   "vo": "Sepuluh Desember,",
+   "caption": "On December 10,",
+   "vo_window": [
+    0.15,
+    1.09
+   ],
+   "beat": "Shot 2"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_official",
+   "world_fn": "official",
+   "keys": [
+    [
+     0.3,
+     "Switch logo slams"
+    ],
+    [
+     1.3,
+     "OFFICIAL stamp"
+    ]
+   ],
+   "world": {
+    "logo_at": 0.05,
+    "stamp_at": 1.15
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "impact",
+     0.45
+    ],
+    [
+     1.15,
+     "flash",
+     0.55
+    ],
+    [
+     1.17,
+     "impact",
+     0.4
+    ]
+   ],
+   "dur": 1.94,
+   "vo": "Nintendo resmi masuk ke Indonesia",
+   "caption": "Nintendo officially arrives in Indonesia",
+   "vo_window": [
+    0.15,
+    1.94
+   ],
+   "beat": "Shot 3"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_boxname",
+   "world_fn": "photo",
+   "keys": [
+    [
+     0.2,
+     "super close-up: box name"
+    ],
+    [
+     1.3,
+     "pull back: whole box"
+    ]
+   ],
+   "world": {
+    "img": "sw_box_ph.jpg",
+    "path": [
+     [
+      0,
+      1727,
+      1990,
+      640,
+      -2
+     ],
+     [
+      0.45,
+      1727,
+      1985,
+      700,
+      -1
+     ],
+     [
+      1.52,
+      1674,
+      1300,
+      2500,
+      1
+     ]
+    ],
+    "foot": [
+     "NINTENDO SWITCH",
+     "PIKACHU & EEVEE EDITION"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.4
+    ],
+    [
+     0.5,
+     "reveal",
+     0.3
+    ]
+   ],
+   "dur": 1.52,
+   "vo": "bersama konsol ini!",
+   "caption": "with this console!",
+   "vo_window": [
+    0.15,
+    0.96
+   ],
+   "beat": "Shot 4"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_first",
+   "world_fn": "slam",
+   "keys": [
+    [
+     0.15,
+     "1ST slams"
+    ],
+    [
+     0.8,
+     "OFFICIAL LAUNCH"
+    ]
+   ],
+   "world": {
+    "big": "1ST",
+    "title": "OFFICIAL LAUNCH",
+    "sub": "NINTENDO IN INDONESIA",
+    "img": "sw2.png",
+    "imgh": 560,
+    "world": "halftone",
+    "foot": [
+     "OFFICIAL DISTRIBUTION · SALIM GROUP",
+     "NINTENDO SWITCH · NINTENDO SWITCH 2"
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.03,
+     "impact",
+     0.45
+    ],
+    [
+     0.2,
+     "whoosh2",
+     0.3
+    ]
+   ],
+   "dur": 1.92,
+   "vo": "Ini pertama kalinya konsol Nintendo",
+   "caption": "It's the first time Nintendo consoles",
+   "vo_window": [
+    0.15,
+    1.92
+   ],
+   "beat": "Shot 5"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_idmap",
+   "world_fn": "dmap",
+   "keys": [
+    [
+     0.3,
+     "dot map, Asia"
+    ],
+    [
+     1.2,
+     "zoom: Indonesia"
+    ]
+   ],
+   "world": {
+    "cam": [
+     [
+      0,
+      118,
+      12,
+      18
+     ],
+     [
+      1.6,
+      112,
+      -2,
+      30
+     ]
+    ],
+    "pins": [
+     [
+      "INDONESIA",
+      106.83,
+      -6.2,
+      0.45
+     ]
+    ],
+    "foot": [
+     "OFFICIAL LAUNCH",
+     "NINTENDO SWITCH · INDONESIA · 10.12.2026"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.1,
+     "reveal",
+     0.3
+    ],
+    [
+     0.45,
+     "pop",
+     0.4
+    ]
+   ],
+   "dur": 1.72,
+   "vo": "dijual resmi di sini.",
+   "caption": "are sold officially here.",
+   "vo_window": [
+    0.15,
+    1.19
+   ],
+   "beat": "Shot 6"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_dock",
+   "world_fn": "cardw",
+   "keys": [
+    [
+     0.3,
+     "dock, low 3D angle"
+    ],
+    [
+     1.6,
+     "swing + light sweep"
+    ]
+   ],
+   "world": {
+    "img": "sw_dock_x4.png",
+    "world": "studio",
+    "h": [
+     560,
+     620
+    ],
+    "yaw": [
+     0.45,
+     -0.3
+    ],
+    "pitch": [
+     0.22,
+     0.05
+    ],
+    "x": [
+     600,
+     520
+    ],
+    "y": [
+     900,
+     860
+    ],
+    "card": false,
+    "sweep": [
+     0.2,
+     1.9
+    ],
+    "punch": 1.4,
+    "foot": [
+     "THE DOCK",
+     "PIKACHU & EEVEE ARTWORK"
+    ],
+    "glow": [
+     0.2,
+     0.2,
+     0.18
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.1,
+     "swoosh",
+     0.35
+    ],
+    [
+     1.4,
+     "tap",
+     0.3
+    ]
+   ],
+   "dur": 2.11,
+   "vo": "Dock-nya bergambar Pikachu dan Eevee,",
+   "caption": "Pikachu and Eevee on the dock,",
+   "vo_window": [
+    0.15,
+    2.0
+   ],
+   "beat": "Shot 7"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_buttons",
+   "world_fn": "photo",
+   "keys": [
+    [
+     0.2,
+     "close-up: right Joy-Con, brown rail + yellow"
+    ],
+    [
+     1.3,
+     "sweep to the brown left Joy-Con"
+    ]
+   ],
+   "world": {
+    "img": "sw_joycon_ph.jpg",
+    "path": [
+     [
+      0,
+      2310,
+      520,
+      1000,
+      -3
+     ],
+     [
+      0.62,
+      2300,
+      540,
+      940,
+      -1
+     ],
+     [
+      1.48,
+      1170,
+      620,
+      1050,
+      2
+     ]
+    ],
+    "foot": [
+     "JOY-CON (L) · JOY-CON (R)",
+     "PIKACHU YELLOW · EEVEE BROWN"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "gdclick",
+     0.4
+    ],
+    [
+     0.75,
+     "gdclick",
+     0.35
+    ]
+   ],
+   "dur": 1.48,
+   "vo": "Joy-Con kuning-cokelat,",
+   "caption": "yellow-brown Joy-Con,",
+   "vo_window": [
+    0.15,
+    1.2
+   ],
+   "beat": "Shot 8"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_back",
+   "world_fn": "cardw",
+   "keys": [
+    [
+     0.3,
+     "console flips to its back, low angle"
+    ]
+   ],
+   "world": {
+    "img": "sw_back_x4.png",
+    "world": "noir",
+    "h": [
+     620,
+     680
+    ],
+    "yaw": [
+     -0.7,
+     -0.15
+    ],
+    "pitch": [
+     0.35,
+     0.12
+    ],
+    "x": [
+     600,
+     540
+    ],
+    "y": [
+     900,
+     870
+    ],
+    "card": false,
+    "sweep": [
+     0.2,
+     1.2
+    ],
+    "foot": [
+     "CONSOLE BACK",
+     "PIKACHU & EEVEE SILHOUETTES"
+    ],
+    "glow": [
+     0.2,
+     0.2,
+     0.18
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.35
+    ]
+   ],
+   "dur": 1.17,
+   "vo": "dan di belakang konsol,",
+   "caption": "and on the back of the console,",
+   "vo_window": [
+    0.15,
+    1.17
+   ],
+   "beat": "Shot 9"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_backd",
+   "world_fn": "photo",
+   "keys": [
+    [
+     0.4,
+     "Eevee + Pikachu silhouettes ringed"
+    ],
+    [
+     1.7,
+     "second Pikachu + Eevee pair"
+    ]
+   ],
+   "world": {
+    "img": "sw_back_ph.jpg",
+    "path": [
+     [
+      0,
+      1000,
+      740,
+      1800,
+      0
+     ],
+     [
+      0.85,
+      1000,
+      720,
+      1700,
+      0
+     ],
+     [
+      1.89,
+      2690,
+      860,
+      1400,
+      -1
+     ]
+    ],
+    "rings": [
+     [
+      765,
+      640,
+      175,
+      0.12,
+      0.95
+     ],
+     [
+      1235,
+      590,
+      175,
+      0.28,
+      0.95
+     ],
+     [
+      2670,
+      600,
+      215,
+      1.35,
+      0
+     ],
+     [
+      2720,
+      1110,
+      215,
+      1.5,
+      0
+     ]
+    ],
+    "foot": [
+     "CONSOLE BACK",
+     "PIKACHU & EEVEE SILHOUETTES"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "swoosh",
+     0.3
+    ]
+   ],
+   "dur": 1.89,
+   "vo": "ada siluet mereka berdua.",
+   "caption": "their silhouettes.",
+   "vo_window": [
+    0.15,
+    1.49
+   ],
+   "beat": "Shot 10"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_rewind",
+   "world_fn": "rewind",
+   "keys": [
+    [
+     0.3,
+     "VHS rewind on the box"
+    ],
+    [
+     1.6,
+     "year rolls back to 2018"
+    ]
+   ],
+   "world": {
+    "roll": [
+     0.3,
+     1.9
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0,
+     "glitch",
+     0.45
+    ],
+    [
+     0.35,
+     "switch",
+     0.25
+    ],
+    [
+     0.55,
+     "switch",
+     0.25
+    ],
+    [
+     0.75,
+     "switch",
+     0.25
+    ],
+    [
+     0.9500000000000001,
+     "switch",
+     0.25
+    ],
+    [
+     1.15,
+     "switch",
+     0.25
+    ],
+    [
+     1.35,
+     "switch",
+     0.25
+    ],
+    [
+     1.5500000000000003,
+     "switch",
+     0.25
+    ],
+    [
+     1.75,
+     "switch",
+     0.25
+    ]
+   ],
+   "dur": 2.16,
+   "vo": "Uniknya, desain ini bukan baru.",
+   "caption": "The twist: this design isn't new.",
+   "vo_window": [
+    0.15,
+    2.12
+   ],
+   "beat": "Shot 11"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_gamehh",
+   "world_fn": "game",
+   "keys": [
+    [
+     0.4,
+     "handheld: 2D game, YEAR 2018"
+    ],
+    [
+     2.4,
+     "screen: Let's Go key art"
+    ]
+   ],
+   "world": {
+    "mode": "hh",
+    "title_at": 2.03,
+    "foot": [
+     "FIRST RELEASED 16 NOVEMBER 2018",
+     "WITH POKÉMON: LET'S GO, PIKACHU! & LET'S GO, EEVEE!"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.1,
+     "bit8",
+     0.3
+    ],
+    [
+     0.55,
+     "bit8",
+     0.25
+    ],
+    [
+     1.0,
+     "bit8",
+     0.25
+    ],
+    [
+     1.45,
+     "bit8",
+     0.25
+    ],
+    [
+     2.03,
+     "ding",
+     0.35
+    ]
+   ],
+   "dur": 3.72,
+   "vo": "Pertama rilis tahun dua ribu delapan belas, bareng game Pokémon Let's Go.",
+   "caption": "It first launched in 2018, alongside Pokémon: Let's Go.",
+   "vo_window": [
+    0.15,
+    3.41
+   ],
+   "caption_groups": [
+    [
+     "It first launched in 2018,",
+     0.15,
+     2.02
+    ],
+    [
+     "alongside Pokémon: Let's Go.",
+     2.03,
+     3.56
+    ]
+   ],
+   "beat": "Shot 12"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_gamefs",
+   "world_fn": "game",
+   "keys": [
+    [
+     0.3,
+     "dive into the game"
+    ],
+    [
+     1.4,
+     "years fly by"
+    ],
+    [
+     2.6,
+     "goal: INDONESIA, STAGE CLEAR"
+    ]
+   ],
+   "world": {
+    "mode": "fs",
+    "flags": [
+     [
+      40,
+      "2019"
+     ],
+     [
+      115,
+      "2020"
+     ],
+     [
+      190,
+      "2021"
+     ],
+     [
+      265,
+      "2022"
+     ],
+     [
+      340,
+      "2023"
+     ],
+     [
+      415,
+      "2024"
+     ],
+     [
+      490,
+      "2025"
+     ],
+     [
+      565,
+      "2026"
+     ]
+    ],
+    "goal": [
+     640,
+     2.45
+    ],
+    "dive": 0.35,
+    "foot": [
+     "8 YEARS LATER",
+     "OFFICIALLY IN INDONESIA · 10.12.2026"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.4,
+     "coin",
+     0.3
+    ],
+    [
+     0.78,
+     "coin",
+     0.3
+    ],
+    [
+     1.03,
+     "coin",
+     0.3
+    ],
+    [
+     1.25,
+     "coin",
+     0.3
+    ],
+    [
+     1.46,
+     "coin",
+     0.3
+    ],
+    [
+     1.67,
+     "coin",
+     0.3
+    ],
+    [
+     1.89,
+     "coin",
+     0.3
+    ],
+    [
+     2.1,
+     "coin",
+     0.3
+    ],
+    [
+     2.45,
+     "ding",
+     0.4
+    ],
+    [
+     2.6,
+     "flash",
+     0.5
+    ]
+   ],
+   "dur": 3.73,
+   "vo": "Delapan tahun kemudian, baru sekarang masuk Indonesia secara resmi.",
+   "caption": "Eight years later, it's finally here officially.",
+   "vo_window": [
+    0.15,
+    3.43
+   ],
+   "beat": "Shot 13"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_lgbox",
+   "world_fn": "cardhit",
+   "keys": [
+    [
+     0.3,
+     "Let's Go, Pikachu! drops in"
+    ],
+    [
+     1.2,
+     "push"
+    ]
+   ],
+   "world": {
+    "img": "lgp_box.png",
+    "bg": "noir",
+    "h": [
+     980,
+     1080
+    ],
+    "yaw": [
+     0.28,
+     -0.05
+    ],
+    "y": 880,
+    "impact": [
+     0.25
+    ],
+    "drop": true,
+    "foot": [
+     "INCLUDED IN THE BUNDLE",
+     "POKÉMON: LET'S GO, PIKACHU!"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.22,
+     "impact",
+     0.45
+    ],
+    [
+     0.25,
+     "bonecrack",
+     0.2
+    ]
+   ],
+   "dur": 2.67,
+   "vo": "Paketnya sudah termasuk game Let's Go, Pikachu!",
+   "caption": "The bundle includes Let's Go, Pikachu!",
+   "vo_window": [
+    0.15,
+    2.48
+   ],
+   "beat": "Shot 14"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_limited",
+   "world_fn": "photo",
+   "keys": [
+    [
+     0.3,
+     "close-up: Nintendo logo on the box top"
+    ],
+    [
+     1.1,
+     "LIMITED stamp"
+    ],
+    [
+     2.6,
+     "pull back: box"
+    ],
+    [
+     3.6,
+     "OFFICIAL STORES ONLY"
+    ]
+   ],
+   "world": {
+    "img": "sw_box_ph.jpg",
+    "path": [
+     [
+      0,
+      1727,
+      200,
+      700,
+      -2
+     ],
+     [
+      1.2,
+      1727,
+      260,
+      900,
+      0
+     ],
+     [
+      2.4,
+      1674,
+      1206,
+      2500,
+      1
+     ],
+     [
+      4.07,
+      1674,
+      1206,
+      2650,
+      0
+     ]
+    ],
+    "stamps": [
+     [
+      "LIMITED",
+      1.0,
+      560,
+      1100,
+      -10,
+      96
+     ]
+    ],
+    "labels": [
+     [
+      "SELECTED OFFICIAL RETAILERS ONLY",
+      1.99,
+      400
+     ]
+    ],
+    "foot": [
+     "WHILE STOCK LASTS",
+     "NINTENDO INDONESIA · OFFICIAL RETAILERS"
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     1.0,
+     "flash",
+     0.55
+    ],
+    [
+     1.02,
+     "impact",
+     0.4
+    ],
+    [
+     1.99,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 4.07,
+   "vo": "Tapi stoknya terbatas, dan cuma dijual di toko resmi tertentu.",
+   "caption": "But stock is limited, and only at selected official stores.",
+   "vo_window": [
+    0.15,
+    3.71
+   ],
+   "caption_groups": [
+    [
+     "But stock is limited,",
+     0.15,
+     1.67
+    ],
+    [
+     "and only at selected official stores.",
+     1.69,
+     3.86
+    ]
+   ],
+   "beat": "Shot 15"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_jkt",
+   "world_fn": "dmap",
+   "keys": [
+    [
+     0.4,
+     "map"
+    ],
+    [
+     1.6,
+     "zoom: Jakarta pin"
+    ],
+    [
+     2.6,
+     "box lands"
+    ]
+   ],
+   "world": {
+    "cam": [
+     [
+      0,
+      116,
+      8,
+      20
+     ],
+     [
+      1.8,
+      106.83,
+      -5.2,
+      70
+     ],
+     [
+      2.97,
+      106.83,
+      -5.0,
+      78
+     ]
+    ],
+    "pins": [
+     [
+      "CENTRAL PARK MALL · JAKARTA",
+      106.83,
+      -6.2,
+      1.2
+     ]
+    ],
+    "cards": [
+     [
+      "sw_box_x4.png",
+      106.83,
+      -6.2,
+      1.8,
+      420,
+      140
+     ]
+    ],
+    "foot": [
+     "CENTRAL PARK MALL · JAKARTA",
+     "LAUNCH EVENT"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.1,
+     "whoosh2",
+     0.3
+    ],
+    [
+     1.2,
+     "pop",
+     0.4
+    ],
+    [
+     1.8,
+     "drop",
+     0.4
+    ]
+   ],
+   "dur": 2.97,
+   "vo": "Peluncurannya dirayakan di Central Park Mall Jakarta,",
+   "caption": "The launch party is at Central Park Mall, Jakarta,",
+   "vo_window": [
+    0.15,
+    2.88
+   ],
+   "beat": "Shot 16"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_range",
+   "world_fn": "calr",
+   "keys": [
+    [
+     0.4,
+     "Dec/Jan calendars"
+    ],
+    [
+     1.2,
+     "range fills"
+    ],
+    [
+     2.0,
+     "25 HARI"
+    ]
+   ],
+   "world": {
+    "sweep": [
+     0.1,
+     1.55
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "switch",
+     0.2
+    ],
+    [
+     0.22,
+     "switch",
+     0.2
+    ],
+    [
+     0.33999999999999997,
+     "switch",
+     0.2
+    ],
+    [
+     0.45999999999999996,
+     "switch",
+     0.2
+    ],
+    [
+     0.58,
+     "switch",
+     0.2
+    ],
+    [
+     0.7,
+     "switch",
+     0.2
+    ],
+    [
+     0.82,
+     "switch",
+     0.2
+    ],
+    [
+     0.94,
+     "switch",
+     0.2
+    ],
+    [
+     1.06,
+     "switch",
+     0.2
+    ],
+    [
+     1.1800000000000002,
+     "switch",
+     0.2
+    ],
+    [
+     1.3,
+     "switch",
+     0.2
+    ],
+    [
+     1.42,
+     "switch",
+     0.2
+    ],
+    [
+     1.55,
+     "flash",
+     0.5
+    ]
+   ],
+   "dur": 2.42,
+   "vo": "sepuluh Desember sampai tiga Januari.",
+   "caption": "December 10 to January 3.",
+   "vo_window": [
+    0.15,
+    2.22
+   ],
+   "beat": "Shot 17"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_shutter",
+   "world_fn": "shutter",
+   "keys": [
+    [
+     0.3,
+     "closed shutter, POP-UP STORE sign"
+    ],
+    [
+     1.0,
+     "shutter rolls up"
+    ],
+    [
+     1.9,
+     "logo inside"
+    ]
+   ],
+   "world": {
+    "open_": [
+     0.25,
+     1.35
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.25,
+     "metal_whoosh",
+     0.45
+    ],
+    [
+     1.35,
+     "reveal",
+     0.35
+    ]
+   ],
+   "dur": 2.47,
+   "vo": "Ada pop-up store Nintendo pertama di Indonesia,",
+   "caption": "Indonesia's first Nintendo pop-up store,",
+   "vo_window": [
+    0.15,
+    2.36
+   ],
+   "beat": "Shot 18"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_journey",
+   "world_fn": "logo2",
+   "keys": [
+    [
+     0.3,
+     "Pokémon logo, batik card rises"
+    ],
+    [
+     1.2,
+     "PIKACHU'S INDONESIA JOURNEY"
+    ]
+   ],
+   "world": {
+    "lab_at": 0.45,
+    "foot": [
+     "PIKACHU'S INDONESIA JOURNEY",
+     "THE POKÉMON COMPANY · CENTRAL PARK MALL 2"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.15,
+     "reveal",
+     0.35
+    ]
+   ],
+   "dur": 2.26,
+   "vo": "plus Pikachu's Indonesia Journey.",
+   "caption": "plus Pikachu's Indonesia Journey.",
+   "vo_window": [
+    0.15,
+    1.7
+   ],
+   "beat": "Shot 19"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_trip",
+   "world_fn": "dmap",
+   "keys": [
+    [
+     0.4,
+     "TAIPEI pin"
+    ],
+    [
+     2.2,
+     "Taipei's Pikachu"
+    ],
+    [
+     3.6,
+     "footsteps walk south"
+    ],
+    [
+     4.9,
+     "JAKARTA"
+    ]
+   ],
+   "world": {
+    "cam": [
+     [
+      0,
+      121.0,
+      22.5,
+      46
+     ],
+     [
+      2.3,
+      120.6,
+      21.0,
+      40
+     ],
+     [
+      2.95,
+      114.0,
+      9.5,
+      22
+     ],
+     [
+      4.5,
+      113.0,
+      8.5,
+      22.5
+     ],
+     [
+      5.16,
+      109.5,
+      -1.5,
+      30
+     ]
+    ],
+    "pins": [
+     [
+      "TAIPEI",
+      121.56,
+      25.03,
+      0.15
+     ],
+     [
+      "JAKARTA",
+      106.83,
+      -6.2,
+      4.3
+     ]
+    ],
+    "walk": [
+     2.95,
+     4.55
+    ],
+    "n_steps": 24,
+    "cards": [
+     [
+      "c_pika_taipei.png",
+      121.56,
+      25.03,
+      2.01,
+      560,
+      130
+     ]
+    ],
+    "foot": [
+     "TAIPEI'S PIKACHU · 057/SV-P",
+     "POKÉMON CENTER TAIPEI OPENING PROMO · 2023"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.15,
+     "pop",
+     0.35
+    ],
+    [
+     2.01,
+     "pop",
+     0.4
+    ],
+    [
+     2.98,
+     "tap",
+     0.22
+    ],
+    [
+     3.12,
+     "tap",
+     0.22
+    ],
+    [
+     3.25,
+     "tap",
+     0.22
+    ],
+    [
+     3.38,
+     "tap",
+     0.22
+    ],
+    [
+     3.52,
+     "tap",
+     0.22
+    ],
+    [
+     3.65,
+     "tap",
+     0.22
+    ],
+    [
+     3.78,
+     "tap",
+     0.22
+    ],
+    [
+     3.92,
+     "tap",
+     0.22
+    ],
+    [
+     4.05,
+     "tap",
+     0.22
+    ],
+    [
+     4.18,
+     "tap",
+     0.22
+    ],
+    [
+     4.32,
+     "tap",
+     0.22
+    ],
+    [
+     4.45,
+     "tap",
+     0.22
+    ],
+    [
+     4.3,
+     "ding",
+     0.3
+    ]
+   ],
+   "dur": 5.16,
+   "vo": "Pikachu memang hobi jalan-jalan. Di Taipei, dia punya kartu promo sendiri. Di Indonesia, dia pakai kemeja batik!",
+   "caption": "Pikachu loves to travel: a promo card of his own in Taipei, and a batik shirt in Indonesia!",
+   "vo_window": [
+    0.15,
+    5.16
+   ],
+   "caption_groups": [
+    [
+     "Pikachu loves to travel:",
+     0.15,
+     1.87
+    ],
+    [
+     "a promo card of his own in Taipei,",
+     1.91,
+     4.09
+    ],
+    [
+     "and a batik shirt in Indonesia!",
+     4.11,
+     5.16
+    ]
+   ],
+   "beat": "Shot 20"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_batik",
+   "world_fn": "fan",
+   "keys": [
+    [
+     0.5,
+     "batik prints deal in"
+    ],
+    [
+     1.3,
+     "fan of 4"
+    ]
+   ],
+   "world": {
+    "cards": [
+     "c_batik_101.png",
+     "c_batik_154.png",
+     "c_batik_155.png",
+     "c_batik_190.png"
+    ],
+    "at": 0.02,
+    "gap": 0.12,
+    "open_at": 0.6,
+    "h": 600,
+    "world": "halftone",
+    "labels": [
+     "101/SV-P",
+     "154/SV-P",
+     "155/SV-P",
+     "190/SV-P"
+    ],
+    "foot": [
+     "PIKACHU BERKEMEJA BATIK",
+     "INDONESIA-EXCLUSIVE PROMOS · 2024"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.02,
+     "pop",
+     0.3
+    ],
+    [
+     0.13999999999999999,
+     "pop",
+     0.3
+    ],
+    [
+     0.26,
+     "pop",
+     0.3
+    ],
+    [
+     0.38,
+     "pop",
+     0.3
+    ]
+   ],
+   "dur": 1.63,
+   "vo": "Di Indonesia, dia pakai kemeja batik!",
+   "caption": "and a batik shirt in Indonesia!",
+   "vo_window": [
+    0,
+    1.15
+   ],
+   "beat": "Shot 21"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w2_ring",
+   "world_fn": "ring2",
+   "keys": [
+    [
+     0.4,
+     "ring of cards"
+    ],
+    [
+     1.8,
+     "TAG A FRIEND"
+    ]
+   ],
+   "world": {
+    "cards": [
+     "c_eevee_class.png",
+     "c_batik_155.png",
+     "c_eevee_poncho.png",
+     "c_pika_taipei.png",
+     "c_batik_190.png"
+    ],
+    "q": [
+     "TAG TEMANMU!",
+     1.4
+    ],
+    "foot": [
+     "CENTRAL PARK MALL · JAKARTA",
+     "10.12.2026 – 03.01.2027"
+    ]
+   },
+   "trans": "leak",
+   "xfade_in": 0.25,
+   "sfx": [
+    [
+     0.1,
+     "whoosh2",
+     0.35
+    ],
+    [
+     1.4,
+     "uiclick",
+     0.4
+    ]
+   ],
+   "dur": 3.11,
+   "vo": "Kamu bakal datang? Tag teman yang mau kamu ajak!",
+   "caption": "Are you going? Tag a friend you'd bring!",
+   "vo_window": [
+    0.15,
+    2.62
+   ],
+   "caption_groups": [
+    [
+     "Are you going?",
+     0.15,
+     1.02
+    ],
+    [
+     "Tag a friend you'd bring!",
+     1.4,
+     2.77
+    ]
+   ],
+   "beat": "Shot 22"
+  },
+  {
+   "type": "end_card",
+   "img": "23_follow_us_cta.jpg",
+   "punch": 0.4,
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "dur": 5.91,
+   "vo": "Follow Kard Avenue buat kabar Pokémon terbaru, dan download aplikasinya sekarang!",
+   "caption": "",
+   "vo_window": [
+    0.15,
+    3.99
+   ],
+   "beat": "Shot 23"
+  }
+ ]
+}

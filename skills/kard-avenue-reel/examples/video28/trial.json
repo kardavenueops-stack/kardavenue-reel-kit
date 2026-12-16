@@ -1,0 +1,1310 @@
+{
+ "title": "Rianti Hidayat — Coretan di Buku Tulis — TRIAL",
+ "assets_dir": "assets",
+ "sfx_dir": "sfx",
+ "logo": "07_kard_logo.png",
+ "caption_mode": "chunks",
+ "chunk_words": 4,
+ "highlight_words": [],
+ "forbidden_words": [
+  "TGA"
+ ],
+ "sfx_gain": 0.6,
+ "sfx_style": "soft",
+ "xfade": 0.2,
+ "stock_confirmed": true,
+ "ig_handle": "@kardavenue",
+ "open_decisions": [],
+ "bokeh": [
+  [
+   250,
+   250,
+   250
+  ],
+  [
+   150,
+   150,
+   150
+  ],
+  [
+   210,
+   210,
+   210
+  ]
+ ],
+ "highlight_sfx_once": true,
+ "camera": {
+  "punch": 0.02,
+  "punch_t": 0.5,
+  "breathe": 0.006,
+  "drift": 2,
+  "base": 1.01,
+  "grade": {
+   "sat": 1.08,
+   "contrast": 1.12
+  }
+ },
+ "badge_sfx": "shutter",
+ "cut_sfx": "swoosh",
+ "caption_style": "plain",
+ "caption_size": 50,
+ "bg_color": [
+  [
+   26,
+   26,
+   26
+  ],
+  [
+   10,
+   10,
+   10
+  ]
+ ],
+ "mono_ui": true,
+ "slam_tint": [
+  20,
+  20,
+  20
+ ],
+ "slam_color": [
+  250,
+  250,
+  250
+ ],
+ "leak_color": [
+  250,
+  250,
+  250
+ ],
+ "voiceover": "vo_trial.wav",
+ "voiceover_offset": 0,
+ "max_len": 75,
+ "caption_shadow": "strong",
+ "post_caption": "Dulu ditegur guru karena gambar di kelas, sekarang gambarnya jadi kartu Pokémon 🇮🇩\n\nRianti Hidayat (@kiha_ki), ilustrator asal Bandung: Zelda: Breath of the Wild, Ninjala, Eiyuden Chronicle, dan kartu Pokémon dari Impidimp sampai Pikachu 19/30 di 30th Celebration.\n\nKartu-kartunya ada di @[Kard Avenue IG] · Download Kard Avenue di Google Play & App Store\n\n#kardavenue #reels #pokemon #pokemontcg #pokemonindonesia",
+ "scenes": [
+  {
+   "type": "prerender",
+   "frames": "../w_coll",
+   "world_fn": "coll",
+   "world": {},
+   "dur": 4.1,
+   "vo": "Kartu Pokémon yang kamu koleksi, ternyata ada yang digambar orang Bandung!",
+   "caption": "Some of the Pokémon cards you collect were drawn by someone from Bandung!",
+   "beat": "Hook (trial D)",
+   "visual": "Your collection in toploaders on a lamp-lit desk, Pikachu 19/30 lifts to camera, marker under Illus. Rianti Hidayat, whip to a 3D map of Indonesia, pin drops on Bandung",
+   "keys": [
+    [
+     0.8,
+     "collection on the desk"
+    ],
+    [
+     2.4,
+     "Illus. Rianti Hidayat"
+    ],
+    [
+     3.3,
+     "pin on Bandung"
+    ]
+   ],
+   "caption_groups": [
+    [
+     "Some of the Pokémon cards you collect",
+     0.0,
+     1.45
+    ],
+    [
+     "were drawn by someone from Bandung!",
+     1.6,
+     4.1
+    ]
+   ],
+   "sfx": [
+    [
+     0.05,
+     "swoosh",
+     0.3
+    ],
+    [
+     1.6,
+     "bonecrack",
+     0.45
+    ],
+    [
+     1.62,
+     "reveal",
+     0.3
+    ],
+    [
+     1.9,
+     "whoosh2",
+     0.25
+    ],
+    [
+     2.3,
+     "gdclick",
+     0.2
+    ],
+    [
+     2.7,
+     "swoosh",
+     0.4
+    ],
+    [
+     2.98,
+     "pop",
+     0.45
+    ],
+    [
+     3.25,
+     "ding",
+     0.25
+    ]
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_name",
+   "world_fn": "name",
+   "world": {
+    "name_at": 0.22,
+    "sub_at": 1.9
+   },
+   "dur": 3.71,
+   "vo": "Namanya Rianti Hidayat, ilustrator asal Bandung, Indonesia!",
+   "caption": "Meet Rianti Hidayat, an illustrator from Bandung, Indonesia!",
+   "beat": "Name",
+   "visual": "RPG-style name card, rim-lit cut-out, blurred card backdrop, camera arc",
+   "keys": [
+    [
+     1.2,
+     "name types"
+    ],
+    [
+     3.2,
+     "Bandung · Indonesia"
+    ]
+   ],
+   "sfx": [
+    [
+     0,
+     "glitch",
+     0.3
+    ],
+    [
+     0.3,
+     "uiclick",
+     0.3
+    ],
+    [
+     1.9,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "caption_groups": [
+    [
+     "Meet Rianti Hidayat,",
+     0.18,
+     1.63
+    ],
+    [
+     "an illustrator from Bandung, Indonesia!",
+     1.63,
+     3.71
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.25
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_crt",
+   "world_fn": "crt2",
+   "world": {
+    "title_at": 1.95,
+    "heart_at": 2.4,
+    "dream_at": 2.75
+   },
+   "dur": 4.3,
+   "vo": "Waktu SMP, dia jatuh cinta sama game Suikoden, dan pengen bikin game kayak gitu.",
+   "caption": "In junior high, she fell for the game Suikoden, and wanted to make games like it.",
+   "beat": "Suikoden",
+   "visual": "Old-TV glow in a dark room, SUIKODEN types on screen, pixel heart, dialog box",
+   "keys": [
+    [
+     1.0,
+     "TV glow"
+    ],
+    [
+     2.5,
+     "SUIKODEN + heart"
+    ],
+    [
+     3.9,
+     "dream dialog"
+    ]
+   ],
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.25
+    ],
+    [
+     1.95,
+     "switch",
+     0.35
+    ],
+    [
+     2.4,
+     "pop",
+     0.4
+    ],
+    [
+     2.8,
+     "uiclick",
+     0.25
+    ]
+   ],
+   "caption_groups": [
+    [
+     "In junior high, she fell for the game Suikoden,",
+     0.17,
+     2.67
+    ],
+    [
+     "and wanted to make games like it.",
+     2.67,
+     4.3
+    ]
+   ],
+   "trans": "focus",
+   "xfade_in": 0.3
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_world",
+   "world_fn": "world",
+   "world": {
+    "found_at": 1.5
+   },
+   "dur": 2.72,
+   "vo": "Katanya, waktu itu Indonesia belum punya industri game.",
+   "caption": "Back then, she says, Indonesia had no game industry.",
+   "beat": "No industry",
+   "visual": "Retro-RPG overworld: hero walks Bandung, every GAME STUDIO is ?, dialog: NOT FOUND",
+   "keys": [
+    [
+     1.0,
+     "RPG overworld, ? over studios"
+    ],
+    [
+     2.4,
+     "NOT FOUND dialog"
+    ]
+   ],
+   "sfx": [
+    [
+     0.05,
+     "swoosh",
+     0.35
+    ],
+    [
+     0.3,
+     "switch",
+     0.2
+    ],
+    [
+     0.5,
+     "switch",
+     0.2
+    ],
+    [
+     0.7,
+     "switch",
+     0.2
+    ],
+    [
+     0.9,
+     "switch",
+     0.2
+    ],
+    [
+     1.1,
+     "switch",
+     0.2
+    ],
+    [
+     1.3,
+     "switch",
+     0.2
+    ],
+    [
+     1.5,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "caption_groups": [
+    [
+     "Back then, she says, Indonesia had no game industry.",
+     0.17,
+     2.72
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.25
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_flight",
+   "world_fn": "flight",
+   "world": {},
+   "dur": 1.55,
+   "vo": "Jadi dia lanjut kuliah ke Jepang.",
+   "caption": "So she went to study in Japan.",
+   "beat": "To Japan",
+   "visual": "Pixel map: plane ticks along a dotted route Bandung to Tokyo",
+   "keys": [
+    [
+     0.8,
+     "pixel flight Bandung to Tokyo"
+    ]
+   ],
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.4
+    ],
+    [
+     0.2,
+     "gdclick",
+     0.12
+    ],
+    [
+     0.30000000000000004,
+     "gdclick",
+     0.12
+    ],
+    [
+     0.4,
+     "gdclick",
+     0.12
+    ],
+    [
+     0.5,
+     "gdclick",
+     0.12
+    ],
+    [
+     0.6000000000000001,
+     "gdclick",
+     0.12
+    ],
+    [
+     0.7,
+     "gdclick",
+     0.12
+    ],
+    [
+     0.8,
+     "gdclick",
+     0.12
+    ],
+    [
+     0.9000000000000001,
+     "gdclick",
+     0.12
+    ],
+    [
+     1.0,
+     "gdclick",
+     0.12
+    ],
+    [
+     1.1,
+     "gdclick",
+     0.12
+    ],
+    [
+     1.2,
+     "gdclick",
+     0.12
+    ],
+    [
+     1.3,
+     "gdclick",
+     0.12
+    ],
+    [
+     1.4,
+     "ding",
+     0.3
+    ]
+   ],
+   "caption_groups": [
+    [
+     "So she went to study in Japan.",
+     0.05,
+     1.55
+    ]
+   ],
+   "trans": "zoom",
+   "xfade_in": 0.2
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_status",
+   "world_fn": "status",
+   "world": {
+    "change": 0.75
+   },
+   "dur": 3.3,
+   "vo": "Lulus kuliah, dia kerja jadi concept artist di industri game Jepang.",
+   "caption": "After graduating, she became a concept artist in Japan's game industry.",
+   "beat": "Concept artist",
+   "visual": "RPG status screen: pixel portrait, CLASS CHANGE! STUDENT to CONCEPT ARTIST, stats fill",
+   "keys": [
+    [
+     0.4,
+     "status: STUDENT"
+    ],
+    [
+     1.8,
+     "CLASS CHANGE! CONCEPT ARTIST"
+    ]
+   ],
+   "sfx": [
+    [
+     0.05,
+     "glitch",
+     0.25
+    ],
+    [
+     0.75,
+     "ding",
+     0.35
+    ],
+    [
+     0.95,
+     "switch",
+     0.2
+    ],
+    [
+     1.07,
+     "switch",
+     0.2
+    ],
+    [
+     1.19,
+     "switch",
+     0.2
+    ],
+    [
+     1.31,
+     "switch",
+     0.2
+    ]
+   ],
+   "caption_groups": [
+    [
+     "After graduating, she became a concept artist",
+     0.1,
+     1.8
+    ],
+    [
+     "in Japan's game industry.",
+     1.8,
+     3.3
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.22
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_itemget",
+   "world_fn": "itemget2",
+   "world": {
+    "a_at": 0.87,
+    "b_at": 2.8,
+    "swap": 1.95
+   },
+   "dur": 3.53,
+   "vo": "Proyeknya? Zelda: Breath of the Wild, sampai desain karakter Ninjala.",
+   "caption": "Her projects? Zelda: Breath of the Wild, even character design for Ninjala.",
+   "beat": "Games",
+   "visual": "Pixel treasure chest opens, real game case rises with rays, ITEM GET! + credit tag",
+   "keys": [
+    [
+     1.3,
+     "ITEM GET! Zelda"
+    ],
+    [
+     3.2,
+     "ITEM GET! Ninjala"
+    ]
+   ],
+   "sfx": [
+    [
+     0.1,
+     "swoosh",
+     0.3
+    ],
+    [
+     0.5,
+     "gdclick",
+     0.4
+    ],
+    [
+     0.85,
+     "ding",
+     0.35
+    ],
+    [
+     1.2,
+     "uiclick",
+     0.25
+    ],
+    [
+     1.75,
+     "whoosh2",
+     0.35
+    ],
+    [
+     2.45,
+     "gdclick",
+     0.4
+    ],
+    [
+     2.8,
+     "ding",
+     0.35
+    ],
+    [
+     3.1,
+     "uiclick",
+     0.25
+    ]
+   ],
+   "caption_groups": [
+    [
+     "Her projects? Zelda: Breath of the Wild,",
+     0.1,
+     1.95
+    ],
+    [
+     "even character design for Ninjala.",
+     1.95,
+     3.53
+    ]
+   ],
+   "trans": "zoom",
+   "xfade_in": 0.25
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_tablet",
+   "world_fn": "tablet2",
+   "world": {
+    "year_at": 0.1,
+    "click": 2.5
+   },
+   "dur": 3.38,
+   "vo": "Tahun dua ribu dua puluh, dia ikut lomba ilustrasi kartu Pokémon.",
+   "caption": "In 2020, she entered a Pokémon card illustration contest.",
+   "beat": "Contest",
+   "visual": "Drawing-tablet POV, stylus sketching, 2020 stamp, cursor clicks SUBMIT",
+   "keys": [
+    [
+     1.2,
+     "stylus sketching + 2020"
+    ],
+    [
+     2.9,
+     "SUBMIT clicked"
+    ]
+   ],
+   "sfx": [
+    [
+     0,
+     "glitch",
+     0.3
+    ],
+    [
+     0.12,
+     "flash",
+     0.45
+    ],
+    [
+     2.5,
+     "gdclick",
+     0.5
+    ]
+   ],
+   "caption_groups": [
+    [
+     "In 2020, she entered a Pokémon card illustration contest.",
+     0.17,
+     3.38
+    ]
+   ],
+   "trans": "glitch",
+   "xfade_in": 0.25
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_sheets",
+   "world_fn": "sheets",
+   "world": {
+    "count": [
+     0.2,
+     1.3
+    ],
+    "dark_at": 1.4,
+    "turn": 1.55,
+    "award": 3.3
+   },
+   "dur": 3.97,
+   "vo": "Dari empat ribu lima puluh karya, Zacian buatannya menang Judge's Award!",
+   "caption": "Out of 4,050 entries, her Zacian won a Judge's Award!",
+   "beat": "4,050 entries",
+   "visual": "Entry sheets storm + counter to 4.050, all goes dark, one sheet turns into her Zacian, JUDGE'S AWARD stamp",
+   "keys": [
+    [
+     0.9,
+     "entries + counter"
+    ],
+    [
+     2.4,
+     "Zacian turns"
+    ],
+    [
+     3.6,
+     "JUDGE'S AWARD"
+    ]
+   ],
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.35
+    ],
+    [
+     0.25,
+     "switch",
+     0.22
+    ],
+    [
+     0.39,
+     "switch",
+     0.22
+    ],
+    [
+     0.53,
+     "switch",
+     0.22
+    ],
+    [
+     0.67,
+     "switch",
+     0.22
+    ],
+    [
+     0.81,
+     "switch",
+     0.22
+    ],
+    [
+     0.9500000000000001,
+     "switch",
+     0.22
+    ],
+    [
+     1.09,
+     "switch",
+     0.22
+    ],
+    [
+     1.23,
+     "switch",
+     0.22
+    ],
+    [
+     1.4,
+     "impact",
+     0.3
+    ],
+    [
+     1.6,
+     "reveal",
+     0.4
+    ],
+    [
+     3.3,
+     "flash",
+     0.5
+    ]
+   ],
+   "caption_groups": [
+    [
+     "Out of 4,050 entries,",
+     0.14,
+     1.59
+    ],
+    [
+     "her Zacian won a Judge's Award!",
+     1.59,
+     3.97
+    ]
+   ],
+   "trans": "ink",
+   "xfade_in": 0.3
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_flyimp",
+   "world_fn": "flyimp",
+   "world": {
+    "lift_at": 1.35
+   },
+   "dur": 2.8,
+   "vo": "Kartu pertamanya, Impidimp di Brilliant Stars.",
+   "caption": "Her first card: Impidimp, in Brilliant Stars.",
+   "beat": "First card",
+   "visual": "Reversed fly-over onto Impidimp, 1ST CARD, push to the Illus. Rianti Hidayat line with marker",
+   "keys": [
+    [
+     0.9,
+     "reversed fly-over + 1ST CARD"
+    ],
+    [
+     2.5,
+     "credit line lit"
+    ]
+   ],
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.4
+    ],
+    [
+     0.3,
+     "impact",
+     0.3
+    ],
+    [
+     1.35,
+     "swoosh",
+     0.3
+    ]
+   ],
+   "caption_groups": [
+    [
+     "Her first card: Impidimp, in Brilliant Stars.",
+     0.12,
+     2.8
+    ]
+   ],
+   "trans": "burst",
+   "xfade_in": 0.3
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_pika",
+   "world_fn": "pika2",
+   "world": {
+    "stop": 3.84,
+    "flip": 4.85
+   },
+   "dur": 6.35,
+   "vo": "Di Thirtieth Celebration, ada tiga puluh Pikachu dari tiga puluh ilustrator. Nomor sembilan belas? Karya Rianti,",
+   "caption": "30th Celebration has 30 Pikachu by 30 illustrators. No. 19? Rianti's,",
+   "beat": "Pikachu 19/30",
+   "visual": "3D ring of 30 numbered slots brakes on 19, flips into her Pikachu, push onto the 19/30 mark",
+   "keys": [
+    [
+     1.2,
+     "ring of 30 slots"
+    ],
+    [
+     4.4,
+     "19/30"
+    ],
+    [
+     5.2,
+     "flip to card"
+    ],
+    [
+     6.2,
+     "19/30 mark"
+    ]
+   ],
+   "sfx": [
+    [
+     0.05,
+     "swoosh",
+     0.3
+    ],
+    [
+     0.2,
+     "switch",
+     0.18
+    ],
+    [
+     0.324,
+     "switch",
+     0.18
+    ],
+    [
+     0.456,
+     "switch",
+     0.18
+    ],
+    [
+     0.5960000000000001,
+     "switch",
+     0.18
+    ],
+    [
+     0.744,
+     "switch",
+     0.18
+    ],
+    [
+     0.9,
+     "switch",
+     0.18
+    ],
+    [
+     1.064,
+     "switch",
+     0.18
+    ],
+    [
+     1.236,
+     "switch",
+     0.18
+    ],
+    [
+     1.416,
+     "switch",
+     0.18
+    ],
+    [
+     1.604,
+     "switch",
+     0.18
+    ],
+    [
+     1.7999999999999998,
+     "switch",
+     0.18
+    ],
+    [
+     2.0039999999999996,
+     "switch",
+     0.18
+    ],
+    [
+     2.216,
+     "switch",
+     0.18
+    ],
+    [
+     2.436,
+     "switch",
+     0.18
+    ],
+    [
+     2.6639999999999997,
+     "switch",
+     0.18
+    ],
+    [
+     2.9,
+     "switch",
+     0.18
+    ],
+    [
+     3.144,
+     "switch",
+     0.18
+    ],
+    [
+     3.396,
+     "switch",
+     0.18
+    ],
+    [
+     3.6560000000000006,
+     "switch",
+     0.18
+    ],
+    [
+     3.924,
+     "switch",
+     0.18
+    ],
+    [
+     4.2,
+     "switch",
+     0.18
+    ],
+    [
+     4.484,
+     "switch",
+     0.18
+    ],
+    [
+     3.84,
+     "ding",
+     0.3
+    ],
+    [
+     4.85,
+     "reveal",
+     0.4
+    ]
+   ],
+   "caption_groups": [
+    [
+     "30th Celebration has 30 Pikachu",
+     0.12,
+     1.92
+    ],
+    [
+     "by 30 illustrators.",
+     1.92,
+     3.82
+    ],
+    [
+     "No. 19?",
+     3.92,
+     5.17
+    ],
+    [
+     "Rianti's,",
+     5.22,
+     6.35
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.25
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_master",
+   "world_fn": "master2",
+   "world": {
+    "a_at": 0.98,
+    "b_at": 2.19
+   },
+   "dur": 2.85,
+   "vo": "satu set bareng Ken Sugimori dan Atsuko Nishida.",
+   "caption": "in the same set as Ken Sugimori and Atsuko Nishida.",
+   "beat": "Same set",
+   "visual": "Master set of 30 pulls back into view, name chips",
+   "keys": [
+    [
+     1.4,
+     "master set + chips"
+    ],
+    [
+     2.6,
+     "all chips"
+    ]
+   ],
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.3
+    ],
+    [
+     0.3,
+     "uiclick",
+     0.25
+    ],
+    [
+     0.98,
+     "uiclick",
+     0.3
+    ],
+    [
+     2.19,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "caption_groups": [
+    [
+     "in the same set as Ken Sugimori and Atsuko Nishida.",
+     0.17,
+     2.85
+    ]
+   ],
+   "trans": "zoom",
+   "xfade_in": 0.25
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_volt",
+   "world_fn": "volt",
+   "world": {},
+   "dur": 3.62,
+   "vo": "Bulan lalu, Electivire-nya jadi Illustration Rare di Delta Reign.",
+   "caption": "Last month, her Electivire became an Illustration Rare in Delta Reign.",
+   "beat": "Electivire",
+   "visual": "Macro glide across Electivire with crackling lightning, pull back, push to DLR 108/103",
+   "keys": [
+    [
+     0.6,
+     "glide + lightning"
+    ],
+    [
+     2.6,
+     "full card"
+    ],
+    [
+     3.4,
+     "set code"
+    ]
+   ],
+   "sfx": [
+    [
+     0.05,
+     "impact",
+     0.35
+    ],
+    [
+     0.1,
+     "whoosh2",
+     0.3
+    ],
+    [
+     1.32,
+     "flash",
+     0.4
+    ],
+    [
+     2.3,
+     "swoosh",
+     0.25
+    ],
+    [
+     2.95,
+     "whoosh2",
+     0.25
+    ]
+   ],
+   "caption_groups": [
+    [
+     "Last month, her Electivire became",
+     0.17,
+     1.72
+    ],
+    [
+     "an Illustration Rare in Delta Reign.",
+     1.72,
+     3.62
+    ]
+   ],
+   "trans": "burst",
+   "xfade_in": 0.3
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_dusk",
+   "world_fn": "desk",
+   "world": {
+    "dusk": true,
+    "foot": [
+     "THE SAME DESK",
+     "THE JUNIOR-HIGH DREAM"
+    ]
+   },
+   "dur": 1.57,
+   "vo": "Dan mimpi waktu SMP itu?",
+   "caption": "And that junior-high dream?",
+   "beat": "The dream",
+   "visual": "Back to the desk at dusk, slow push",
+   "keys": [
+    [
+     0.8,
+     "desk at dusk"
+    ]
+   ],
+   "sfx": [
+    [
+     0.1,
+     "swoosh",
+     0.2
+    ]
+   ],
+   "caption_groups": [
+    [
+     "And that junior-high dream?",
+     0.2,
+     1.57
+    ]
+   ],
+   "trans": "leak",
+   "xfade_in": 0.35
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_credits",
+   "world_fn": "tvcredits",
+   "world": {
+    "hl": [
+     1.0,
+     1.7
+    ],
+    "chip_at": 3.0,
+    "quest_at": 4.0
+   },
+   "dur": 4.99,
+   "vo": "Dia ikut bikin konsep latar Eiyuden Chronicle, game penerus Suikoden dari pencipta aslinya.",
+   "caption": "She helped design backgrounds for Eiyuden Chronicle, Suikoden's successor, by its own creator.",
+   "beat": "Eiyuden",
+   "visual": "End-credits roll, her credit highlighted, Murayama chip, QUEST COMPLETE",
+   "keys": [
+    [
+     1.4,
+     "credits + highlight"
+    ],
+    [
+     3.3,
+     "Murayama chip"
+    ],
+    [
+     4.7,
+     "QUEST COMPLETE"
+    ]
+   ],
+   "sfx": [
+    [
+     1.0,
+     "swoosh",
+     0.2
+    ],
+    [
+     3.0,
+     "uiclick",
+     0.3
+    ],
+    [
+     4.0,
+     "ding",
+     0.3
+    ]
+   ],
+   "caption_groups": [
+    [
+     "She helped design backgrounds for Eiyuden Chronicle,",
+     0.13,
+     2.43
+    ],
+    [
+     "Suikoden's successor, by its own creator.",
+     2.48,
+     4.99
+    ]
+   ],
+   "trans": "focus",
+   "xfade_in": 0.35
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_cabinet",
+   "world_fn": "shop",
+   "world": {
+    "q_at": 2.6
+   },
+   "dur": 3.89,
+   "vo": "Kartu-kartu Rianti ada di Kard Avenue. Kamu udah punya yang mana?",
+   "caption": "Rianti's cards are at Kard Avenue. Which one do you have?",
+   "beat": "At Kard Avenue",
+   "visual": "Glass cabinet, 4 listings slide forward, ? bubbles",
+   "keys": [
+    [
+     1.6,
+     "cabinet filled"
+    ],
+    [
+     3.2,
+     "? bubbles"
+    ]
+   ],
+   "sfx": [
+    [
+     0.15,
+     "tap",
+     0.35
+    ],
+    [
+     0.45,
+     "tap",
+     0.35
+    ],
+    [
+     0.75,
+     "tap",
+     0.35
+    ],
+    [
+     1.05,
+     "tap",
+     0.35
+    ],
+    [
+     2.6,
+     "pop",
+     0.3
+    ],
+    [
+     2.7,
+     "pop",
+     0.3
+    ],
+    [
+     2.8,
+     "pop",
+     0.3
+    ],
+    [
+     2.9,
+     "pop",
+     0.3
+    ]
+   ],
+   "caption_groups": [
+    [
+     "Rianti's cards are at Kard Avenue.",
+     0.14,
+     2.34
+    ],
+    [
+     "Which one do you have?",
+     2.49,
+     3.89
+    ]
+   ],
+   "trans": "whip",
+   "xfade_in": 0.25
+  },
+  {
+   "type": "end_card",
+   "img": "23_follow_us_cta.jpg",
+   "dur": 3.87,
+   "vo": "Follow Kard Avenue untuk cerita kartu lainnya, dan download aplikasinya sekarang.",
+   "caption": "",
+   "beat": "End card",
+   "trans": "leak",
+   "xfade_in": 0.3
+  }
+ ]
+}
