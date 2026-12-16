@@ -40,7 +40,7 @@ Start from the newest library whose genre fits, and put new motion in a new `*_w
 
 ## 4. OP-16 libraries (`examples/op16_reel2/op16_worlds.py`)
 
-**Reel 2 worlds (anime-clip format, playbook §24):**
+**Reel 2 worlds (anime-clip format; SKILL.md, history §24):**
 - `clipfs`: full-screen anime insert. Crop around the subject with `fx`/`fy`, slow push ≤1.08, light black gradient top/bottom, no letterbox. Two subjects → top/bottom split `split=[{cx, cy, h}, {cx, cy, h}]`; too wide → `band=.62` over a blurred fill; two framings → `fxs=[fx_first, fx_second, switch_frame]`; character line → `animesub=[[text, t0, t1, y]]`; stamps over clips blend as overlay (5th stamp value, e.g. `.9`). Clean frames with `clean_clips.py` / `subclean.py`, extract at `scale=-2:1080`. Per-clip gain = 5th value of a `timeline.json` clip (e.g. `.085`); ambience rms ≈ .03 (`build_audio.py`).
 - `vacant2`: lightning reveal, boss card rises from smoke and shatters, VACANT stamp, ice + fire storms carry two cards in, lightning clash.
 - `stampcard`: card "file" with rubber stamps (CANDIDATE #1, HIRED, RESIGNED…), labels, drop-in, drain to b/w with frost.
@@ -89,7 +89,7 @@ Start from the newest library whose genre fits, and put new motion in a new `*_w
 |---|---|
 | `examples/video26/` … `video31/` | newest builds (see §2 and each README) |
 | `examples/video25/` | Counterfeit Check main + trial; trial derived from the main builder |
-| `examples/op16_reel2/` | anime-clip reference build (§24): `build_cfg.py`, `reel.json`, `tighten2.py` (splices a re-recorded VO, writes `timeline.json`), `build_audio.py`, `clean_clips.py`, `subclean.py`, `cover_reel2.py` (split-screen anime still behind the card layout) |
+| `examples/op16_reel2/` | anime-clip reference build (history §24): `build_cfg.py`, `reel.json`, `tighten2.py` (splices a re-recorded VO, writes `timeline.json`), `build_audio.py`, `clean_clips.py`, `subclean.py`, `cover_reel2.py` (split-screen anime still behind the card layout) |
 | `examples/op16/` | Reel 1 build: `build_cfg6.py`, `reel.json`, `tighten5.py`, `build_audio.py`, `cover_v19.py`, `cover_reel1.py` |
 | `examples/video20/`, `examples/dvn1/` | Glow Up / Debut vs Now builds (`build_cfg2.py`, `build_cfg.py` + `tl.mp()` keyword cues, `cover_glow6.py`) |
 | `examples/video18/` | v3.9 reference (`gen.py`, `reel.json`, `reel_trial.json`, `prep.py`, traced Sunday masks) |

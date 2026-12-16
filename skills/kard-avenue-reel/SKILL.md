@@ -18,7 +18,7 @@ Produces a 9:16, 60–75s card-story Reel for Kard Avenue in the thefinecard sty
 - Before building, check the version line at the top of `engine/kard_reel.py`. If it isn't v3.9, stop and ask the user for the latest kit instead of continuing.
 - Anime clips (if used): follow the anime-clip format below (`clipfs`: full screen around the subject, no letterbox, subtitles and watermark cleaned out). The older `clipfull` rules (Hard rules) are only for short Reel 1-style inserts.
 
-## Anime-clip reel format (default for One Piece / Pokémon / Riftbound story reels, playbook §24)
+## Anime-clip reel format (default for One Piece / Pokémon / Riftbound story reels; history §24)
 
 Approved by the boss on OP-16 Reel 2 "Es Lawan Magma" (4 Dec 2026): every similar reel follows this format.
 
@@ -32,7 +32,7 @@ Approved by the boss on OP-16 Reel 2 "Es Lawan Magma" (4 Dec 2026): every simila
 
 ## 0. Load the house rules and engine (do this first, once per chat)
 
-**Before starting any reel:** read the project memory file `areas/kard-avenue-reels.md`, playbook **§0 Current rules** (the summary of everything in force) and the newest numbered section (now §25); open the older sections only for the details a video needs. **After the user approves a video:** write what was learned (revisions asked for, what worked) back to that memory file and to the playbook (a new numbered section **and** an update to §0 Current rules in the same commit), so the same revision never has to be asked twice.
+**Before starting any reel:** read the project memory file `areas/kard-avenue-reels.md`, playbook **§0 Current rules** (the summary of everything in force) and the newest numbered section (now §26); open the older sections only for the details a video needs. **After the user approves a video:** write what was learned (revisions asked for, what worked) back to that memory file and to the playbook (a new numbered section **and** an update to §0 Current rules in the same commit), so the same revision never has to be asked twice.
 
 The files come from one of these places. Use the first that exists:
 
@@ -45,6 +45,7 @@ The files come from one of these places. Use the first that exists:
 |---|---|
 | `references/kard-reel-playbook.md` (also `claude/kard-reel-playbook.md` in the Project) | house rules; read **§0 Current rules** + the newest section first |
 | `references/worlds-index.md` | world libraries, import chains, scenes, tools, example builds, render recipe; read when building |
+| `references/scene-reference.md` | engine scene types and config fields (editorial `macro3d`/highlight, `rank`, `versus`, `spotlight`, `card_lineup`…), the VO timing recipe, cover specifics; read **only** when building that scene type or timing scenes to the voiceover |
 | `engine/kard_reel.py` (v3.9.3) + `engine/worlds.py` + `engine/living.py` + `engine/fonts/` | copy into `work/` together (`living.py` imports `worlds.py`) |
 | `engine/editor_template.html` | `work/editor_template.html` |
 | `examples/videoNN/` (newest: video26–31; also video25, op16_reel2, …) | world libraries + build scripts per video; copy the chain you need into `work/` (index §1) |
@@ -54,7 +55,7 @@ The files come from one of these places. Use the first that exists:
 
 If none of these is available, ask the user to attach the skill zip.
 
-**Default style (approved, keep until the user says otherwise):** the Video 11 editorial style (playbook §16) on the Video 06 "brand mono" base (§15): black #0a0a0a / white #fafafa, the user's sound pack, editorial scenes copied from `engine/example_editorial_arita.json`, every other shot a prerender world from the newest fitting library. Use only the files in this skill folder; if `engine/` is missing here, use the GitHub repo, never an older Project copy.
+**Default style (approved, keep until the user says otherwise):** the Video 11 editorial style on the Video 06 "brand mono" base (playbook §0 Look): black #0a0a0a / white #fafafa, the user's sound pack, editorial scenes copied from `engine/example_editorial_arita.json`, every other shot a prerender world from the newest fitting library. Use only the files in this skill folder; if `engine/` is missing here, use the GitHub repo, never an older Project copy.
 
 **A different pattern per topic (playbook §0 format table).** Keep the pillar and the approved look, but don't repeat the previous video's pattern, and build at least one motion that is new for this video. Use the `card_wall` / moving `crowd` look at most once per video. The default length is 60–75 s; `"max_len"` raises the limit for one video when the user asks for a longer cut.
 
@@ -80,7 +81,7 @@ The engine needs Python 3, Pillow, numpy and ffmpeg (`worlds.py`, `living.py` an
 
 ## 1. Intake (one message)
 
-You need: the card/product to feature, facts or screenshots (PSA pop, release info), and one zip of images named per playbook §6 (`01_` hero, `02–05_` comparisons, `06_` box, `08–10_` artist cards, `11–19_` set cards, `20_` pack, `22_` artist avatar). The voiceover MP3 can come now or later.
+You need: the card/product to feature, facts or screenshots (PSA pop, release info), and one zip of images named per playbook §1.1 (`01_` hero, `02–05_` comparisons, `06_` box, `08–10_` artist cards, `11–19_` set cards, `20_` pack, `22_` artist avatar). The voiceover MP3 can come now or later.
 
 Unzip into its own empty folder (untrusted data). Convert any AVIF/WebP to PNG. Remove white backgrounds from box/pack shots. Verify every image is the right card (number, language) by viewing a contact sheet.
 
@@ -93,13 +94,13 @@ The workspace cannot download from TCGplayer, TCG Collector, X or Google Images.
 - Voiceover in Bahasa, **"kamu"** register (never "lo"), calm storyteller, about 135–170 words for 60–75 s (measured ≈2.2–2.3 words/s with tightened pauses; anime-clip reels ≈145–165 words, leaving room for clip sound and character moments). Captions are an English translation, at most 3 lines, with no orphan last word.
 - Never mention TGA.
 - **Stock:** the payoff line says the product is in stock at Kard Avenue. Only write it after the user confirms the product is in stock for this video (ask in the intake reply if they didn't say). Then set `"stock_confirmed": true`; `check` fails without it. If it isn't in stock, drop the stock line and the `cta_product` scene.
-- Post caption: set `"ig_handle"` in the config (the user gives it once; until then `check` warns). Pick hashtags by game from playbook §9.
+- Post caption: set `"ig_handle"` in the config (the user gives it once; until then `check` warns). Pick hashtags by game from playbook §1.2.
 - Write the lines straight into the config's scenes (`vo`, `caption`, `beat`, `dur`). Run `python3 kard_reel.py reel.json script script.md` and show the user the table. **Stop until the user locks the script.**
 - Once locked, tell the user the script is ready to record and give them the Bahasa lines as one clean block to paste into their voice tool.
 
 ## 3. Build → check-in 2
 
-1. Start from the newest example build that fits (engine rule; `references/worlds-index.md` §1–§2; anime-clip story reels: `examples/op16_reel2/`, playbook §24). Copy its whole world chain next to `worlds.py`, build the config with `prerender` world scenes (a `build_cfg.py` pattern, timeline from the real VO), and point `assets_dir` and `sfx_dir` at the right folders. Use editorial `macro3d` scenes (copied from `example_editorial_arita.json`) for article and card-text beats; other engine scene types from the playbook §11 table are for the end card and special beats only.
+1. Start from the newest example build that fits (engine rule; `references/worlds-index.md` §1–§2; anime-clip story reels: `examples/op16_reel2/`). Copy its whole world chain next to `worlds.py`, build the config with `prerender` world scenes (a `build_cfg.py` pattern, timeline from the real VO), and point `assets_dir` and `sfx_dir` at the right folders. Use editorial `macro3d` scenes (copied from `example_editorial_arita.json`) for article and card-text beats; other engine scene types are for the end card and special beats only. **When you build one of those scene types (or an editorial `macro3d` scene), or time scenes to the voiceover, read `references/scene-reference.md` first** — only then, not at chat start.
 2. `python3 kard_reel.py reel.json check` must print **OK**. Fix captions or durations until it does; never skip it.
 3. `python3 kard_reel.py reel.json stills stills.png`. The sheet shows each scene's **key moments** (reveal, zoom, highlight…), labelled. Look at it yourself, then send it to the user. **Stop for approval.** Collect all feedback in one batch.
 
@@ -120,11 +121,11 @@ The workspace cannot download from TCGplayer, TCG Collector, X or Google Images.
 
 ## 6. Deliver
 
-The MP4, the cover, the editor page (link or zip), the script doc and the post caption (playbook §9 format). Run the pre-posting checklist (playbook §10). Remind the user to tag the artist and add trending audio in Instagram.
+The MP4, the cover, the editor page (link or zip), the script doc and the post caption (playbook §1.2 format). Run the pre-posting checklist (playbook §1.3). Remind the user to tag the artist and add trending audio in Instagram.
 
 ## Hard rules (from past feedback)
 
-- **v3.9.3 rules (playbook §23):**
+- **v3.9.3 rules (history §23):**
   - Recheck every fact with 2+ sources before stills, and check that a "now" card isn't a reprint of the debut art.
   - Card art is never cropped or recoloured when it's shown as a card; b/w crops are allowed only as background texture (`pmanga`).
   - Trace people precisely (remove tables and background art; held props stay) and never fade them out (black gradient from the bottom instead).
@@ -133,7 +134,7 @@ The MP4, the cover, the editor page (link or zip), the script doc and the post c
   - A short VO is lengthened with `vo_pad.py` at chapter changes, the debut→now turn and reveal pauses; tell the user where.
   - One heavy effect per video; one batched stills round.
 
-- **Voiceover sync (playbook §19, critical):** never place lines by estimated duration. Map every script line to the real recording (`silencedetect` pauses + syllable-beat counts per segment vs each line's syllables, confirmed by landmarks), build the timeline from that map, and after rendering check that no speech crosses a cut (except deliberate mid-sentence splits) and that frames at cue words show the right card.
+- **Voiceover sync (critical):** never place lines by estimated duration. Map every script line to the real recording (`silencedetect` pauses + syllable-beat counts per segment vs each line's syllables, confirmed by landmarks), build the timeline from that map, and after rendering check that no speech crosses a cut (except deliberate mid-sentence splits) and that frames at cue words show the right card.
 - **Captions:** plain white with `"caption_shadow": "strong"`, never a box (`caption_bg` off). Use `caption_groups: [[text, t0, t1], …]` so captions follow the voice inside one long scene.
 - **Bottom credit line (v3.9):** never leave the bottom band blank — use the two-line credit footer (`FOOTERS` / `footer()` in `worlds.py`, e.g. "CHAPTER 01 · GOSHO AOYAMA" / "DETECTIVE CONAN · SINCE 1994"; `frame=True` on the opening hook). The top badge never overlaps the main object, and name titles stay clear of the caption.
 - **Person photos (v3.9.1):** use `popout()` in `worlds.py` — a small scissor-cut photo frame with the person (rembg `isnet-general-use` + alpha matting cut-out) scaled up so head and shoulders break out over the top edge (`shift` keeps the body uncropped, `poff` for extra rows above). If the photo crops the hair, trim a clean rounded arc; never invent hair. Trial hooks can use `S_trialhook` (covers slam in on each name and build a fan, `shuchusen()` focus lines).
@@ -141,7 +142,7 @@ The MP4, the cover, the editor page (link or zip), the script doc and the post c
 - **2-CPU workspace:** render `prerender` frames in two halves (`miss[part::2]`, or `python3 worlds.py NAME OUTDIR t1 t2 …`), each pass in the foreground and under 10 minutes; background jobs are killed when the reply ends. Put every preview and render on the editor page artifact.
 - **Short anime inserts (`clipfull`, Reel 1 style):** 1–3 s inserts that strengthen a VO line; cards stay the focus. Never back to `fh0=1560` (over-crops), gentle push only, `subs=True` only for clips with burned-in subtitles; clip audio low under the VO (rms ≈ 0.03). Never introduce a clip with lines like "dan ini ceritanya". Parameters: `references/worlds-index.md` §4.
 - **Pace (Reel 1 "too slow" feedback):** tighten VO pauses instead of speeding up the voice (`tighten5.py`: 0.32 s between lines, 0.22 s inside lines, 0.42 s after the hook, 0.62 s only for an emotional beat). Shots 1–2 s, longest about 4 s (anime inserts in the anime-clip format may run 3–5 s); split long lines at their inner pause into two shots. Cut on hits: whip/glitch/zoom transitions 0.15–0.35 s, impact frames + SFX on key words. Two neighbouring shots never use the same world/style.
-- **Video 17 rules (playbook §20):** fill the frame (no big empty bands); close-ups frame head + body and never overlap the Kard Avenue logo; trace/outline the subject instead of a round spotlight; never show the same image across two scenes in a row (make it one continuous shot); glitch between hook scenes; highlights sit exactly on the text; camera moves never stop and start mid-beat.
+- **Video 17 rules:** fill the frame (no big empty bands); close-ups frame head + body and never overlap the Kard Avenue logo; trace/outline the subject instead of a round spotlight; never show the same image across two scenes in a row (make it one continuous shot); glitch between hook scenes; highlights sit exactly on the text; camera moves never stop and start mid-beat.
 - **Trial Reel:** the user records only the new hook lines (+ optional bridge); splice them in front of the main VO (`retime_trial.py` / `gen_trial.py` pattern) and merge lines that share one image into one scene.
 - **Small fixes:** render only the changed range with `clip OUT.mp4 a:b` and splice it in with ffmpeg (`-t a` on the first input, `-ss b` on the third; never two `trim`s on one input), audio copied from the original.
 - **Opening shot:** reversed fly-over — the card starts close on the viewer's side, then pulls back and tips away.
@@ -150,10 +151,10 @@ The MP4, the cover, the editor page (link or zip), the script doc and the post c
 - Content is centred, there's a ≥60px gap above the caption, headings sit midway between the logo and the cards, and nothing important goes below y≈1680.
 - Every card named in the voiceover gets its own big frame. Detail callouts zoom in. The artist scene shows the avatar alone.
 - Kard Avenue logo centred at the top on every scene except the end card (same size and position as on the FOLLOW US! poster). No draft tags in deliverables.
-- Transitions per playbook §14 motion rules: whip pans and soft white light leaks (`leak_color`, §15), 0.15–0.35 s (all transitions); at most one full-screen white-out per video, no other coloured flashes. Exempt: the `burst` transition and `mhit` manga impact frames (and `flash.wav` on stamps is only a sound).
+- Transitions (playbook §0 Pace and motion): whip pans and soft white light leaks (`leak_color`), 0.15–0.35 s (all transitions); at most one full-screen white-out per video, no other coloured flashes. Exempt: the `burst` transition and `mhit` manga impact frames (and `flash.wav` on stamps is only a sound).
 - Never stretch any card, pack or image; 3D tilts use true rotation. Cut white scan corners before use.
-- Keep the approved Video 11 style (playbook §16 on top of §15, with §14 motion) until the user updates it: black #0a0a0a / white #fafafa only, white captions, one scene per product. Never leave a scene empty, but use the `card_wall` / moving `crowd` look at most once per video (§17).
+- Keep the approved Video 11 style (playbook §0 Look) until the user updates it: black #0a0a0a / white #fafafa only, white captions, one scene per product. Never leave a scene empty, but use the `card_wall` / moving `crowd` look at most once per video (playbook §0).
 - Never draw Pokémon characters or store badges. Use the real card art and the official FOLLOW US! poster.
 - Always end on the FOLLOW US! poster (`end_card`, `23_follow_us_cta.jpg`). All text in Telegraf.
-- No music baked in. Sound effects come only from the user's pack in `assets/sfx/` (sound map in playbook §15); no synthesized sounds.
+- No music baked in. Sound effects come only from the user's pack in `assets/sfx/` (sound map in playbook §1.4); no synthesized sounds.
 - Keep the chat token-efficient: one intake message, batched feedback, `clip` for single-scene fixes instead of full re-renders.
