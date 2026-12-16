@@ -8,7 +8,7 @@ Run a world: `python3 <module>.py NAME w_NAME [--part k/2] [t …]` (two halves 
 
 ```
 engine/worlds.py
- └─ examples/op16_reel2/op16_worlds.py   (superset of examples/op16/op16_worlds.py — always use this copy)
+ └─ examples/op16_reel2/op16_worlds.py   (the only op16_worlds; the older Reel 1 subset is archived)
      ├─ examples/video25/cf_worlds.py     explainer / animated-vector worlds
      │   ├─ video26/ns_worlds.py → ns2_worlds.py      (ns_worlds also imports dvn_worlds + glow_worlds)
      │   ├─ video27/pk_worlds.py
@@ -97,7 +97,7 @@ Start from the newest library whose genre fits, and put new motion in a new `*_w
 | `engine/example_editorial_arita.json` | Video 11 editorial scenes to copy into a worlds config |
 | `engine/example_countdown_most_graded.json` | Ranked Countdown pattern (placeholder card names) |
 | `engine/example_rivalry_lore_vendetta.json` | Rivalry Lore pattern (`versus`, `versus_rows`, `diptych`, `shadow_clones`, `seal`, rain slam) |
-| `engine/example_brand_mono_delta_reign.json`, `engine/example_3d_illustration_contest.json` | older reference configs (Video 06 / 05) |
+| `archive/kard-avenue-reel/engine/` | older reference configs (Video 05 `example_3d_illustration_contest.json`, Video 06 `example_brand_mono_delta_reign.json`), archived |
 
 Scripts in example folders use their video's working layout: adjust paths before reuse.
 
