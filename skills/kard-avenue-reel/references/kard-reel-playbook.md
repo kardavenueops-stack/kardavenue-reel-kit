@@ -10,7 +10,7 @@ Engine, world libraries, tools and example configs live in the GitHub repo `kard
 
 ---
 
-## 0. CURRENT RULES (read first) — updated 16 Dec 2026
+## 0. CURRENT RULES (read first) — updated 16 Dec 2026 (§27 added)
 
 This is everything that applies now. **Whoever adds a new numbered section must update this section in the same commit.** Also read the project memory files for Kard Avenue reels (per-video feedback) and the newest numbered section (now §26).
 
@@ -25,7 +25,7 @@ This is everything that applies now. **Whoever adds a new numbered section must 
 |---|---|
 | One Piece / Pokémon / Riftbound story or lore | **Anime-clip reel** (SKILL.md format; history §24), 2–3 moments, split big lore into a series |
 | News, how-to, education ("your collection") | Explainer worlds (§25, Video 26 news reel) |
-| One illustrator / mangaka | Artist story (Videos 28–29 libraries; editorial highlighter scenes) |
+| One illustrator / mangaka | Illustrator story: the Video 29 (Kazuki Minami) recipe in §27, with 2D + 3D animation worlds; editorial highlighter scenes |
 | Several artists, then vs now | Debut vs Now / Glow Up (`dvn_worlds`, worlds-index §5) |
 | Top-N, data | Ranked countdown (Video 27 retro-game genre) |
 | Rivals / one lore story | Rivalry Lore: one story per reel, split broad topics into separate reels |
@@ -241,3 +241,16 @@ Libraries: `examples/video26/` … `examples/video31/` (each has a README); chai
 - Stutter fixes: mipmapped textures for thin lines; one eased camera path per shot (zoom in log space); less camera move in short shots.
 - Cover: hero straight + two tilted cards, blurred 3D calendar background lit gold, headline in the user's wording (3 tight lines when long), small gap between cards and text.
 - Stock via `kardavenue.com/search?keyword=…` in the browser; no listing → no stock claim (payoff pivoted to Delibird). Never another shop's product photo; check a box photo is the right edition.
+
+## 27. Illustrator story format: the Video 29 recipe + 2D/3D animation (feedback of 16 Dec 2026)
+
+Boss/user note after a new illustrator reel (Himeno) came out colourful: they liked its 3D and animations and its mix of 2D and 3D worlds, but missed what made the Kazuki Minami reel (Video 29, 63 s) work. **Keep both: the Video 29 skeleton with the black/white look, plus the 2D + 3D animated worlds.** Never let a new look replace the skeleton.
+
+- **Look stays black/white** (§0 Look): colour only from the card art (and approved seasonal accents). The Himeno-style 2D and 3D animated worlds are drawn in the video's black/white palette; colourful worlds were the part that didn't fit.
+- **Close-ups are required:** a medium close-up pan on the winning artwork with parallax, a super close-up on one detail (the contest stamp, a signature), a macro glide over the newest card's art, the box close-up. Never a whole-card-only reel.
+- **Card variant showings are required:** the debut/older print next to the new one (diagonal split or side by side, labelled with the years), the Japanese print of any card named, the promo and the chase card in their own frames. Every card named in the VO gets its own big frame.
+- **Pace:** a new picture or perspective every 1.5–2.5 s (Video 29 ran 63 s in about 18 scenes with several shots inside each). Nothing sits still; the camera never stops.
+- **Transitions:** mixed, never the same twice in a row, 0.15–0.35 s: `glitch`, `burst` on the big hits, `whip`, `zoom`, `ink`, `page`, `leak`, `focus`, with a hard cut now and then (Video 29 used 3 glitch, 3 burst, 3 whip, 2 zoom, 2 ink and 2 cuts). Burn and dip-to-black style transitions are wanted too; the engine has no `burn` or `black` transition yet (engine item for the skill-update chat).
+- **Video 29 skeleton to reuse:** hook with a hidden card or sketch, then a glitchy "MOST WANTED?" tease; the artist's photo with name and role (noir spot); the contest stamp ("FIRST TIME"); a 2D animated beat (blank page and sticky notes); the winning artwork in parallax; the card reveal with its promo number; a 3D data map with counters (entries per country); starburst GRAND PRIZE; a UI-style animation for audience reaction (comment feed); a time jump ("2026, two years later"); the new card reveal and its #1 CHASE badge; old vs new side by side; macro glide; the box vault with the card rising out and "READY AT KARD AVENUE"; the JP promo print; the FOLLOW US! end card.
+- **2D + 3D:** a 2D drawn beat (notes, sketch, UI) is good when it is followed straight away by a 3D shot or a real card close-up, so the reel never stays flat; keep objects proportional and physically natural (§0 Pace and motion).
+- Libraries: `examples/video29/` (`mn_worlds`, `trial_worlds`) for this skeleton; the Himeno build's own library is not in the kit yet (ask the user to attach it to add it).
