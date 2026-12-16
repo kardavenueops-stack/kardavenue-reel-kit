@@ -1,6 +1,6 @@
 # Worlds index: libraries, scenes, tools and example builds
 
-Read this **when building** (choosing worlds, copying a chain into `work/`), not at the start of a chat. House rules are in the playbook (§0 Current rules first). Every world is rendered to a frame folder and played by `kard_reel.py` as a `prerender` scene:
+Read this **when building** (choosing worlds, copying a chain into `work/`), not at the start of a chat. For the beat-by-beat recipes of the approved reels (which world makes which beat), see `format-recipes.md`. House rules are in the playbook (§0 Current rules first). Every world is rendered to a frame folder and played by `kard_reel.py` as a `prerender` scene:
 `{"type": "prerender", "frames": "../w_NAME", "world_fn": "<fn>", "world": {...}}`.
 Run a world: `python3 <module>.py NAME w_NAME [--part k/2] [t …]` (two halves in parallel, each pass under 10 min; config from env `REEL` or `reel.json`). Stills: `WORLDS=<module>.py python3 tools/keys.py 0 2` (+ `1 2`); full frames: `tools/render_parts.py 0 2 500` (+ `1 2 500`).
 
