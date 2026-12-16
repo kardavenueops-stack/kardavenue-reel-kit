@@ -45,6 +45,7 @@ The files come from one of these places. Use the first that exists:
 |---|---|
 | `references/kard-reel-playbook.md` (also `claude/kard-reel-playbook.md` in the Project) | house rules; read **§0 Current rules** + the newest section first |
 | `references/worlds-index.md` | world libraries, import chains, scenes, tools, example builds, render recipe; read when building |
+| `references/scene-reference.md` | engine scene types and config fields (editorial `macro3d`/highlight, `rank`, `versus`, `spotlight`, `card_lineup`…), the VO timing recipe, cover specifics; read **only** when building that scene type or timing scenes to the voiceover |
 | `engine/kard_reel.py` (v3.9.3) + `engine/worlds.py` + `engine/living.py` + `engine/fonts/` | copy into `work/` together (`living.py` imports `worlds.py`) |
 | `engine/editor_template.html` | `work/editor_template.html` |
 | `examples/videoNN/` (newest: video26–31; also video25, op16_reel2, …) | world libraries + build scripts per video; copy the chain you need into `work/` (index §1) |
@@ -99,7 +100,7 @@ The workspace cannot download from TCGplayer, TCG Collector, X or Google Images.
 
 ## 3. Build → check-in 2
 
-1. Start from the newest example build that fits (engine rule; `references/worlds-index.md` §1–§2; anime-clip story reels: `examples/op16_reel2/`). Copy its whole world chain next to `worlds.py`, build the config with `prerender` world scenes (a `build_cfg.py` pattern, timeline from the real VO), and point `assets_dir` and `sfx_dir` at the right folders. Use editorial `macro3d` scenes (copied from `example_editorial_arita.json`) for article and card-text beats; other engine scene types (history §11, `archive/playbook-history.md`) are for the end card and special beats only.
+1. Start from the newest example build that fits (engine rule; `references/worlds-index.md` §1–§2; anime-clip story reels: `examples/op16_reel2/`). Copy its whole world chain next to `worlds.py`, build the config with `prerender` world scenes (a `build_cfg.py` pattern, timeline from the real VO), and point `assets_dir` and `sfx_dir` at the right folders. Use editorial `macro3d` scenes (copied from `example_editorial_arita.json`) for article and card-text beats; other engine scene types are for the end card and special beats only. **When you build one of those scene types (or an editorial `macro3d` scene), or time scenes to the voiceover, read `references/scene-reference.md` first** — only then, not at chat start.
 2. `python3 kard_reel.py reel.json check` must print **OK**. Fix captions or durations until it does; never skip it.
 3. `python3 kard_reel.py reel.json stills stills.png`. The sheet shows each scene's **key moments** (reveal, zoom, highlight…), labelled. Look at it yourself, then send it to the user. **Stop for approval.** Collect all feedback in one batch.
 

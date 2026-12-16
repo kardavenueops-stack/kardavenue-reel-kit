@@ -4,7 +4,7 @@ Instructions for making Kard Avenue card-story Reels with Claude. Read **§0 Cur
 
 **This playbook always wins.** Older script docs (`claude/video-NN-*.md`) are content records only: their facts, lines and assets can be reused, but voice, register ("kamu"), format, layout and workflow always come from this file, even where an old doc says otherwise (e.g. Video 01's "Zandhira" / "lo").
 
-Engine, world libraries, tools and example configs live in the GitHub repo `kardavenueops-stack/kardavenue-reel-kit` (`skills/kard-avenue-reel/`). World libraries, scenes, tools and the render recipe: `references/worlds-index.md` (read when building). Script structure reference: `references/reference-thefinecard-style.md`.
+Engine, world libraries, tools and example configs live in the GitHub repo `kardavenueops-stack/kardavenue-reel-kit` (`skills/kard-avenue-reel/`). World libraries, scenes, tools and the render recipe: `references/worlds-index.md` (read when building). Script structure reference: `references/reference-thefinecard-style.md`. Scene-type fields and the VO timing recipe: `references/scene-reference.md` (read only when building that scene type or timing scenes to the voiceover).
 
 **History:** the old sections §1–§24 (engine v2.1 → v3.9.3, Videos 04–24) are in `archive/playbook-history.md` at the repo root. They are not read at chat start. Every rule still in force was carried into §0 or §1 below; open the archive only for the background of a rule or an old scene type.
 
