@@ -168,7 +168,7 @@ Claude converts any format (AVIF/WebP/JPG) and removes backgrounds.
 | `bonecrack`, `ding`, `gdclick`, `pop`, `uiclick`, `switch` | impacts, dings, clicks, card pops, label pops, counter ticks |
 | `rizz` | villain grin |
 | `sent`, `hl_sweep_*` | extras (the highlighter sweep sound is no longer used) |
-Never synthesize sounds or run an old `make_sfx.py`. More sounds (`step`, `page`, `sparkle`, `riser`, `boing`, `blip`, `bells`, `cheer`, `bookthud`, `n_*` and the foley in `fx/`) are in `styles/in-this-town/sound/`.
+Never synthesize sounds or run an old `make_sfx.py`. The extra sounds (`step`, `page`, `sparkle`, `riser`, `boing`, `blip`, `bells`, `cheer`, `bookthud`, `n_*`) and the foley are only in the separate `kard-avenue-in-this-town` skill (`style/sound/`); if a reel here needs one, ask the user to attach it.
 
 ### 1.5 Engine commands
 | Command | What it does |
