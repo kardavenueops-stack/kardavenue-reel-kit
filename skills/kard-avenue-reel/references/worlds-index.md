@@ -17,7 +17,6 @@ engine/worlds.py
      │   └─ video31/salju_worlds.py → toon_worlds.py → xmas_worlds.py → fun_worlds.py   (needs cairocffi)
      └─ examples/video20/glow_worlds.py → examples/dvn1/dvn_worlds.py   (multi-artist / Debut vs Now)
 engine/worlds.py
- └─ examples/video30/toy3d.py → town_worlds.py   (+ post.py for Blender frames; Blender kit in styles/in-this-town/)
 engine/living.py   (layered 2.5D living cards, imports worlds.py)
 examples/video20/pl.py   (clean 2.5D parallax)
 ```
@@ -32,7 +31,6 @@ Start from the newest library whose genre fits, and put new motion in a new `*_w
 | `video27/pk_worlds.py` | Retro 2D console game, Top-N | `hook2` (CRT power-on + YOUR BINDER inventory, card-locked cursor, falling ? slots), `map` (Tokyo→Jakarta route), stage titles, boss stage, slab towers, platformer twist, SELECT grid; helpers `pix`/`ptext` (pixel lettering = Telegraf tiny + nearest upscale), `crt_on`, `reticle`, `slab`, `hazard` |
 | `video28/rianti_*.py` | Artist story (school/RPG) | `desk` (doodles, DITEGUR! stamp, ink flood), `name`, `world`, `flight`, `status`, `flyimp`, `volt`; v3: `crt2`, `itemget2`, `tablet2`, `pika2`, `master2`, `tvcredits`, `shop`; trial `coll` (toploaders, card lifts, 3D Indonesia map + pin) |
 | `video29/mn_worlds.py` (+ `trial_worlds.py`) | Illustrator story | `hookA/B/C` (desk-POV speed sketch → doodle → phone ping → binder), `binder`, `minami`, `entry`, `notes`, `par` (stamp parallax), `stamp`, `map` (needs `assets/ne_110m_land.geojson`), `fdive`, `feed`/`reply` (original comment UI), `dragon`/`chase2`/`scenery` (storm, lightning, rain), `macro`, `vault`, `promo`, `hero`; trial `S_trialhook` (storm, gold ray vortex, reticles, flip to the pencil doodle) |
-| `video30/town_worlds.py` (+ `toy3d.py`, `post.py`) | "In This Town" toy town | town: `hook`, `letter`, `cinema`, `booklet`, `feast`, `shop`, `tokens`, `rooftop`, `fans`, `home`, `cheer`, `tree4`; card shots: `ka_reveal`, `runes`, `eat`, `moon`, `batik4`, `batik_macro`, `batik_swap`, `lineup` |
 | `video31/fun_worlds.py` chain | Christmas / documentary, 2D cartoon | salju: `advent` (3D advent board), `cardsnow`, `stampmac`, `years`, `vanish`, `binderS`, `search`, `vstamp`, `coin`, `storm`, `pikarow`, `novcal`, `chart`, `wall`, `payoffD`, `chapS`, pinhole `Cam` (mipmapped textures), centred `chip`, `trim`; toon: `toon` (`morning`/`gone`/`google`); xmas: `worldmap`, `gifts`, `pikafly`, `novcal2`; fun: `cardout`, `worldmap2`, `giftpop`, `globe`, `chart3d` |
 
 ## 3. Video 25 explainer worlds (`examples/video25/cf_worlds.py`)

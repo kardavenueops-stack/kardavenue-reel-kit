@@ -1,0 +1,10 @@
+# Video 30 "Christmas Wishlist" (first In This Town reel): what was approved and rejected
+
+- Boss note (15 Dec 2026): about 70 % blocky "In This Town" toy-town animation, about 30 % usual Kard Avenue card shots. The first blocky storyboard was loved ("first time we make something like this"). Asked for the lineup shot with more depth and motion, the batik editions showcased one by one, and nothing that feels empty.
+- The flat-shaded toy renderer (v1, `toy3d.py`) looked "too raw, doesn't look like a finished render". The approved look is the Blender/Cycles render: rounded plastic blocks, soft shadows, warm window glow, storybook-night lighting. The user sent Roblox/Lego-style "In This Town" references to match, and wants the VO a bit more "cempreng" (higher, thinner) like them.
+- Story and content: brand-only (no team members or names), comments only (no giveaway), wishlist built from kardavenue.com stock; documentary angle (a few wishlist cards, each with the real story behind it); the community's favourite cards that still "have their heart" over unfamiliar oddities; vary the Pokémon (not all Pikachu); no "kado 1, 2, 3" numbering, casual viewer-relatable lines; every fact with enough context (say what the exam was, who Sachiko is); must feel Christmassy; 70 s.
+- Final lineup: Ancient Mew → Hungry Snorlax ("Snorlax Gembul") → Moonbreon → Pikachu Berkemeja Batik; hook "Tiap Natal, pasti ada satu kartu yang diam-diam kamu harapkan. Jadi tahun ini… kami tulis langsung ke Santa."
+- Colours: the toy-town look is full colour; the card-shot parts keep black/white plus warm gold lights and a deep-red ribbon as the only accents.
+- Movement sounds only (soft whooshes, card swishes, paper, pops); no beds, footsteps, crowd or chewing.
+- Check camera framing on test stills for every shot before the full render (cameras ended up inside walls). Telegraf has no ♥ glyph.
+- Build notes: Blender shots from `style/blender/shots2.py` → `examples/video30/post.py` → engine frames; card shots from `town_worlds.py` (`ka_reveal`, `runes`, `eat`, `moon`, `batik4`, `batik_macro`, `batik_swap`, `lineup`…) with a blurred Blender street frame as the backdrop.

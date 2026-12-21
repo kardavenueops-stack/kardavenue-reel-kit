@@ -1,6 +1,6 @@
 # Video 30 "Christmas Wishlist": toy-town libraries
 
-About 70 % "In This Town" toy-town scenes, 30 % usual Kard Avenue card shots. Engine `kard_reel.py` v3.9.3 (`prerender` scenes). Style guide: `styles/in-this-town/IN_THIS_TOWN_STYLE.md`; Blender kit: `styles/in-this-town/blender/`.
+About 70 % "In This Town" toy-town scenes, 30 % usual Kard Avenue card shots. Engine `kard_reel.py` v3.9.3 (`prerender` scenes). Style guide: `style/IN_THIS_TOWN_STYLE.md`; Blender kit: `style/blender/`.
 
 | File | What it is |
 |---|---|
@@ -12,4 +12,4 @@ Setup: copy `engine/worlds.py` (and `kard_reel.py`, `fonts/`) into the work fold
 
 Paths (were `/home/claude/v30/...`): everything is relative to the current work folder. `ITT_OUT` points at the folder holding the Blender `r_NAME` / `r2_NAME` frame folders (default: current folder), the same setting the Blender scripts write to. `REEL` overrides `reel.json`.
 
-The final Video 30 town shots were rendered in Blender (`styles/in-this-town/blender/shots2.py`) and turned into frames with `post.py`. The `toy3d` town scenes are the v1 look ("too raw"); the card shots in `town_worlds.py` were used in the final cut, with a blurred Blender street frame as the backdrop (`town_plate`).
+The final Video 30 town shots were rendered in Blender (`style/blender/shots2.py`) and turned into frames with `post.py`. The `toy3d` town scenes are the v1 look ("too raw"); the card shots in `town_worlds.py` were used in the final cut, with a blurred Blender street frame as the backdrop (`town_plate`).

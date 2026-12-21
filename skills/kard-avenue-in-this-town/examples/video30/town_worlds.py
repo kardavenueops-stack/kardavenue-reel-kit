@@ -447,7 +447,7 @@ def S_tree4(t, dur=3.7, **k):
 
 # ================================================================ KARD AVENUE CARD SHOTS (the usual style)
 def town_plate():
-    im = cv2.imread(os.environ.get('ITT_OUT', '.') + '/r_hook/b_0000.jpg')   # Blender hook frame (styles/in-this-town/blender/shots.py output); falls back to a toy3d plate
+    im = cv2.imread(os.environ.get('ITT_OUT', '.') + '/r_hook/b_0000.jpg')   # Blender hook frame (style/blender/shots.py output); falls back to a toy3d plate
     if im is not None:
         im = cv2.cvtColor(im, cv2.COLOR_BGR2RGB).astype(np.float32) / 255
         small = cv2.GaussianBlur(cv2.resize(im, (W // 4, H // 4), interpolation=cv2.INTER_AREA), (0, 0), 6)
