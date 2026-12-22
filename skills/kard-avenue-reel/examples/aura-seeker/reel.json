@@ -1,0 +1,1397 @@
+{
+ "assets_dir": "assets",
+ "sfx_dir": "sfx",
+ "logo": "07_kard_logo.png",
+ "caption_mode": "chunks",
+ "chunk_words": 4,
+ "highlight_words": [],
+ "forbidden_words": [
+  "TGA"
+ ],
+ "sfx_gain": 0.6,
+ "sfx_style": "soft",
+ "xfade": 0.2,
+ "stock_confirmed": false,
+ "ig_handle": "@kardavenue",
+ "open_decisions": [],
+ "bokeh": [
+  [
+   250,
+   250,
+   250
+  ],
+  [
+   150,
+   150,
+   150
+  ],
+  [
+   210,
+   210,
+   210
+  ]
+ ],
+ "highlight_sfx_once": true,
+ "camera": {
+  "punch": 0.02,
+  "punch_t": 0.5,
+  "breathe": 0.008,
+  "drift": 3,
+  "base": 1.01,
+  "grade": {
+   "sat": 1.04,
+   "contrast": 1.04
+  }
+ },
+ "badge_sfx": "shutter",
+ "cut_sfx": "swoosh",
+ "caption_style": "plain",
+ "caption_size": 50,
+ "bg_color": [
+  [
+   26,
+   26,
+   26
+  ],
+  [
+   10,
+   10,
+   10
+  ]
+ ],
+ "mono_ui": true,
+ "slam_tint": [
+  20,
+  20,
+  20
+ ],
+ "slam_color": [
+  250,
+  250,
+  250
+ ],
+ "leak_color": [
+  250,
+  250,
+  250
+ ],
+ "voiceover_offset": 0,
+ "max_len": 76,
+ "caption_shadow": "strong",
+ "voiceover": "vo_final.wav",
+ "title": "Video 33 — Aura Seeker: the 5 most-wanted cards",
+ "scenes": [
+  {
+   "type": "prerender",
+   "frames": "../w_hook",
+   "world_fn": "hook",
+   "keys": [
+    [
+     1.6,
+     "pack tears"
+    ]
+   ],
+   "world": {},
+   "sfx": [
+    [
+     0.1,
+     "metal_whoosh",
+     0.3
+    ],
+    [
+     0.95,
+     "swoosh",
+     0.45
+    ],
+    [
+     1.5,
+     "whoosh2",
+     0.3
+    ],
+    [
+     1.95,
+     "drop",
+     0.25
+    ]
+   ],
+   "dur": 2.58,
+   "beat": "Shot 1",
+   "vo": "Bayangin. Kamu sobek pack Aura Seeker,",
+   "caption": "Picture this. You tear open an Aura Seeker pack,",
+   "vo_window": [
+    0.14,
+    2.48
+   ],
+   "caption_groups": [
+    [
+     "Picture this.",
+     0.14,
+     0.88
+    ],
+    [
+     "You tear open an Aura Seeker pack,",
+     0.93,
+     2.58
+    ]
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_fan",
+   "world_fn": "fan",
+   "keys": [
+    [
+     0.7,
+     "slide cards"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0,
+   "sfx": [
+    [
+     0.05,
+     "tap",
+     0.3
+    ],
+    [
+     0.22000000000000003,
+     "tap",
+     0.3
+    ],
+    [
+     0.39,
+     "tap",
+     0.3
+    ],
+    [
+     0.56,
+     "tap",
+     0.3
+    ],
+    [
+     0.7300000000000001,
+     "tap",
+     0.3
+    ],
+    [
+     0.9000000000000001,
+     "tap",
+     0.3
+    ]
+   ],
+   "dur": 1.2,
+   "beat": "Shot 2",
+   "vo": "geser kartu satu-satu...",
+   "caption": "slide through the cards one by one...",
+   "vo_window": [
+    0.1,
+    1.09
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_reveal",
+   "world_fn": "reveal",
+   "keys": [
+    [
+     0.4,
+     "flip"
+    ],
+    [
+     2.6,
+     "Crasher Wake aura"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.2,
+     "swoosh",
+     0.4
+    ],
+    [
+     0.72,
+     "impact",
+     0.5
+    ],
+    [
+     0.75,
+     "reveal",
+     0.4
+    ],
+    [
+     1.75,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 3.47,
+   "beat": "Shot 3",
+   "vo": "dan yang keluar, kartu yang digambar sama pencipta Hokuto no Ken.",
+   "caption": "and out comes a card drawn by the creator of Fist of the North Star.",
+   "vo_window": [
+    0.1,
+    3.41
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_chat",
+   "world_fn": "chat",
+   "keys": [
+    [
+     1.4,
+     "posted in group"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     1.12,
+     "shutter",
+     0.45
+    ],
+    [
+     1.62,
+     "sent",
+     0.4
+    ],
+    [
+     1.95,
+     "pop",
+     0.3
+    ]
+   ],
+   "dur": 2.3,
+   "beat": "Shot 4",
+   "vo": "Tangan gemeteran, langsung pamer ke grup.",
+   "caption": "Hands shaking, you post it in the group chat.",
+   "vo_window": [
+    0.13,
+    2.09
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_reply",
+   "world_fn": "reply",
+   "keys": [
+    [
+     0.7,
+     "notification"
+    ],
+    [
+     2.4,
+     "\"yang satunya\""
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     1.3,
+     "notify",
+     0.45
+    ],
+    [
+     1.8,
+     "tap",
+     0.35
+    ],
+    [
+     2.05,
+     "pop",
+     0.3
+    ],
+    [
+     2.2,
+     "pop",
+     0.25
+    ]
+   ],
+   "dur": 3.65,
+   "beat": "Shot 5",
+   "vo": "Terus satu temen bales: \"Kalau aku sih, lebih pengen yang satunya.\"",
+   "caption": "Then one friend replies: \"Honestly, I'd rather have the other one.\"",
+   "vo_window": [
+    0.17,
+    3.41
+   ],
+   "caption_groups": [
+    [
+     "Then one friend replies:",
+     0.17,
+     1.31
+    ],
+    [
+     "\"Honestly, I'd rather have the other one.\"",
+     1.37,
+     3.56
+    ]
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_mystery",
+   "world_fn": "mystery",
+   "keys": [
+    [
+     2.0,
+     "shoji silhouette"
+    ]
+   ],
+   "world": {},
+   "trans": "ink",
+   "xfade_in": 0.25,
+   "sfx": [
+    [
+     0.1,
+     "metal_whoosh",
+     0.3
+    ],
+    [
+     0.5,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 3.8,
+   "beat": "Shot 6",
+   "vo": "Jujur, kamu juga pasti punya satu kartu \"yang satunya\" itu.",
+   "caption": "Be honest, you have an \"other one\" too.",
+   "vo_window": [
+    0.17,
+    3.67
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_hall",
+   "world_fn": "hall",
+   "keys": [
+    [
+     1.0,
+     "lantern hall"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.35
+    ]
+   ],
+   "dur": 1.5,
+   "beat": "Shot 7",
+   "vo": "Kartu yang terus kamu cari.",
+   "caption": "The card you keep hunting for.",
+   "vo_window": [
+    0.09,
+    1.28
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_title",
+   "world_fn": "title",
+   "keys": [
+    [
+     1.2,
+     "AURA SEEKER"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.15,
+     "swoosh",
+     0.4
+    ],
+    [
+     0.3,
+     "uiclick",
+     0.35
+    ],
+    [
+     0.4,
+     "ding",
+     0.3
+    ]
+   ],
+   "dur": 2.5,
+   "beat": "Shot 8",
+   "vo": "Set ini namanya Aura Seeker, si pemburu aura.",
+   "caption": "This set is called Aura Seeker, the aura hunter.",
+   "vo_window": [
+    0.16,
+    2.43
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_five",
+   "world_fn": "five",
+   "keys": [
+    [
+     2.0,
+     "five auras"
+    ]
+   ],
+   "world": {},
+   "trans": "glitch",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.25,
+     "switch",
+     0.35
+    ],
+    [
+     0.55,
+     "switch",
+     0.35
+    ],
+    [
+     0.85,
+     "switch",
+     0.35
+    ],
+    [
+     1.15,
+     "switch",
+     0.35
+    ],
+    [
+     1.45,
+     "switch",
+     0.35
+    ]
+   ],
+   "dur": 2.45,
+   "beat": "Shot 9",
+   "vo": "Lima kartu paling dicarinya punya aura masing-masing.",
+   "caption": "Its five most-wanted cards each have their own aura.",
+   "vo_window": [
+    0.11,
+    2.29
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_absol_r",
+   "world_fn": "rank",
+   "keys": [
+    [
+     1.0,
+     "#5 Absol"
+    ]
+   ],
+   "world": {
+    "card": "absol",
+    "n": 5,
+    "col": [
+     0.95,
+     0.18,
+     0.32
+    ],
+    "entry": "rise"
+   },
+   "trans": "burst",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.1,
+     "whoosh2",
+     0.4
+    ],
+    [
+     0.25,
+     "impact",
+     0.45
+    ],
+    [
+     0.45,
+     "flash",
+     0.35
+    ]
+   ],
+   "dur": 1.8,
+   "beat": "Shot 10",
+   "vo": "Mega Absol Z ex.",
+   "caption": "Mega Absol Z ex.",
+   "vo_window": [
+    0.14,
+    1.73
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_absol_a",
+   "world_fn": "absol_aura",
+   "keys": [
+    [
+     1.2,
+     "crimson mist"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "metal_whoosh",
+     0.3
+    ],
+    [
+     0.2,
+     "swoosh",
+     0.3
+    ]
+   ],
+   "dur": 2.1,
+   "beat": "Shot 11",
+   "vo": "Auranya dingin dan misterius.",
+   "caption": "Its aura: cold and mysterious.",
+   "vo_window": [
+    0.11,
+    2.02
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_absol_m",
+   "world_fn": "absol_stare",
+   "keys": [
+    [
+     0.5,
+     "red mane"
+    ],
+    [
+     1.6,
+     "sharp stare"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "swoosh",
+     0.35
+    ],
+    [
+     1.0,
+     "whoosh2",
+     0.3
+    ],
+    [
+     1.23,
+     "whoosh2",
+     0.3
+    ],
+    [
+     1.47,
+     "impact",
+     0.35
+    ],
+    [
+     1.6,
+     "ding",
+     0.3
+    ]
+   ],
+   "dur": 2.0,
+   "beat": "Shot 12",
+   "vo": "Surai merah, tatapan tajam.",
+   "caption": "Red mane, sharp stare.",
+   "vo_window": [
+    0.1,
+    1.84
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_chomp_r",
+   "world_fn": "rank",
+   "keys": [
+    [
+     0.9,
+     "#4 Garchomp"
+    ]
+   ],
+   "world": {
+    "card": "chomp",
+    "n": 4,
+    "col": [
+     1.0,
+     0.45,
+     0.12
+    ],
+    "entry": "zip"
+   },
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.02,
+     "whoosh2",
+     0.45
+    ],
+    [
+     0.25,
+     "impact",
+     0.45
+    ],
+    [
+     0.45,
+     "flash",
+     0.35
+    ]
+   ],
+   "dur": 1.6,
+   "beat": "Shot 13",
+   "vo": "Mega Garchomp Z ex.",
+   "caption": "Mega Garchomp Z ex.",
+   "vo_window": [
+    0.14,
+    1.51
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_chomp_f",
+   "world_fn": "chomp_fly",
+   "keys": [
+    [
+     1.5,
+     "speed"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.05,
+     "metal_whoosh",
+     0.4
+    ],
+    [
+     0.35,
+     "swoosh",
+     0.35
+    ],
+    [
+     0.95,
+     "whoosh2",
+     0.4
+    ],
+    [
+     1.6,
+     "swoosh",
+     0.35
+    ],
+    [
+     2.25,
+     "impact",
+     0.5
+    ]
+   ],
+   "dur": 3.1,
+   "beat": "Shot 14",
+   "vo": "Auranya kecepatan, persis Garchomp-nya Cynthia yang bikin trauma.",
+   "caption": "Its aura is speed, just like Cynthia's Garchomp that traumatized us all.",
+   "vo_window": [
+    0.04,
+    2.97
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_gold",
+   "world_fn": "gold",
+   "keys": [
+    [
+     1.4,
+     "#3 gold"
+    ]
+   ],
+   "world": {},
+   "trans": "iris",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.1,
+     "reveal",
+     0.35
+    ],
+    [
+     0.55,
+     "impact",
+     0.4
+    ],
+    [
+     0.75,
+     "flash",
+     0.35
+    ],
+    [
+     1.2,
+     "coin",
+     0.3
+    ]
+   ],
+   "dur": 2.8,
+   "beat": "Shot 15",
+   "vo": "Mega Lucario Z ex Mega Ultra Rare.",
+   "caption": "Mega Lucario Z ex Mega Ultra Rare.",
+   "vo_window": [
+    0.16,
+    2.7
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_gold_o",
+   "world_fn": "gold_only",
+   "keys": [
+    [
+     2.0,
+     "only gold"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.12,
+     "switch",
+     0.35
+    ],
+    [
+     0.38,
+     "switch",
+     0.35
+    ],
+    [
+     0.9,
+     "ding",
+     0.3
+    ]
+   ],
+   "dur": 2.75,
+   "beat": "Shot 16",
+   "vo": "Auranya mewah. Full emas, satu-satunya.",
+   "caption": "Its aura: luxury. Full gold, the only one.",
+   "vo_window": [
+    0.1,
+    2.63
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_wake_r",
+   "world_fn": "wake_rank",
+   "keys": [
+    [
+     1.5,
+     "#2 Crasher Wake"
+    ]
+   ],
+   "world": {},
+   "trans": "glitch",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.02,
+     "glitch",
+     0.3
+    ],
+    [
+     0.1,
+     "whoosh2",
+     0.35
+    ],
+    [
+     1.05,
+     "impact",
+     0.5
+    ],
+    [
+     1.25,
+     "flash",
+     0.35
+    ]
+   ],
+   "dur": 2.1,
+   "beat": "Shot 17",
+   "vo": "Kartu Hokuto no Ken tadi? Posisi dua.",
+   "caption": "The Fist of the North Star card? Number two.",
+   "vo_window": [
+    0.16,
+    1.94
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_wake_n",
+   "world_fn": "wake_name",
+   "keys": [
+    [
+     1.4,
+     "Tetsuo Hara"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.0,
+     "swoosh",
+     0.35
+    ],
+    [
+     0.12,
+     "swoosh",
+     0.3
+    ],
+    [
+     0.3,
+     "impact",
+     0.35
+    ],
+    [
+     0.9,
+     "reveal",
+     0.35
+    ]
+   ],
+   "dur": 2.4,
+   "beat": "Shot 18",
+   "vo": "Crasher Wake's Fervor, karya Tetsuo Hara.",
+   "caption": "Crasher Wake's Fervor, by Tetsuo Hara.",
+   "vo_window": [
+    0.13,
+    2.23
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_wake_p",
+   "world_fn": "wake_punch",
+   "keys": [
+    [
+     2.0,
+     "fist breaks out"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.4,
+     "fire_long",
+     0.25
+    ],
+    [
+     2.18,
+     "bonecrack",
+     0.45
+    ],
+    [
+     2.2,
+     "impact",
+     0.55
+    ]
+   ],
+   "dur": 3.55,
+   "beat": "Shot 19",
+   "vo": "Auranya semangat membara, tinjunya kayak mau nembus kartu.",
+   "caption": "Its aura: burning spirit, the fist looks ready to punch through the card.",
+   "vo_window": [
+    0.16,
+    3.43
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_open",
+   "world_fn": "open",
+   "keys": [
+    [
+     2.1,
+     "shoji opens"
+    ]
+   ],
+   "world": {},
+   "trans": "ink",
+   "xfade_in": 0.25,
+   "sfx": [
+    [
+     0.9,
+     "metal_whoosh",
+     0.4
+    ],
+    [
+     1.6,
+     "reveal",
+     0.45
+    ]
+   ],
+   "dur": 2.75,
+   "beat": "Shot 20",
+   "vo": "Dan juaranya, kartu \"yang satunya\" itu.",
+   "caption": "And the winner is that \"other one\".",
+   "vo_window": [
+    0.17,
+    2.65
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_sar",
+   "world_fn": "warp",
+   "keys": [
+    [
+     0.72,
+     "#1 aura"
+    ],
+    [
+     3.02,
+     "REND"
+    ]
+   ],
+   "world": {
+    "fn": "sar",
+    "od": 2.35
+   },
+   "trans": "burst",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.07,
+     "impact",
+     0.55
+    ],
+    [
+     0.22,
+     "flash",
+     0.35
+    ],
+    [
+     0.5,
+     "flash",
+     0.3
+    ],
+    [
+     2.8,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 3.38,
+   "beat": "Shot 21",
+   "vo": "Mega Lucario Z ex Special Art Rare karya REND.",
+   "caption": "Mega Lucario Z ex Special Art Rare by REND.",
+   "vo_window": [
+    0.11,
+    3.28
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_sar_spin",
+   "world_fn": "warp",
+   "keys": [
+    [
+     0.65,
+     "muter"
+    ]
+   ],
+   "world": {
+    "fn": "sar_spin",
+    "od": 1.1
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "swoosh",
+     0.4
+    ],
+    [
+     0.49,
+     "whoosh2",
+     0.3
+    ]
+   ],
+   "dur": 1.2,
+   "beat": "Shot 22",
+   "vo": "Lucario lagi muter,",
+   "caption": "Lucario mid-spin,",
+   "vo_window": [
+    0.11,
+    1.09
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_sar_rocks",
+   "world_fn": "warp",
+   "keys": [
+    [
+     0.52,
+     "batu"
+    ]
+   ],
+   "world": {
+    "fn": "sar_rocks",
+    "od": 1.15
+   },
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.04,
+     "metal_whoosh",
+     0.35
+    ],
+    [
+     0.26,
+     "bonecrack",
+     0.25
+    ]
+   ],
+   "dur": 1.0,
+   "beat": "Shot 23",
+   "vo": "batu beterbangan,",
+   "caption": "rocks flying,",
+   "vo_window": [
+    0.1,
+    0.86
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_sar_air",
+   "world_fn": "warp",
+   "keys": [
+    [
+     0.46,
+     "bergetar"
+    ]
+   ],
+   "world": {
+    "fn": "sar_air",
+    "od": 1.0
+   },
+   "trans": "zoom",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.05,
+     "reveal",
+     0.3
+    ]
+   ],
+   "dur": 0.92,
+   "beat": "Shot 24",
+   "vo": "udaranya sampai bergetar.",
+   "caption": "the air itself shaking.",
+   "vo_window": [
+    0.08,
+    0.84
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_freeze",
+   "world_fn": "warp",
+   "keys": [
+    [
+     0.65,
+     "not a pose"
+    ],
+    [
+     1.68,
+     "1 DETIK"
+    ]
+   ],
+   "world": {
+    "fn": "freeze",
+    "od": 2.2
+   },
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.19,
+     "switch",
+     0.35
+    ],
+    [
+     1.23,
+     "tap",
+     0.35
+    ],
+    [
+     2.24,
+     "bonecrack",
+     0.4
+    ],
+    [
+     2.27,
+     "impact",
+     0.6
+    ]
+   ],
+   "dur": 2.85,
+   "beat": "Shot 25",
+   "vo": "Ini bukan pose, ini satu detik sebelum pukulan.",
+   "caption": "Not a pose: one second before the punch.",
+   "vo_window": [
+    0.06,
+    2.76
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_why",
+   "world_fn": "warp",
+   "keys": [
+    [
+     0.77,
+     "gold vs SAR"
+    ]
+   ],
+   "world": {
+    "fn": "why",
+    "od": 1.55
+   },
+   "trans": "glitch",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.12,
+     "pop",
+     0.35
+    ],
+    [
+     0.48,
+     "reveal",
+     0.3
+    ]
+   ],
+   "dur": 1.2,
+   "beat": "Shot 26",
+   "vo": "Kenapa bukan yang emas?",
+   "caption": "Why not the gold one?",
+   "vo_window": [
+    0.11,
+    1.1
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_collect",
+   "world_fn": "warp",
+   "keys": [
+    [
+     0.61,
+     "gold in vault"
+    ],
+    [
+     1.6,
+     "focus to SAR"
+    ]
+   ],
+   "world": {
+    "fn": "collect",
+    "od": 3.05
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.12,
+     "swoosh",
+     0.3
+    ],
+    [
+     0.82,
+     "flash",
+     0.35
+    ],
+    [
+     1.3,
+     "metal_whoosh",
+     0.3
+    ]
+   ],
+   "dur": 1.85,
+   "beat": "Shot 27",
+   "vo": "Karena kolektor nggak cuma nyari yang langka.",
+   "caption": "Because collectors don't just hunt for rare.",
+   "vo_window": [
+    0.1,
+    1.72
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_must",
+   "world_fn": "must",
+   "keys": [
+    [
+     2.9,
+     "AKU HARUS PUNYA INI"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "reveal",
+     0.3
+    ],
+    [
+     2.39,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 3.7,
+   "beat": "Shot 28",
+   "vo": "Mereka nyari kartu yang auranya bikin mereka bilang: aku harus punya ini!",
+   "caption": "They hunt for the card whose aura makes them say: I have to have this!",
+   "vo_window": [
+    0.1,
+    3.55
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_night",
+   "world_fn": "night",
+   "keys": [
+    [
+     0.8,
+     "phone at night"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.2,
+   "sfx": [],
+   "dur": 1.25,
+   "beat": "Shot 29",
+   "vo": "Kamu pasti tahu rasanya.",
+   "caption": "You know the feeling.",
+   "vo_window": [
+    0.14,
+    1.13
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_days",
+   "world_fn": "days",
+   "keys": [
+    [
+     1.4,
+     "days crossed off"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.25,
+     "whoosh2",
+     0.2
+    ],
+    [
+     1.25,
+     "whoosh2",
+     0.2
+    ]
+   ],
+   "dur": 2.05,
+   "beat": "Shot 30",
+   "vo": "Satu kartu, kepikiran berhari-hari.",
+   "caption": "One card, stuck in your head for days.",
+   "vo_window": [
+    0.09,
+    1.91
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_cta",
+   "world_fn": "cta",
+   "keys": [
+    [
+     0.8,
+     "five cards"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.3
+    ],
+    [
+     0.6,
+     "swoosh",
+     0.25
+    ]
+   ],
+   "dur": 1.2,
+   "beat": "Shot 31",
+   "vo": "Kamu suka cerita kaya gini?",
+   "caption": "Like stories like this?",
+   "vo_window": [
+    0.14,
+    1.1
+   ]
+  },
+  {
+   "type": "end_card",
+   "img": "23_follow_us_cta.jpg",
+   "punch": 0.4,
+   "dur": 4.0,
+   "beat": "Shot 32",
+   "vo": "Follow Kard Avenue biar nggak ketinggalan cerita kartu lainnya!",
+   "caption": "Follow Kard Avenue for more card stories!",
+   "vo_window": [
+    0.12,
+    2.88
+   ]
+  }
+ ],
+ "post_caption": "Lima kartu Aura Seeker yang paling dicari, dan aura masing-masing 🔥\n\nMega Absol Z ex SAR, Mega Garchomp Z ex SAR, Mega Lucario Z ex MUR, Crasher Wake's Fervor SAR karya Tetsuo Hara, dan juaranya Mega Lucario Z ex SAR karya REND.\n\nKartu \"yang satunya\" kamu yang mana?\n\nDownload Kard Avenue di Google Play & App Store\n\n#kardavenue #reels #pokemon #pokemontcg #pokemonindonesia #pokemoncards #auraseeker #megalucario"
+}

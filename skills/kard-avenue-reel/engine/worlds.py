@@ -91,7 +91,7 @@ def card3d(canvas, name, cx, cy, h, yaw=0., pitch=0., roll=0., t=0., sweep=None,
         g = quad_warp(np.dstack([np.ones((hh, ww, 3), np.float32) * np.array(glow, np.float32), im[..., 3]]), front)
         g = cv2.GaussianBlur(g, (0, 0), 40)
         canvas = screen(canvas, g[..., :3] * g[..., 3:4], .9 * alpha)
-    edge = quad_warp(np.dstack([np.full((hh, ww, 3), .78, np.float32), im[..., 3]]), back)
+    edge = quad_warp(np.dstack([np.clip(face[..., :3] * .35, 0, 1), im[..., 3]]), back)
     canvas = over(canvas, edge, edge[..., 3:4] * alpha)
     fr = quad_warp(face, front)
     canvas = over(canvas, fr, fr[..., 3:4] * alpha)

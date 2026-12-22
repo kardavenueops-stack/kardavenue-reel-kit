@@ -1,0 +1,1611 @@
+{
+ "assets_dir": "assets",
+ "sfx_dir": "sfx",
+ "logo": "07_kard_logo.png",
+ "caption_mode": "chunks",
+ "chunk_words": 4,
+ "highlight_words": [],
+ "forbidden_words": [
+  "TGA"
+ ],
+ "sfx_gain": 0.6,
+ "sfx_style": "soft",
+ "xfade": 0.2,
+ "stock_confirmed": false,
+ "ig_handle": "@kardavenue",
+ "open_decisions": [],
+ "bokeh": [
+  [
+   250,
+   250,
+   250
+  ],
+  [
+   150,
+   150,
+   150
+  ],
+  [
+   210,
+   210,
+   210
+  ]
+ ],
+ "highlight_sfx_once": true,
+ "camera": {
+  "punch": 0.02,
+  "punch_t": 0.5,
+  "breathe": 0.008,
+  "drift": 3,
+  "base": 1.01,
+  "grade": {
+   "sat": 1.04,
+   "contrast": 1.04
+  }
+ },
+ "badge_sfx": "shutter",
+ "cut_sfx": "swoosh",
+ "caption_style": "plain",
+ "caption_size": 50,
+ "bg_color": [
+  [
+   26,
+   26,
+   26
+  ],
+  [
+   10,
+   10,
+   10
+  ]
+ ],
+ "mono_ui": true,
+ "slam_tint": [
+  20,
+  20,
+  20
+ ],
+ "slam_color": [
+  250,
+  250,
+  250
+ ],
+ "leak_color": [
+  250,
+  250,
+  250
+ ],
+ "voiceover_offset": 0,
+ "max_len": 76,
+ "caption_shadow": "strong",
+ "voiceover": "vo_final_73s.wav",
+ "title": "Video 32 — Christmas gifts: three gifts, three people",
+ "scenes": [
+  {
+   "type": "prerender",
+   "frames": "../w_hook",
+   "world_fn": "hook",
+   "keys": [
+    [
+     0.5,
+     "ribbon pulls"
+    ],
+    [
+     1.6,
+     "gift swap"
+    ]
+   ],
+   "world": {},
+   "sfx": [
+    [
+     0.3,
+     "swoosh",
+     0.4
+    ],
+    [
+     0.62,
+     "whoosh2",
+     0.45
+    ],
+    [
+     0.66,
+     "flash",
+     0.3
+    ],
+    [
+     0.2,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 2.65,
+   "beat": "Shot 1",
+   "vo": "Tukar kado Natal, budget seratus ribuan.",
+   "caption": "Christmas gift swap, a 100K-ish budget.",
+   "vo_window": [
+    0,
+    2.49
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_tumblers",
+   "world_fn": "tumblers",
+   "keys": [
+    [
+     1.2,
+     "tumbler x5"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "pop",
+     0.35
+    ],
+    [
+     0.24,
+     "pop",
+     0.35
+    ],
+    [
+     0.43,
+     "pop",
+     0.35
+    ],
+    [
+     0.6200000000000001,
+     "pop",
+     0.35
+    ],
+    [
+     0.81,
+     "pop",
+     0.35
+    ]
+   ],
+   "dur": 1.42,
+   "beat": "Shot 2",
+   "vo": "Semua orang bawa tumbler.",
+   "caption": "Everyone brings a tumbler.",
+   "vo_window": [
+    0.16,
+    1.27
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_you",
+   "world_fn": "you",
+   "keys": [
+    [
+     0.5,
+     "YOU?"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.02,
+     "impact",
+     0.4
+    ],
+    [
+     0.05,
+     "switch",
+     0.3
+    ]
+   ],
+   "dur": 0.78,
+   "beat": "Shot 3",
+   "vo": "Kamu?",
+   "caption": "You?",
+   "vo_window": [
+    0.15,
+    0.54
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_unwrap",
+   "world_fn": "unwrap",
+   "keys": [
+    [
+     0.4,
+     "unwrap"
+    ],
+    [
+     2.6,
+     "Chaos Rising pack"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.25,
+     "swoosh",
+     0.4
+    ],
+    [
+     0.5,
+     "swoosh",
+     0.3
+    ],
+    [
+     0.9,
+     "uiclick",
+     0.35
+    ],
+    [
+     2.3,
+     "pop",
+     0.35
+    ]
+   ],
+   "dur": 3.15,
+   "beat": "Shot 4",
+   "vo": "Kamu bawa pack Chaos Rising versi Inggris, sekitar seratus ribuan.",
+   "caption": "You bring an English Chaos Rising pack, around Rp100K-ish.",
+   "vo_window": [
+    0.24,
+    3.02
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_rip",
+   "world_fn": "rip",
+   "keys": [
+    [
+     0.9,
+     "rip"
+    ],
+    [
+     2.2,
+     "room crowds in"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "fx": {
+    "punch": [
+     0.75
+    ]
+   },
+   "sfx": [
+    [
+     0.7,
+     "whoosh2",
+     0.4
+    ],
+    [
+     0.75,
+     "flash",
+     0.35
+    ],
+    [
+     1.45,
+     "pop",
+     0.3
+    ]
+   ],
+   "dur": 2.42,
+   "beat": "Shot 5",
+   "vo": "Begitu dibuka, satu ruangan langsung ngumpul.",
+   "caption": "The moment it opens, the whole room gathers round.",
+   "vo_window": [
+    0.11,
+    2.27
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_gren",
+   "world_fn": "gren",
+   "keys": [
+    [
+     1.4,
+     "Mega Greninja"
+    ]
+   ],
+   "world": {},
+   "trans": "burst",
+   "xfade_in": 0.3,
+   "fx": {
+    "punch": [
+     0.4
+    ]
+   },
+   "sfx": [
+    [
+     0.1,
+     "swoosh",
+     0.35
+    ],
+    [
+     0.4,
+     "impact",
+     0.5
+    ],
+    [
+     0.42,
+     "reveal",
+     0.35
+    ],
+    [
+     0.5,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 1.94,
+   "beat": "Shot 6",
+   "vo": "Di set ini ada Mega Greninja ex",
+   "caption": "This set has the Mega Greninja ex",
+   "vo_window": [
+    0.16,
+    1.53
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_gren2",
+   "world_fn": "gren2",
+   "keys": [
+    [
+     2.2,
+     "phones + price"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.25,
+     "uiclick",
+     0.3
+    ],
+    [
+     0.6,
+     "shutter",
+     0.4
+    ],
+    [
+     1.2,
+     "uiclick",
+     0.35
+    ],
+    [
+     1.25,
+     "shutter",
+     0.4
+    ],
+    [
+     2.0,
+     "shutter",
+     0.4
+    ]
+   ],
+   "dur": 2.88,
+   "beat": "Shot 7",
+   "vo": "Special Illustration Rare, harganya sekitar dua jutaan.",
+   "caption": "Special Illustration Rare, worth around Rp2M.",
+   "vo_window": [
+    0,
+    2.73
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_odds",
+   "world_fn": "odds",
+   "keys": [
+    [
+     1.3,
+     "one pack glows"
+    ]
+   ],
+   "world": {},
+   "trans": "glitch",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.02,
+     "glitch",
+     0.3
+    ],
+    [
+     0.45,
+     "ding",
+     0.35
+    ]
+   ],
+   "dur": 1.86,
+   "beat": "Shot 8",
+   "vo": "Peluangnya kecil,",
+   "caption": "The odds are small,",
+   "vo_window": [
+    0.15,
+    1.64
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_moment",
+   "world_fn": "moment",
+   "keys": [
+    [
+     0.9,
+     "polaroid"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.0,
+     "shutter",
+     0.5
+    ],
+    [
+     0.3,
+     "drop",
+     0.3
+    ]
+   ],
+   "dur": 1.26,
+   "beat": "Shot 9",
+   "vo": "tapi momen bukanya bikin semua orang inget.",
+   "caption": "but everyone remembers the moment it opens.",
+   "vo_window": [
+    0.26,
+    1.11
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_chap2",
+   "world_fn": "chap",
+   "keys": [
+    [
+     1.5,
+     "gift 02"
+    ]
+   ],
+   "world": {
+    "num": "02",
+    "l1": "FOR YOUR PARTNER",
+    "l2": "GIFT 02 OF 03",
+    "paper": "green",
+    "box": [
+     0.8,
+     0.12,
+     0.12
+    ],
+    "rib": [
+     0.95,
+     0.74,
+     0.26
+    ],
+    "foot": [
+     "GIFT 02 · FOR YOUR PARTNER",
+     "BUDGET ~RP1 JUTA"
+    ],
+    "mood": "romance"
+   },
+   "trans": "page",
+   "xfade_in": 0.25,
+   "fx": {
+    "punch": [
+     0.3
+    ]
+   },
+   "sfx": [
+    [
+     0.3,
+     "pop",
+     0.45
+    ],
+    [
+     0.32,
+     "hiihuu",
+     0.3
+    ],
+    [
+     0.45,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 2.09,
+   "beat": "Shot 10",
+   "vo": "Kado kedua, buat pacar kamu.",
+   "caption": "Gift two, for your partner.",
+   "vo_window": [
+    0.15,
+    1.85
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_wallet",
+   "world_fn": "wallet",
+   "keys": [
+    [
+     0.7,
+     "budget 1 juta"
+    ]
+   ],
+   "world": {
+    "txt": "BUDGET ~RP1 JUTA",
+    "foot": [
+     "GIFT 02 · FOR YOUR PARTNER",
+     "BUDGET ~RP1 JUTA"
+    ],
+    "mood": "romance"
+   },
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "fx": {
+    "punch": [
+     0.08
+    ]
+   },
+   "sfx": [
+    [
+     0.08,
+     "coin",
+     0.45
+    ]
+   ],
+   "dur": 0.95,
+   "beat": "Shot 11",
+   "vo": "Budget satu juta.",
+   "caption": "Budget: 1M.",
+   "vo_window": [
+    0.24,
+    0.7
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_thought",
+   "world_fn": "thought",
+   "keys": [
+    [
+     0.6,
+     "never said"
+    ],
+    [
+     1.9,
+     "childhood binder"
+    ]
+   ],
+   "world": {
+    "mood": "romance"
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.25,
+     "pop",
+     0.25
+    ],
+    [
+     0.45,
+     "pop",
+     0.25
+    ],
+    [
+     0.6,
+     "pop",
+     0.3
+    ],
+    [
+     1.15,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 2.28,
+   "beat": "Shot 12",
+   "vo": "Dia nggak pernah bilang, tapi binder Pokémon SD-nya",
+   "caption": "They never say it, but their childhood Pokémon binder",
+   "vo_window": [
+    0.24,
+    2.03
+   ],
+   "caption_groups": [
+    [
+     "They never say it,",
+     0.24,
+     1.11
+    ],
+    [
+     "but their childhood Pokémon binder",
+     1.27,
+     2.18
+    ]
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_closet",
+   "world_fn": "closet",
+   "keys": [
+    [
+     1.0,
+     "wardrobe opens"
+    ]
+   ],
+   "world": {
+    "mood": "romance"
+   },
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.05,
+     "metal_whoosh",
+     0.35
+    ],
+    [
+     0.35,
+     "ding",
+     0.3
+    ]
+   ],
+   "dur": 1.29,
+   "beat": "Shot 13",
+   "vo": "masih di lemari.",
+   "caption": "is still in the closet.",
+   "vo_window": [
+    0.25,
+    1.15
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_boxA",
+   "world_fn": "boxA",
+   "keys": [
+    [
+     1.6,
+     "option A box"
+    ]
+   ],
+   "world": {
+    "mood": "romance"
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.35
+    ],
+    [
+     0.25,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 2.72,
+   "beat": "Shot 14",
+   "vo": "Pilihannya: box 30th Celebration Indonesia",
+   "caption": "The choice: a 30th Celebration Indonesian box",
+   "vo_window": [
+    0.15,
+    2.47
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_together",
+   "world_fn": "together",
+   "keys": [
+    [
+     1.0,
+     "open together"
+    ]
+   ],
+   "world": {
+    "mood": "romance"
+   },
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.1,
+     "uiclick",
+     0.3
+    ],
+    [
+     0.3,
+     "reveal",
+     0.25
+    ]
+   ],
+   "dur": 1.31,
+   "beat": "Shot 15",
+   "vo": "buat dibuka bareng,",
+   "caption": "to open together,",
+   "vo_window": [
+    0.25,
+    0.7
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_lugia",
+   "world_fn": "lugia",
+   "keys": [
+    [
+     0.8,
+     "Lugia rises"
+    ],
+    [
+     2.2,
+     "reprinted"
+    ]
+   ],
+   "world": {
+    "mood": "romance"
+   },
+   "trans": "ink",
+   "xfade_in": 0.25,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.35
+    ],
+    [
+     0.45,
+     "uiclick",
+     0.35
+    ],
+    [
+     1.7,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 2.55,
+   "beat": "Shot 16",
+   "vo": "atau langsung Lugia klasik Aquapolis yang dicetak ulang",
+   "caption": "or the classic Aquapolis Lugia, reprinted",
+   "vo_window": [
+    0,
+    2.4
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_idtext",
+   "world_fn": "idtext",
+   "keys": [
+    [
+     1.4,
+     "Bahasa stamp"
+    ]
+   ],
+   "world": {
+    "mood": "romance"
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.45,
+     "flash",
+     0.4
+    ],
+    [
+     0.47,
+     "impact",
+     0.35
+    ]
+   ],
+   "dur": 2.05,
+   "beat": "Shot 17",
+   "vo": "dalam Bahasa Indonesia.",
+   "caption": "in Bahasa Indonesia.",
+   "vo_window": [
+    0.16,
+    2.0
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_scale",
+   "world_fn": "scale",
+   "keys": [
+    [
+     1.3,
+     "scale balanced"
+    ]
+   ],
+   "world": {
+    "mood": "romance"
+   },
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.05,
+     "drop",
+     0.3
+    ],
+    [
+     0.35,
+     "uiclick",
+     0.3
+    ],
+    [
+     0.47,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 1.67,
+   "beat": "Shot 18",
+   "vo": "Dua-duanya sekitar satu juta.",
+   "caption": "Both around 1M.",
+   "vo_window": [
+    0,
+    1.42
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_pick",
+   "world_fn": "pick",
+   "keys": [
+    [
+     1.2,
+     "your pick"
+    ]
+   ],
+   "world": {
+    "mood": "romance"
+   },
+   "trans": "glitch",
+   "xfade_in": 0.12,
+   "fx": {
+    "punch": [
+     0.5
+    ]
+   },
+   "sfx": [
+    [
+     0.45,
+     "tap",
+     0.45
+    ],
+    [
+     0.5,
+     "reveal",
+     0.3
+    ],
+    [
+     0.62,
+     "flash",
+     0.4
+    ]
+   ],
+   "dur": 1.7,
+   "beat": "Shot 19",
+   "vo": "Kamu pilih Lugia.",
+   "caption": "You pick Lugia.",
+   "vo_window": [
+    0.24,
+    1.44
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_gift2",
+   "world_fn": "gift2",
+   "keys": [
+    [
+     2.2,
+     "Lugia + binder"
+    ]
+   ],
+   "world": {
+    "mood": "romance"
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "swoosh",
+     0.3
+    ],
+    [
+     1.3,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 2.94,
+   "beat": "Shot 20",
+   "vo": "Kartu dari masa kecilnya, sekarang dalam bahasanya sendiri.",
+   "caption": "Their childhood card, now in their own language.",
+   "vo_window": [
+    0.26,
+    2.79
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_chap3",
+   "world_fn": "alone",
+   "keys": [
+    [
+     2.0,
+     "alone"
+    ]
+   ],
+   "world": {
+    "mood": "lonely"
+   },
+   "trans": "iris",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.35,
+     "uiclick",
+     0.25
+    ]
+   ],
+   "dur": 2.8,
+   "beat": "Shot 21",
+   "vo": "Kado terakhir, yang paling sering kamu lupa:",
+   "caption": "The last gift, the one you always forget:",
+   "vo_window": [
+    0.15,
+    2.64
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_tome",
+   "world_fn": "tome",
+   "keys": [
+    [
+     1.1,
+     "TO: YOU"
+    ]
+   ],
+   "world": {
+    "mood": "lonely",
+    "mood_k": [
+     0.15,
+     0.7
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.1,
+     "swoosh",
+     0.35
+    ],
+    [
+     0.3,
+     "ding",
+     0.4
+    ],
+    [
+     0.5,
+     "pop",
+     0.3
+    ]
+   ],
+   "dur": 1.59,
+   "beat": "Shot 22",
+   "vo": "diri kamu sendiri.",
+   "caption": "yourself.",
+   "vo_window": [
+    0.16,
+    1.35
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_bonus",
+   "world_fn": "bonus",
+   "keys": [
+    [
+     0.9,
+     "bonus notif"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.1,
+     "notify",
+     0.45
+    ],
+    [
+     0.45,
+     "notify",
+     0.4
+    ]
+   ],
+   "dur": 1.2,
+   "beat": "Shot 23",
+   "vo": "Bonus akhir tahun cair,",
+   "caption": "Year-end bonus is in.",
+   "vo_window": [
+    0.26,
+    0.94
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_budget10",
+   "world_fn": "budget10",
+   "keys": [
+    [
+     1.2,
+     "10 juta"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "fx": {
+    "punch": [
+     0.75
+    ]
+   },
+   "sfx": [
+    [
+     0.05,
+     "switch",
+     0.2
+    ],
+    [
+     0.12000000000000001,
+     "switch",
+     0.2
+    ],
+    [
+     0.19,
+     "switch",
+     0.2
+    ],
+    [
+     0.26,
+     "switch",
+     0.2
+    ],
+    [
+     0.33,
+     "switch",
+     0.2
+    ],
+    [
+     0.4,
+     "switch",
+     0.2
+    ],
+    [
+     0.47000000000000003,
+     "switch",
+     0.2
+    ],
+    [
+     0.54,
+     "switch",
+     0.2
+    ],
+    [
+     0.6100000000000001,
+     "switch",
+     0.2
+    ],
+    [
+     0.6800000000000002,
+     "switch",
+     0.2
+    ],
+    [
+     0.75,
+     "coin",
+     0.45
+    ],
+    [
+     0.77,
+     "impact",
+     0.35
+    ]
+   ],
+   "dur": 1.5,
+   "beat": "Shot 24",
+   "vo": "budget sepuluh juta.",
+   "caption": "Budget: 10M.",
+   "vo_window": [
+    0.23,
+    1.36
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_tower",
+   "world_fn": "tower",
+   "keys": [
+    [
+     1.5,
+     "box tower"
+    ]
+   ],
+   "world": {},
+   "trans": "glitch",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.05,
+     "drop",
+     0.4
+    ],
+    [
+     0.27,
+     "drop",
+     0.4
+    ],
+    [
+     0.49,
+     "drop",
+     0.4
+    ],
+    [
+     0.7100000000000001,
+     "drop",
+     0.4
+    ],
+    [
+     0.9,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 1.68,
+   "beat": "Shot 25",
+   "vo": "Beli box sebanyak-banyaknya,",
+   "caption": "Buy as many boxes as you can,",
+   "vo_window": [
+    0.16,
+    1.43
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_one",
+   "world_fn": "one",
+   "keys": [
+    [
+     1.2,
+     "one dream card"
+    ]
+   ],
+   "world": {},
+   "trans": "iris",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.05,
+     "switch",
+     0.35
+    ],
+    [
+     0.2,
+     "reveal",
+     0.3
+    ]
+   ],
+   "dur": 1.68,
+   "beat": "Shot 26",
+   "vo": "atau satu kartu impian?",
+   "caption": "or one dream card?",
+   "vo_window": [
+    0.25,
+    1.52
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_umb",
+   "world_fn": "umb",
+   "keys": [
+    [
+     1.6,
+     "Umbreon"
+    ]
+   ],
+   "world": {},
+   "trans": "burst",
+   "xfade_in": 0.3,
+   "fx": {
+    "punch": [
+     0.45
+    ]
+   },
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.35
+    ],
+    [
+     0.45,
+     "impact",
+     0.5
+    ],
+    [
+     0.47,
+     "reveal",
+     0.35
+    ],
+    [
+     0.5,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 2.17,
+   "beat": "Shot 27",
+   "vo": "Umbreon ex Special Art Rare Jepang,",
+   "caption": "Japanese Umbreon ex Special Art Rare,",
+   "vo_window": [
+    0.16,
+    1.89
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_nanaco",
+   "world_fn": "nanaco",
+   "keys": [
+    [
+     1.5,
+     "art macro"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "swoosh",
+     0.3
+    ],
+    [
+     0.25,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 2.29,
+   "beat": "Shot 28",
+   "vo": "ilustrasi Yashiro Nanaco.",
+   "caption": "art by Yashiro Nanaco.",
+   "vo_window": [
+    0.29,
+    2.13
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_price",
+   "world_fn": "price",
+   "keys": [
+    [
+     1.2,
+     "price tag"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.15,
+     "swoosh",
+     0.3
+    ],
+    [
+     0.3,
+     "tap",
+     0.35
+    ]
+   ],
+   "dur": 1.63,
+   "beat": "Shot 29",
+   "vo": "Di Kard Avenue sekitar tujuh sampai delapan juta.",
+   "caption": "Around Rp7–8M on Kard Avenue.",
+   "vo_window": [
+    0.15,
+    1.39
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_gallery",
+   "world_fn": "gallery",
+   "keys": [
+    [
+     1.6,
+     "saved gallery"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.2,
+     "mclick",
+     0.35
+    ],
+    [
+     1.0,
+     "mclick",
+     0.3
+    ],
+    [
+     1.8,
+     "mclick",
+     0.3
+    ]
+   ],
+   "dur": 2.7,
+   "beat": "Shot 30",
+   "vo": "Kartu yang dulu cuma kamu save di galeri HP,",
+   "caption": "The card that used to live in your phone's gallery",
+   "vo_window": [
+    0.25,
+    2.45
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_hold",
+   "world_fn": "hold",
+   "keys": [
+    [
+     1.6,
+     "in your hands"
+    ]
+   ],
+   "world": {},
+   "trans": "burst",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.02,
+     "reveal",
+     0.4
+    ],
+    [
+     0.9,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 2.45,
+   "beat": "Shot 31",
+   "vo": "sekarang kamu pegang sendiri.",
+   "caption": "is finally in your hands.",
+   "vo_window": [
+    0.25,
+    2.31
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_days",
+   "world_fn": "days",
+   "keys": [
+    [
+     1.0,
+     "snow globe"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "hiihuu",
+     0.3
+    ],
+    [
+     0.15,
+     "ding",
+     0.3
+    ]
+   ],
+   "dur": 1.4,
+   "beat": "Shot 32",
+   "vo": "Natal tinggal hitungan hari.",
+   "caption": "Christmas is days away.",
+   "vo_window": [
+    0.17,
+    1.1
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_vs",
+   "world_fn": "vs",
+   "keys": [
+    [
+     0.8,
+     "card?"
+    ],
+    [
+     2.1,
+     "box?"
+    ]
+   ],
+   "world": {},
+   "trans": "glitch",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.35
+    ],
+    [
+     0.3,
+     "impact",
+     0.45
+    ],
+    [
+     1.2,
+     "whoosh2",
+     0.35
+    ],
+    [
+     1.45,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 2.55,
+   "beat": "Shot 33",
+   "vo": "Kartu yang pasti, atau box yang penuh kejutan?",
+   "caption": "A sure-thing card, or a box full of surprises?",
+   "vo_window": [
+    0.2,
+    2.39
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_comment",
+   "world_fn": "comment",
+   "keys": [
+    [
+     2.4,
+     "comments"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.15,
+     "notify",
+     0.3
+    ],
+    [
+     0.57,
+     "notify",
+     0.3
+    ],
+    [
+     0.99,
+     "notify",
+     0.3
+    ],
+    [
+     1.41,
+     "notify",
+     0.3
+    ],
+    [
+     1.8299999999999998,
+     "notify",
+     0.3
+    ]
+   ],
+   "dur": 3.14,
+   "beat": "Shot 34",
+   "vo": "Tulis pilihan kamu di komentar.",
+   "caption": "Tell us your pick in the comments.",
+   "vo_window": [
+    0.14,
+    2.89
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_app",
+   "world_fn": "app",
+   "keys": [
+    [
+     1.6,
+     "app listings"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.25,
+     "pop",
+     0.3
+    ],
+    [
+     0.55,
+     "pop",
+     0.3
+    ],
+    [
+     0.85,
+     "pop",
+     0.3
+    ]
+   ],
+   "dur": 2.91,
+   "beat": "Shot 35",
+   "vo": "Semua kado tadi bisa kamu cari di aplikasi Kard Avenue.",
+   "caption": "Every gift here is on the Kard Avenue app.",
+   "vo_window": [
+    0.25,
+    2.76
+   ]
+  },
+  {
+   "type": "end_card",
+   "img": "23_follow_us_cta.jpg",
+   "punch": 0.4,
+   "dur": 3.4,
+   "beat": "Shot 36",
+   "vo": "Follow juga, biar nggak ketinggalan.",
+   "caption": "Follow us so you don't miss out.",
+   "vo_window": [
+    0.14,
+    1.69
+   ]
+  }
+ ],
+ "post_caption": "Tiga kado Natal, tiga orang, tiga budget 🎁\n\nTukar kado ~100rb: pack Chaos Rising (siapa tahu Mega Greninja ex SIR keluar). Buat pacar ~1jt: box 30th Celebration Indonesia atau Lugia klasik Aquapolis versi Bahasa Indonesia. Buat diri sendiri ~10jt: Umbreon ex SAR Jepang karya Yashiro Nanaco.\n\nKamu tim kartu atau tim box? Tulis di komen!\n\nSemua ada di aplikasi Kard Avenue. Download di Google Play & App Store\n\n#kardavenue #reels #pokemon #pokemontcg #pokemonindonesia #pokemoncards #kadonatal #natal"
+}

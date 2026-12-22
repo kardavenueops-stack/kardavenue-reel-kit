@@ -32,6 +32,10 @@ Start from the newest library whose genre fits, and put new motion in a new `*_w
 | `video28/rianti_*.py` | Artist story (school/RPG) | `desk` (doodles, DITEGUR! stamp, ink flood), `name`, `world`, `flight`, `status`, `flyimp`, `volt`; v3: `crt2`, `itemget2`, `tablet2`, `pika2`, `master2`, `tvcredits`, `shop`; trial `coll` (toploaders, card lifts, 3D Indonesia map + pin) |
 | `video29/mn_worlds.py` (+ `trial_worlds.py`) | Illustrator story | `hookA/B/C` (desk-POV speed sketch → doodle → phone ping → binder), `binder`, `minami`, `entry`, `notes`, `par` (stamp parallax), `stamp`, `map` (needs `assets/ne_110m_land.geojson`), `fdive`, `feed`/`reply` (original comment UI), `dragon`/`chase2`/`scenery` (storm, lightning, rain), `macro`, `vault`, `promo`, `hero`; trial `S_trialhook` (storm, gold ray vortex, reticles, flip to the pencil doodle) |
 | `video31/fun_worlds.py` chain | Christmas / documentary, 2D cartoon | salju: `advent` (3D advent board), `cardsnow`, `stampmac`, `years`, `vanish`, `binderS`, `search`, `vstamp`, `coin`, `storm`, `pikarow`, `novcal`, `chart`, `wall`, `payoffD`, `chapS`, pinhole `Cam` (mipmapped textures), centred `chip`, `trim`; toon: `toon` (`morning`/`gone`/`google`); xmas: `worldmap`, `gifts`, `pikafly`, `novcal2`; fun: `cardout`, `worldmap2`, `giftpop`, `globe`, `chart3d` |
+| `saya-tsuruta/st2_worlds.py`, `tr_worlds.py`, `hud.py` | Artist spotlight, flashlight trial hook | see the folder README |
+| `debut-vs-now/v31_worlds.py`, `v31_toon.py` | Museum, cartoon clips (`toon()`, `person()`) | see the folder README |
+| `christmas-gifts/v32_worlds.py`, `v32_chara.py` | Story reel with character rig | see the folder README |
+| `aura-seeker/v33_worlds.py` | Card auras, pack tear, chat beats, showroom | see the folder README |
 
 ## 3. Video 25 explainer worlds (`examples/video25/cf_worlds.py`)
 `swarm` (card storm), `dive`, `port` (3D port), `tower`, `shell` (shell game), `deck`/`deck2` (check deck), `chap`, `layers2` (layer diagram), `binder3` (3D page-turning binder), `ring`, plus `photo`, `evid` (evidence desk + loupe), `split` (full-canvas split), `pair`. Read `examples/video25/README.md`.

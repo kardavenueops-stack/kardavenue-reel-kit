@@ -5,7 +5,7 @@ Read this when you build a reel, together with `worlds-index.md`. Each recipe li
 **How to use a recipe**
 1. Copy the library's whole import chain into `work/` (index §1), plus its `build_cfg.py` as the starting point, and copy `assets/` (including `ne_110m_land.geojson`) next to it.
 2. Pick the recipe that matches the topic. For each beat, **reuse the same world** and change only its parameters (cards, labels, dates, numbers, cue times). The parameters are in the video's `reel.json` and the world's function signature.
-3. Only if a beat has no matching world, write a new `*_worlds.py` on top of the chain and build it from the same helpers (`chip`/`label`, `dust`, `rays`, `flare`, `dof`, `card3d`, `quad_warp`, `mhit`), in the black/white palette (§0 Look). Never start a reel from a blank file or a new look.
+3. Only if a beat has no matching world, write a new `*_worlds.py` on top of the chain and build it from the same helpers (`chip`/`label`, `dust`, `rays`, `flare`, `dof`, `card3d`, `quad_warp`, `mhit`), in the video's own palette (§0 Look). Never start a reel from a blank file or a new look.
 4. Before any full render: render a **stills sheet** from the copied worlds with the new assets (`kard_reel.py reel.json stills`) and compare it with the reference reel's frames. If it looks flatter, more colourful or simpler, fix that first.
 5. Keep what made these reels work: a new picture every 1.5–2.5 s, a close-up and a variant showing in every card beat, mixed transitions from the existing set, 2–3 self-drawn animation beats.
 
