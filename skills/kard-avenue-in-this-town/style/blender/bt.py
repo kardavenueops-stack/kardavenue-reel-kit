@@ -9,7 +9,7 @@ from PIL import Image, ImageDraw, ImageFilter
 _HERE = os.path.dirname(os.path.abspath(__file__))
 TEX = os.environ.get('ITT_TEX', os.path.join(_HERE, 'textures')) + '/'; os.makedirs(TEX, exist_ok=True)
 ASSET = os.environ.get('ITT_ASSETS', 'assets') + '/'
-FONT_DIR = os.environ.get('ITT_FONTS', os.path.join(_HERE, '..', '..', '..', 'skills', 'kard-avenue-reel', 'engine', 'fonts')) + '/'
+FONT_DIR = os.environ.get('ITT_FONTS', os.path.join(_HERE, '..', '..', 'engine', 'fonts')) + '/'
 _M = {}
 
 

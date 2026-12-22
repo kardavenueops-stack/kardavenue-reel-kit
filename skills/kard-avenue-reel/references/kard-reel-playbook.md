@@ -16,7 +16,7 @@ This is everything that applies now. **Whoever adds a new numbered section must 
 
 ### Engine and worlds
 - `engine/kard_reel.py` **v3.9.3** with prerender worlds (repo `kardavenueops-stack/kardavenue-reel-kit`, `skills/kard-avenue-reel/`). If the version line isn't v3.9, stop and ask for the latest kit. Never use the old Project engine files. Never edit the engine core in a video chat; engine changes go through the skill-update chat.
-- **Start from the newest library that fits** (Videos 26–31: `ns2_worlds`, `pk_worlds`, `rianti_trial`, `trial_worlds`/`mn_worlds`, `town_worlds`, `fun_worlds` chain), not from Video 25's `cf_worlds.py`. Copy the whole import chain into `work/` (always the `examples/op16_reel2/` copy of `op16_worlds.py`) and put new motion in a new `*_worlds.py` on top. Chains and world lists: `references/worlds-index.md`.
+- **Start from the newest library that fits** (Videos 26–31: `ns2_worlds`, `pk_worlds`, `rianti_trial`, `trial_worlds`/`mn_worlds`, `fun_worlds` chain), not from Video 25's `cf_worlds.py`. Copy the whole import chain into `work/` (always the `examples/op16_reel2/` copy of `op16_worlds.py`) and put new motion in a new `*_worlds.py` on top. Chains and world lists: `references/worlds-index.md`.
 - The Video 11 editorial scenes stay approved and mix with world shots: article / card-text close-ups with the highlighter, camera following the text, noir + spotlight.
 - **Self-made animations beat zooms on weak photos:** 2–3 per video (maps, calendars, game-style visuals, time jumps, diagrams), drawn as 3D worlds whenever a line has no strong photo (numbers, places, processes, the viewer's own collection). Charts, calendars and lineups are 3D with the camera following the action, not flat.
 
@@ -31,7 +31,7 @@ This is everything that applies now. **Whoever adds a new numbered section must 
 | Rivals / one lore story | Rivalry Lore: one story per reel, split broad topics into separate reels |
 | New set and its products | Set preview: one scene per product |
 | Engagement polls | "Pilih Satu" this-or-that (Video 24) |
-| Seasonal / Christmas, story-driven | "In This Town" toy town (Video 30, `styles/in-this-town/`) or 2D cartoon + 3D worlds (Video 31) |
+| Seasonal / Christmas, story-driven | 2D cartoon + 3D worlds (Video 31). The "In This Town" toy-town style (Video 30) is its own skill, `kard-avenue-in-this-town` |
 Every video gets at least one new motion and one heavy effect. Never reuse the previous video's hook animation. Mix eras and cards; don't repeat the same card scene after scene.
 
 ### Hook
@@ -168,7 +168,7 @@ Claude converts any format (AVIF/WebP/JPG) and removes backgrounds.
 | `bonecrack`, `ding`, `gdclick`, `pop`, `uiclick`, `switch` | impacts, dings, clicks, card pops, label pops, counter ticks |
 | `rizz` | villain grin |
 | `sent`, `hl_sweep_*` | extras (the highlighter sweep sound is no longer used) |
-Never synthesize sounds or run an old `make_sfx.py`. More sounds (`step`, `page`, `sparkle`, `riser`, `boing`, `blip`, `bells`, `cheer`, `bookthud`, `n_*` and the foley in `fx/`) are in `styles/in-this-town/sound/`.
+Never synthesize sounds or run an old `make_sfx.py`. The extra sounds (`step`, `page`, `sparkle`, `riser`, `boing`, `blip`, `bells`, `cheer`, `bookthud`, `n_*`) and the foley are only in the separate `kard-avenue-in-this-town` skill (`style/sound/`); if a reel here needs one, ask the user to attach it.
 
 ### 1.5 Engine commands
 | Command | What it does |
@@ -225,12 +225,8 @@ Libraries: `examples/video26/` … `examples/video31/` (each has a README); chai
 - A visual board of key frames before rendering.
 - Board notes: hide the hook card inside a binder; the contest art as a medium close-up pan (not super close); super-close parallax on the ILLUSTRATION CONTEST stamp; no rarity badge on the reveal; plain scenes made more immersive, dramatic and cinematic.
 
-### Video 30 — Christmas Wishlist ("In This Town", `town_worlds` + Blender kit)
-- Boss note: ~70 % blocky "In This Town" toy-town animation, ~30 % usual Kard Avenue card shots. Style guide: `styles/in-this-town/IN_THIS_TOWN_STYLE.md`.
-- The flat-shaded toy renderer (v1) looked "too raw"; the Blender/Cycles render (rounded plastic blocks, soft shadows, warm window glow, storybook-night lighting) was approved.
-- Brand-only (no team members), comments only (no giveaway), wishlist built from kardavenue.com stock; community-favourite cards over odd ones, varied Pokémon (not all Pikachu); no "kado 1, 2, 3" numbering; every fact with enough context.
-- Movement sounds only (soft whooshes, card swishes, paper, pops); no beds, footsteps, crowd or chewing (latest style guide).
-- Check camera framing on test stills for every shot before the full render (cameras ended up inside walls). Telegraf has no ♥ glyph.
+### Video 30 — Christmas Wishlist ("In This Town")
+- Moved out: the toy-town style, its libraries, Blender kit, sound kit and Video 30 notes now live in the separate skill `kard-avenue-in-this-town`. Nothing from it applies to this skill's black/white look.
 
 ### Video 31 — Kepingan Salju (`fun_worlds` chain)
 - Christmas look: black/white snowy night + warm gold lights + deep-red ribbon only.

@@ -9,13 +9,13 @@ Everything needed to make Kard Avenue card-story Instagram Reels with Claude: en
 
 Both end on the Kard Avenue FOLLOW US! call-to-action poster and follow the same script rules (Bahasa "kamu" VO, English captions, 45–60s, 9:16).
 
-## Styles
+## Separate skills
 
-| Style | Entry point |
-|---|---|
-| "In This Town" (Video 30: toy-town storybook night, R6-style figures, path-traced Blender look) | [`styles/in-this-town/IN_THIS_TOWN_STYLE.md`](styles/in-this-town/IN_THIS_TOWN_STYLE.md) |
+| Skill | What it is | Folder |
+|---|---|---|
+| `kard-avenue-in-this-town` | "In This Town" toy-town storybook-night style (Video 30): blocky R6-style figures, path-traced Blender look, own engine copy, Blender and sound kits, house rules. Fully self-contained; never mixed with `kard-avenue-reel`. | `skills/kard-avenue-in-this-town/` |
 
-`IN_THIS_TOWN_STYLE.md` describes the look only. The Blender scripts in `styles/in-this-town/blender/` are only needed to render new shots; `styles/in-this-town/sound/` holds its movement-sound pack and mix script.
+**Engine changes** (`kard_reel.py`, `worlds.py`, `tools/`) must be copied into both skill folders in the same PR.
 
 ## Using it in a new chat
 
