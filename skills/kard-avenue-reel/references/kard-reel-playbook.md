@@ -10,13 +10,13 @@ Engine, world libraries, tools and example configs live in the GitHub repo `kard
 
 ---
 
-## 0. CURRENT RULES (read first) — updated 16 Dec 2026 (§27 added)
+## 0. CURRENT RULES (read first) — updated 22 Dec 2026 (kit v3.9.4)
 
-This is everything that applies now. **Whoever adds a new numbered section must update this section in the same commit.** Also read the project memory files for Kard Avenue reels (per-video feedback) and the newest numbered section (now §26).
+This is everything that applies now. **Kit v3.9.4:** also read `references/kard-reel-v3.9.4-notes.md` first (method, VO sync, look and motion, covers, reel log); where it differs from this section, this section wins. **Whoever adds a new numbered section must update this section in the same commit.** Also read the project memory files for Kard Avenue reels (per-video feedback) and the newest numbered section (now §26).
 
 ### Engine and worlds
 - `engine/kard_reel.py` **v3.9.3** with prerender worlds (repo `kardavenueops-stack/kardavenue-reel-kit`, `skills/kard-avenue-reel/`). If the version line isn't v3.9, stop and ask for the latest kit. Never use the old Project engine files. Never edit the engine core in a video chat; engine changes go through the skill-update chat.
-- **Start from the newest library that fits** (Videos 26–31: `ns2_worlds`, `pk_worlds`, `rianti_trial`, `trial_worlds`/`mn_worlds`, `fun_worlds` chain), not from Video 25's `cf_worlds.py`. Copy the whole import chain into `work/` (always the `examples/op16_reel2/` copy of `op16_worlds.py`) and put new motion in a new `*_worlds.py` on top. Chains and world lists: `references/worlds-index.md`.
+- **Start from the newest library that fits** (kit v3.9.4, by topic: `saya-tsuruta` artist spotlight, `debut-vs-now` museum, `christmas-gifts` story with characters, `aura-seeker` most-searched; also Videos 26–31: `ns2_worlds`, `pk_worlds`, `rianti_trial`, `trial_worlds`/`mn_worlds`, `fun_worlds` chain), not from Video 25's `cf_worlds.py`. Copy the whole import chain into `work/` (always the `examples/op16_reel2/` copy of `op16_worlds.py`) and put new motion in a new `*_worlds.py` on top. Chains and world lists: `references/worlds-index.md`.
 - The Video 11 editorial scenes stay approved and mix with world shots: article / card-text close-ups with the highlighter, camera following the text, noir + spotlight.
 - **Self-made animations beat zooms on weak photos:** 2–3 per video (maps, calendars, game-style visuals, time jumps, diagrams), drawn as 3D worlds whenever a line has no strong photo (numbers, places, processes, the viewer's own collection). Charts, calendars and lineups are 3D with the camera following the action, not flat.
 
@@ -41,7 +41,7 @@ Every video gets at least one new motion and one heavy effect. Never reuse the p
 
 ### Script
 - Bahasa, **"kamu"** register (never "lo"), calm storyteller, story-like natural spoken lines; poll/engagement reels energetic and friendly. No hard selling in the VO (selling goes in the post caption). Numbers written as words for the recording. Captions English, max 3 lines (max width 900 px), no orphan word, names kept on one line (`chunk_list` / non-breaking space); one caption per shot, matching what is on screen.
-- **About 135–170 words for 60–75 s**; anime-clip reels about 145–165 words (≈2.2–2.3 words/s with tightened pauses). `max_len` raises the limit for one video when the user asks for a longer cut.
+- **180–195 words for 60–75 s.** Stay within 75 s: tighten pauses first, then speed the voice up only slightly (`atempo` ≤1.05). Anime-clip reels need room for clip sound and character moments, so about 145–165 words. `max_len` raises the limit for one video when the user asks for a longer cut.
 - Structure: Hook → story beats → proof → payoff (soft CTA) → FOLLOW US! end card (follow Kard Avenue + download the app). Story simple and linear for non-fans; give every fact enough context (what the exam was, who someone is) and put dates in both VO and caption. No "number 1, 2, 3" lists in story reels.
 - **The script doc is the single source of truth:** captions, script doc and editor page match word for word (the engine's `script` command generates the doc from the config).
 - Facts: 2+ sources (lore: the official biography + 2 more; prefer official product copy for product claims; keep the simple official version of a story, no later retcons), exact numbers, the month and source on screen ("PSA · JUNE 2026", "as of [date]") and re-checked on posting day, never overclaim ("considered", "standard art", "one of the most wanted"), monthly figures never shown as all-time, averages labelled. Don't reuse facts already used on the same subject. Check that a "new" card isn't a reprint of older art. Flag mislabelled Kard Avenue listings to the user.
@@ -52,7 +52,7 @@ Every video gets at least one new motion and one heavy effect. Never reuse the p
 ### Voiceover and timing
 - The user's own recording (any tool); one file, no music. Map every line to the real recording (silencedetect pauses + syllable counts, confirmed by landmarks); never estimate. Visuals start exactly on the spoken word; nothing reveals early. After rendering, check no speech crosses a cut (except deliberate mid-sentence splits) and frames at cue words show the right card.
 - If a line is spoken faster than its visuals can enter, start the shot earlier (shorten the previous one) and speed the entrance so the cards are in before the name is said.
-- Tighten pauses (0.32 s between lines, 0.22 s inside, 0.42 s after the hook, 0.62 s only for an emotional beat); never speed up the voice. Too short → `vo_pad.py`, and tell the user where.
+- Tighten pauses (0.32 s between lines, 0.22 s inside, 0.42 s after the hook, 0.62 s only for an emotional beat); speed up only slightly (`atempo` ≤1.05) and only when needed to fit 75 s. Too short → `vo_pad.py`, and tell the user where.
 - Voice clean-up: light studio chain only (highpass, light denoise, de-ess, EQ, gentle compression, limiter). To slow or re-pitch, use ffmpeg `atempo`/`asetrate`, not rubberband (it made the voice tremble/echo). A re-recorded line is spliced in level-matched (ebur128).
 - Anime-clip reels: plan VO breaks for the character's own sound (laugh, cry, famous line), marked `[SFX: …, ep X mm:ss]` in the recording block.
 - Trial Reel: only the new hook lines (+ optional bridge) are recorded and spliced in front of the main VO; the rest stays the same (merge lines that share one image into one scene). Slower opening, re-verify sync, publish a trial editor page. Once the main Reel is approved it is never re-rendered while working on the trial. Trials get no cover.
@@ -68,7 +68,7 @@ Every video gets at least one new motion and one heavy effect. Never reuse the p
 - Thin lines and ribbons flicker when a big texture is shown small: use mipmapped textures.
 
 ### Look
-- Black #0a0a0a and white #fafafa only (backgrounds, UI, captions); colour comes from the card art (plus the yellow highlighter). Premium, limited palette; colourful confetti/rays/pastel looks were rejected. Backgrounds match the scene's mood and differ between videos. Seasonal accents only when approved (Christmas: warm gold lights + deep-red ribbon).
+- **Each video gets its own approach, vibe and palette from its content** (worlds, UI, grade, camera, sound); detailed daytime rooms are fine. Never copy a past video's look. **Brand constants never change:** the Kard Avenue logo, the Telegraf font, plain white captions and the FOLLOW US! end card. Backgrounds differ between videos and are never plain or empty.
 - Telegraf for all text (Telegraf has no ♥ glyph: draw hearts as shapes). Kard Avenue logo centred at the top on every scene except the end card (poster size and position: width 370, y 150), never overlapped; the top badge never overlaps the main object; headings sit midway between logo and cards.
 - **Centring is checked closely:** trim the text glyph box before centring text in badges, under icons and on doors; the subject sits centred in frame; side margins ≥30 px.
 - Captions plain white with `caption_shadow: strong`, never a box; `caption_groups` in long scenes; ≥60 px gap above the caption; nothing important below y≈1680 (Instagram safe zone).
@@ -78,7 +78,7 @@ Every video gets at least one new motion and one heavy effect. Never reuse the p
 
 ### Cards, people and assets
 - Never stretch, crop or recolour a card shown as a card (3D tilts use true rotation); label Japanese prints "(JP)". B/w art crops only as background texture.
-- Card corners follow the real card: cut away any white/square scan background in the corners, but never add a rounded mask the card doesn't have; if a scan's own corners are pointy (often old cards), keep them pointy.
+- Card corners follow the real card: cut away any white/square scan background in the corners, but never add a rounded mask the card doesn't have; if a scan's own corners are pointy (often old cards), keep them pointy. Trim white scan margins.
 - Every card named in the VO gets its own big frame (hero ≥1000 px tall, featured ~980, row of 3 450–560, grid 360, never below 300). A close-up must show exactly what the line says; detail callouts zoom in on the detail (pick the card where it is most interesting). Close-up art details only on high-rarity / full-art cards; flat areas only at medium distance. Signed cards → zoom on the signature. Landscape cards print text upside down in macro shots: use a portrait card for close-ups. When a card is named again later, show another print (e.g. the JP one).
 - Set previews: one scene per product (3D turntable, whole object), each with its own caption and label. "What's inside" montage: one quick turntable shot per item in VO order, ending on the promo card, with short VO pauses between items. Comparing two versions of a card: slow text pans across the printed text, English first.
 - Upscale blurry or small scans/photos before zooming (`upscale_edsr.py`); trace product cut-outs on the full-resolution image with anti-aliased edges. Scans ≥700 px tall (hero ≥1000, close-ups want ≥2000); originals, not chat-compressed copies.
@@ -240,9 +240,9 @@ Libraries: `examples/video26/` … `examples/video31/` (each has a README); chai
 
 ## 27. Illustrator story format: the Video 29 recipe + 2D/3D animation (feedback of 16 Dec 2026)
 
-Boss/user note after a new illustrator reel (Himeno) came out colourful: they liked its 3D and animations and its mix of 2D and 3D worlds, but missed what made the Kazuki Minami reel (Video 29, 63 s) work. **Keep both: the Video 29 skeleton with the black/white look, plus the 2D + 3D animated worlds.** Never let a new look replace the skeleton.
+Boss/user note after a new illustrator reel (Himeno) came out colourful: they liked its 3D and animations and its mix of 2D and 3D worlds, but missed what made the Kazuki Minami reel (Video 29, 63 s) work. **Keep both: the Video 29 skeleton plus the 2D + 3D animated worlds.** Never let a new look replace the skeleton.
 
-- **Look stays black/white** (§0 Look): colour only from the card art (and approved seasonal accents). The Himeno-style 2D and 3D animated worlds are drawn in the video's black/white palette; colourful worlds were the part that didn't fit.
+- **Look:** follows §0 Look (each video its own palette from its content; updated 22 Dec 2026, replaces the black/white-only rule).
 - **Close-ups are required:** a medium close-up pan on the winning artwork with parallax, a super close-up on one detail (the contest stamp, a signature), a macro glide over the newest card's art, the box close-up. Never a whole-card-only reel.
 - **Card variant showings are required:** the debut/older print next to the new one (diagonal split or side by side, labelled with the years), the Japanese print of any card named, the promo and the chase card in their own frames. Every card named in the VO gets its own big frame.
 - **Pace:** a new picture or perspective every 1.5–2.5 s (Video 29 ran 63 s in about 18 scenes with several shots inside each). Nothing sits still; the camera never stops.

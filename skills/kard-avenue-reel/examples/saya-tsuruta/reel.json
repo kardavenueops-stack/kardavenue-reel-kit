@@ -1,0 +1,2249 @@
+{
+ "assets_dir": "assets",
+ "sfx_dir": "sfx",
+ "logo": "07_kard_logo.png",
+ "caption_mode": "chunks",
+ "chunk_words": 4,
+ "highlight_words": [],
+ "forbidden_words": [
+  "TGA"
+ ],
+ "sfx_gain": 0.6,
+ "sfx_style": "soft",
+ "xfade": 0.2,
+ "stock_confirmed": false,
+ "ig_handle": "@kardavenue",
+ "open_decisions": [],
+ "bokeh": [
+  [
+   250,
+   250,
+   250
+  ],
+  [
+   150,
+   150,
+   150
+  ],
+  [
+   210,
+   210,
+   210
+  ]
+ ],
+ "highlight_sfx_once": true,
+ "camera": {
+  "punch": 0.02,
+  "punch_t": 0.5,
+  "breathe": 0.008,
+  "drift": 3,
+  "base": 1.01,
+  "grade": {
+   "sat": 1.06,
+   "contrast": 1.06
+  }
+ },
+ "badge_sfx": "shutter",
+ "cut_sfx": "swoosh",
+ "caption_style": "plain",
+ "caption_size": 50,
+ "bg_color": [
+  [
+   26,
+   26,
+   26
+  ],
+  [
+   10,
+   10,
+   10
+  ]
+ ],
+ "mono_ui": true,
+ "slam_tint": [
+  20,
+  20,
+  20
+ ],
+ "slam_color": [
+  250,
+  250,
+  250
+ ],
+ "leak_color": [
+  250,
+  250,
+  250
+ ],
+ "voiceover_offset": 0,
+ "max_len": 75,
+ "caption_shadow": "strong",
+ "voiceover": "vo2.wav",
+ "title": "Video 30 — Saya Tsuruta: Hidden Poké Balls",
+ "scenes": [
+  {
+   "type": "prerender",
+   "frames": "../w_hook",
+   "world_fn": "fpv",
+   "keys": [
+    [
+     0.1,
+     "binder wide"
+    ],
+    [
+     1.1,
+     "scan 2"
+    ],
+    [
+     2.3,
+     "Rowlet"
+    ],
+    [
+     3.7,
+     "FOUND IT"
+    ]
+   ],
+   "world": {},
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.25
+    ],
+    [
+     0.15,
+     "switch",
+     0.4
+    ],
+    [
+     1.05,
+     "switch",
+     0.4
+    ],
+    [
+     1.95,
+     "switch",
+     0.4
+    ],
+    [
+     2.7,
+     "swoosh",
+     0.25
+    ],
+    [
+     3.19,
+     "mclick",
+     0.45
+    ],
+    [
+     3.52,
+     "notify",
+     0.5
+    ],
+    [
+     3.57,
+     "flash",
+     0.5
+    ]
+   ],
+   "dur": 4.45,
+   "hud_t0": 0.0,
+   "vo": "Pernah nggak sih kamu lihat kartu Pokémon berjam-jam, tapi baru sadar ada detail kecil yang ngumpet di belakangnya?",
+   "caption": "Ever stared at a Pokémon card for hours, then spotted a tiny detail hiding in the back?",
+   "vo_window": [
+    0,
+    4.45
+   ],
+   "caption_groups": [
+    [
+     "Ever stared at a Pokémon card for hours,",
+     0,
+     3.07
+    ],
+    [
+     "then spotted a tiny detail hiding in the back?",
+     3.07,
+     4.45
+    ]
+   ],
+   "beat": "Shot 1"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_macro",
+   "world_fn": "photo",
+   "keys": [
+    [
+     0.4,
+     "macro on ball"
+    ],
+    [
+     1.4,
+     "ring"
+    ]
+   ],
+   "world": {
+    "img": "rowlet_flat.png",
+    "path": [
+     [
+      0,
+      600,
+      380,
+      420,
+      -6
+     ],
+     [
+      1.8,
+      642,
+      395,
+      260,
+      3
+     ]
+    ],
+    "rings": [
+     [
+      640,
+      393,
+      26,
+      0.25,
+      0
+     ]
+    ],
+    "labels": [
+     [
+      "HIDING IN THE BACKGROUND",
+      0.4,
+      1440
+     ]
+    ],
+    "foot": [
+     "ROWLET · COSMIC ECLIPSE 18/236",
+     "ILLUS. SAYA TSURUTA"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.35
+    ],
+    [
+     0.25,
+     "pop",
+     0.35
+    ]
+   ],
+   "dur": 1.8,
+   "hud_t0": 4.45,
+   "vo": "",
+   "caption": "",
+   "beat": "Shot 2"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_name",
+   "world_fn": "name2",
+   "keys": [
+    [
+     0.3,
+     "polaroid drops"
+    ],
+    [
+     1.5,
+     "name"
+    ]
+   ],
+   "world": {
+    "roles": []
+   },
+   "fx": {
+    "punch": [
+     0,
+     0.45
+    ],
+    "shake": [
+     0.45
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "shutter",
+     0.45
+    ],
+    [
+     0.45,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 1.95,
+   "hud_t0": 6.25,
+   "vo": "Itu ciri khas Saya Tsuruta,",
+   "caption": "That's Saya Tsuruta's signature,",
+   "vo_window": [
+    0.16,
+    1.69
+   ],
+   "beat": "Shot 3"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_roles",
+   "world_fn": "word",
+   "keys": [
+    [
+     0.4,
+     "ILLUSTRATOR"
+    ],
+    [
+     1.3,
+     "GAME FREAK"
+    ]
+   ],
+   "world": {
+    "word": "ILLUSTRATOR",
+    "sub": "+ POKÉMON GAME DESIGNER · GAME FREAK",
+    "stamp_at": 99,
+    "foot": [
+     "SAYA TSURUTA",
+     "POKÉMON TCG ILLUSTRATOR · GAME FREAK"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0,
+     0.35
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "impact",
+     0.35
+    ],
+    [
+     0.35,
+     "uiclick",
+     0.4
+    ]
+   ],
+   "dur": 1.8,
+   "hud_t0": 8.2,
+   "vo": "ilustrator dan desainer game Pokémon",
+   "caption": "an illustrator and Pokémon game designer",
+   "vo_window": [
+    0.1,
+    1.8
+   ],
+   "beat": "Shot 4"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_y2007",
+   "world_fn": "lotad2",
+   "keys": [
+    [
+     0.5,
+     "years roll"
+    ],
+    [
+     1.1,
+     "2007"
+    ]
+   ],
+   "world": {
+    "img": "lotad.png",
+    "year_at": 0.95,
+    "foot": [
+     "POKÉMON TCG DEBUT",
+     "2007"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0,
+     0.95
+    ],
+    "burst": [
+     [
+      0.95,
+      540,
+      1380
+     ]
+    ],
+    "shake": [
+     0.95
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.3
+    ],
+    [
+     0.5,
+     "switch",
+     0.25
+    ],
+    [
+     0.54,
+     "switch",
+     0.25
+    ],
+    [
+     0.58,
+     "switch",
+     0.25
+    ],
+    [
+     0.62,
+     "switch",
+     0.25
+    ],
+    [
+     0.66,
+     "switch",
+     0.25
+    ],
+    [
+     0.7,
+     "switch",
+     0.25
+    ],
+    [
+     0.74,
+     "switch",
+     0.25
+    ],
+    [
+     0.78,
+     "switch",
+     0.25
+    ],
+    [
+     0.8200000000000001,
+     "switch",
+     0.25
+    ],
+    [
+     0.86,
+     "switch",
+     0.25
+    ],
+    [
+     0.95,
+     "impact",
+     0.5
+    ],
+    [
+     0.97,
+     "flash",
+     0.4
+    ]
+   ],
+   "dur": 1.3,
+   "hud_t0": 10.0,
+   "vo": "",
+   "caption": "",
+   "beat": "Shot 5"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_lotad",
+   "world_fn": "scene",
+   "keys": [
+    [
+     0.4,
+     "Lotad pond"
+    ],
+    [
+     1.4,
+     "push"
+    ]
+   ],
+   "world": {
+    "world": "swamp",
+    "img": "lotad.png",
+    "flat": "lotad_flat.png",
+    "loupe_at": 99,
+    "tag": "FIRST CARD · LOTAD",
+    "yaw": [
+     0.3,
+     0.02
+    ],
+    "pitch": 0.38,
+    "roll": -0.05,
+    "foot": [
+     "LOTAD · SECRET WONDERS 92/132",
+     "HER FIRST POKÉMON TCG CARD · 2007"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "drop",
+     0.4
+    ]
+   ],
+   "dur": 1.7,
+   "hud_t0": 11.3,
+   "vo": "yang debut di TCG tahun 2007 lewat kartu Lotad.",
+   "caption": "who debuted in the TCG in 2007 with Lotad.",
+   "vo_window": [
+    0,
+    1.27
+   ],
+   "beat": "Shot 6"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_audino",
+   "world_fn": "design",
+   "keys": [
+    [
+     0.5,
+     "design sheet"
+    ],
+    [
+     1.2,
+     "pencil"
+    ]
+   ],
+   "world": {
+    "stamp_at": 99,
+    "names": []
+   },
+   "fx": {
+    "punch": [
+     0
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.1,
+     "whoosh2",
+     0.35
+    ]
+   ],
+   "dur": 1.6,
+   "hud_t0": 13.0,
+   "vo": "Selain bikin kartu, dia juga ikut mendesain Pokémon kayak Audino dan Galvantula,",
+   "caption": "Besides cards, she also co-designed Pokémon like Audino and Galvantula,",
+   "vo_window": [
+    0.16,
+    1.6
+   ],
+   "beat": "Shot 7"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_audino2",
+   "world_fn": "cardhit",
+   "keys": [
+    [
+     0.2,
+     "Audino slam"
+    ],
+    [
+     1.0,
+     "hold"
+    ]
+   ],
+   "world": {
+    "img": "audino.png",
+    "bg": "studio",
+    "h": [
+     1000,
+     1080
+    ],
+    "impact": [
+     0.1
+    ],
+    "lines_at": 0.08,
+    "foot": [
+     "AUDINO",
+     "DESIGNED BY SAYA TSURUTA"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0
+    ],
+    "shake": [
+     0.1
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.08,
+     "impact",
+     0.45
+    ],
+    [
+     0.9,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 1.3,
+   "hud_t0": 14.6,
+   "vo": "",
+   "caption": "",
+   "beat": "Shot 8"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_galv",
+   "world_fn": "word",
+   "keys": [
+    [
+     0.5,
+     "GALVANTULA"
+    ],
+    [
+     1.0,
+     "DESIGNER"
+    ]
+   ],
+   "world": {
+    "stamp_at": 0.55
+   },
+   "fx": {
+    "punch": [
+     0
+    ],
+    "shake": [
+     0.6
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "impact",
+     0.4
+    ],
+    [
+     0.55,
+     "flash",
+     0.5
+    ]
+   ],
+   "dur": 1.27,
+   "hud_t0": 15.9,
+   "vo": "",
+   "caption": "",
+   "beat": "Shot 9"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_count",
+   "world_fn": "storm",
+   "keys": [
+    [
+     0.4,
+     "storm"
+    ],
+    [
+     1.2,
+     "count"
+    ]
+   ],
+   "world": {
+    "cards": [
+     "goodra.png",
+     "ribombee.png",
+     "avalugg.png",
+     "slowpoke.png",
+     "volbeat.png",
+     "mareanie.png",
+     "rowlet.png",
+     "skiddo.png",
+     "horsea.png",
+     "koffing.png",
+     "smoochum.png",
+     "mudbray.png"
+    ],
+    "a": 99,
+    "b": 99,
+    "n": 80
+   },
+   "fx": {
+    "punch": [
+     0
+    ],
+    "lines": [
+     [
+      0,
+      0.7
+     ]
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.4
+    ],
+    [
+     0.3,
+     "switch",
+     0.25
+    ],
+    [
+     0.5,
+     "switch",
+     0.25
+    ],
+    [
+     0.7,
+     "switch",
+     0.25
+    ],
+    [
+     0.9000000000000001,
+     "switch",
+     0.25
+    ],
+    [
+     1.1,
+     "switch",
+     0.25
+    ],
+    [
+     1.3,
+     "switch",
+     0.25
+    ]
+   ],
+   "dur": 1.58,
+   "hud_t0": 17.17,
+   "vo": "lalu dipercaya bikin lebih dari 130 ilustrasi kartu,",
+   "caption": "and went on to draw over 130 card illustrations,",
+   "vo_window": [
+    0.16,
+    1.58
+   ],
+   "beat": "Shot 10"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_count2",
+   "world_fn": "count",
+   "keys": [
+    [
+     0.5,
+     "grid dealt"
+    ],
+    [
+     1.4,
+     "130+"
+    ]
+   ],
+   "world": {
+    "cards": [
+     "goodra.png",
+     "ribombee.png",
+     "avalugg.png",
+     "slowpoke.png",
+     "volbeat.png",
+     "mareanie.png"
+    ],
+    "n": 130,
+    "a": 0.05,
+    "b": 1.4,
+    "foot": [
+     "SAYA TSURUTA",
+     "130+ POKÉMON TCG ILLUSTRATIONS"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0,
+     1.4
+    ],
+    "burst": [
+     [
+      1.4,
+      540,
+      1330
+     ]
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "pop",
+     0.3
+    ],
+    [
+     0.19,
+     "pop",
+     0.3
+    ],
+    [
+     0.33,
+     "pop",
+     0.3
+    ],
+    [
+     0.47000000000000003,
+     "pop",
+     0.3
+    ],
+    [
+     0.6100000000000001,
+     "pop",
+     0.3
+    ],
+    [
+     0.7500000000000001,
+     "pop",
+     0.3
+    ],
+    [
+     1.4,
+     "ding",
+     0.4
+    ]
+   ],
+   "dur": 1.81,
+   "hud_t0": 18.75,
+   "vo": "",
+   "caption": "",
+   "beat": "Shot 11"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_gengar",
+   "world_fn": "fog",
+   "keys": [
+    [
+     0.1,
+     "impact"
+    ],
+    [
+     1.0,
+     "low angle hero"
+    ]
+   ],
+   "world": {
+    "bolts": [
+     0.12,
+     1.1
+    ]
+   },
+   "fx": {
+    "punch": [
+     0
+    ],
+    "shake": [
+     0.12,
+     1.1
+    ],
+    "lines": [
+     [
+      0,
+      0.5
+     ]
+    ]
+   },
+   "trans": "burst",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.1,
+     "impact",
+     0.5
+    ],
+    [
+     0.12,
+     "flash",
+     0.45
+    ],
+    [
+     0.5,
+     "rizz",
+     0.3
+    ],
+    [
+     1.1,
+     "bonecrack",
+     0.2
+    ]
+   ],
+   "dur": 1.44,
+   "hud_t0": 20.56,
+   "vo": "termasuk kartu Gengar versi Jepang ini!",
+   "caption": "including this Japanese Gengar!",
+   "vo_window": [
+    0.16,
+    1.44
+   ],
+   "beat": "Shot 12"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_gengar2",
+   "world_fn": "photo",
+   "keys": [
+    [
+     0.3,
+     "eyes macro"
+    ],
+    [
+     1.2,
+     "pull"
+    ]
+   ],
+   "world": {
+    "img": "gengar_flat.png",
+    "path": [
+     [
+      0,
+      330,
+      230,
+      260,
+      -4
+     ],
+     [
+      1.53,
+      360,
+      260,
+      420,
+      2
+     ]
+    ],
+    "foot": [
+     "GENGAR · XY8 024/059",
+     "JAPANESE PRINT · ILLUS. SAYA TSURUTA"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0
+    ],
+    "shake": [
+     0
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.02,
+     "glitch",
+     0.35
+    ]
+   ],
+   "dur": 1.53,
+   "hud_t0": 22.0,
+   "vo": "",
+   "caption": "",
+   "beat": "Shot 13"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ringseek",
+   "world_fn": "ringL",
+   "keys": [
+    [
+     0.4,
+     "ring"
+    ],
+    [
+     1.2,
+     "HIDE & SEEK"
+    ]
+   ],
+   "world": {
+    "cards": [
+     "skiddo.png",
+     "horsea.png",
+     "koffing.png",
+     "mudbray.png",
+     "morelull.png",
+     "smoochum.png"
+    ],
+    "text": "HIDE & SEEK",
+    "text2": "A HIDDEN POKÉ BALL IN ALMOST EVERY ART",
+    "at": 0.3,
+    "foot": [
+     "SAYA TSURUTA",
+     "HIDDEN POKÉ BALLS · POKÉMON TCG"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0,
+     0.3
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.1,
+     "whoosh2",
+     0.35
+    ],
+    [
+     0.3,
+     "reveal",
+     0.4
+    ],
+    [
+     0.04,
+     "gdclick",
+     0.4
+    ],
+    [
+     0.12,
+     "ding",
+     0.25
+    ]
+   ],
+   "dur": 2.27,
+   "hud_t0": 23.53,
+   "vo": "",
+   "caption": "",
+   "beat": "Shot 14"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_ring",
+   "world_fn": "seek",
+   "keys": [
+    [
+     0.4,
+     "spotlight"
+    ],
+    [
+     2.0,
+     "FOUND 9/9"
+    ]
+   ],
+   "world": {
+    "cards": [
+     "skiddo.png",
+     "horsea.png",
+     "koffing.png",
+     "mudbray.png",
+     "slowpoke.png",
+     "smoochum.png",
+     "ribombee.png",
+     "volbeat.png",
+     "morelull.png"
+    ],
+    "t0": 0.15,
+    "gap": 0.2
+   },
+   "fx": {
+    "punch": [
+     0,
+     0.75,
+     1.35
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.2,
+     "pop",
+     0.3
+    ],
+    [
+     0.4,
+     "pop",
+     0.3
+    ],
+    [
+     0.6000000000000001,
+     "pop",
+     0.3
+    ],
+    [
+     0.8,
+     "pop",
+     0.3
+    ],
+    [
+     1.0,
+     "pop",
+     0.3
+    ],
+    [
+     1.2,
+     "pop",
+     0.3
+    ],
+    [
+     1.4000000000000001,
+     "pop",
+     0.3
+    ],
+    [
+     1.6,
+     "pop",
+     0.3
+    ],
+    [
+     1.8,
+     "pop",
+     0.3
+    ]
+   ],
+   "dur": 2.21,
+   "hud_t0": 25.8,
+   "vo": "Hampir di tiap kartu buatannya, Tsuruta nyelipin satu Poké Ball tersembunyi di latar belakang,",
+   "caption": "In almost every card she draws, Tsuruta hides a Poké Ball in the background,",
+   "vo_window": [
+    0,
+    2.01
+   ],
+   "beat": "Shot 15"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_snow",
+   "world_fn": "scene",
+   "keys": [
+    [
+     0.9,
+     "snow + loupe"
+    ]
+   ],
+   "world": {
+    "world": "snow",
+    "yaw": [
+     0.42,
+     0.12
+    ],
+    "pitch": -0.12,
+    "roll": 0.05,
+    "foot": [
+     "AVALUGG · STEAM SIEGE 37/114",
+     "ILLUS. SAYA TSURUTA"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0,
+     0.35
+    ],
+    "burst": [
+     [
+      0.4,
+      300,
+      700
+     ]
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.35,
+     "mclick",
+     0.4
+    ],
+    [
+     0.4,
+     "ding",
+     0.3
+    ],
+    [
+     0.04,
+     "gdclick",
+     0.4
+    ],
+    [
+     0.12,
+     "ding",
+     0.25
+    ]
+   ],
+   "dur": 1.34,
+   "hud_t0": 28.01,
+   "vo": "kadang nyaru di salju,",
+   "caption": "sometimes blended into snow,",
+   "vo_window": [
+    0.16,
+    1.34
+   ],
+   "beat": "Shot 16"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_forest",
+   "world_fn": "scene",
+   "keys": [
+    [
+     0.8,
+     "forest + loupe"
+    ]
+   ],
+   "world": {
+    "world": "forest",
+    "img": "rowlet.png",
+    "flat": "rowlet_flat.png",
+    "ball": [
+     640,
+     393
+    ],
+    "loupe_at": 0.25,
+    "tag": "BEHIND THE LEAVES",
+    "yaw": [
+     -0.4,
+     -0.1
+    ],
+    "pitch": 0.2,
+    "roll": -0.05,
+    "foot": [
+     "ROWLET · COSMIC ECLIPSE 18/236",
+     "ILLUS. SAYA TSURUTA"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0,
+     0.25
+    ],
+    "burst": [
+     [
+      0.3,
+      780,
+      650
+     ]
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.25,
+     "mclick",
+     0.4
+    ],
+    [
+     0.3,
+     "ding",
+     0.3
+    ]
+   ],
+   "dur": 1.28,
+   "hud_t0": 29.35,
+   "vo": "kadang di balik daun.",
+   "caption": "sometimes behind leaves.",
+   "vo_window": [
+    0.29,
+    1.18
+   ],
+   "beat": "Shot 17"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_indeedee",
+   "world_fn": "profile",
+   "keys": [
+    [
+     1.6,
+     "designed list"
+    ]
+   ],
+   "world": {
+    "drew_at": 99
+   },
+   "fx": {
+    "punch": [
+     0,
+     0.4,
+     0.65,
+     0.9,
+     1.15
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "glitch",
+     0.3
+    ],
+    [
+     0.4,
+     "gdclick",
+     0.35
+    ],
+    [
+     0.65,
+     "gdclick",
+     0.35
+    ],
+    [
+     0.9,
+     "gdclick",
+     0.35
+    ],
+    [
+     1.15,
+     "gdclick",
+     0.35
+    ]
+   ],
+   "dur": 2.42,
+   "hud_t0": 30.63,
+   "vo": "",
+   "caption": "",
+   "beat": "Shot 18"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_indslam",
+   "world_fn": "slamstamp",
+   "keys": [
+    [
+     0.2,
+     "drop"
+    ],
+    [
+     1.2,
+     "AND DREW IT"
+    ]
+   ],
+   "world": {
+    "stamp_at": 0.5,
+    "foot": [
+     "INDEEDEE · SHINING FATES SV059/SV122",
+     "DESIGNED AND DRAWN BY SAYA TSURUTA"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0
+    ],
+    "shake": [
+     0.08,
+     0.55
+    ],
+    "lines": [
+     [
+      0,
+      0.5
+     ]
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.06,
+     "impact",
+     0.5
+    ],
+    [
+     0.5,
+     "flash",
+     0.55
+    ]
+   ],
+   "dur": 1.67,
+   "hud_t0": 33.05,
+   "vo": "Bahkan, beberapa Pokémon yang dia desain sendiri juga dia gambar langsung di kartunya,",
+   "caption": "She even drew some of the Pokémon she designed herself,",
+   "vo_window": [
+    0,
+    1.55
+   ],
+   "beat": "Shot 19"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_pair",
+   "world_fn": "pairMo",
+   "keys": [
+    [
+     1.2,
+     "Indeedee + Goodra"
+    ]
+   ],
+   "world": {
+    "a": "indeedee.png",
+    "b": "goodra.png",
+    "h": 700,
+    "names": [
+     "INDEEDEE",
+     "GOODRA"
+    ],
+    "foot": [
+     "SV059/SV122 · ANCIENT ORIGINS 60/98",
+     "POKÉMON SHE DESIGNED · CARDS SHE DREW"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0,
+     0.9
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.1,
+     "swoosh",
+     0.35
+    ],
+    [
+     0.9,
+     "tap",
+     0.4
+    ]
+   ],
+   "dur": 2.33,
+   "hud_t0": 34.72,
+   "vo": "kayak Indeedee dan Goodra ini!",
+   "caption": "like Indeedee and this Goodra!",
+   "vo_window": [
+    0.16,
+    1.68
+   ],
+   "beat": "Shot 20"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_gcave",
+   "world_fn": "scene",
+   "keys": [
+    [
+     0.4,
+     "Goodra in cave"
+    ],
+    [
+     1.0,
+     "push"
+    ]
+   ],
+   "world": {
+    "world": "cave",
+    "img": "goodra.png",
+    "flat": "goodra_flat.png",
+    "loupe_at": 99,
+    "tag": "ANCIENT ORIGINS",
+    "yaw": [
+     -0.35,
+     -0.05
+    ],
+    "pitch": -0.18,
+    "roll": 0.04,
+    "foot": [
+     "GOODRA · ANCIENT ORIGINS 60/98",
+     "ILLUS. SAYA TSURUTA"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.1,
+     "whoosh2",
+     0.35
+    ],
+    [
+     0.04,
+     "gdclick",
+     0.4
+    ],
+    [
+     0.12,
+     "ding",
+     0.25
+    ]
+   ],
+   "dur": 1.25,
+   "hud_t0": 37.05,
+   "vo": "",
+   "caption": "",
+   "beat": "Shot 21"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_goodra",
+   "world_fn": "evidE",
+   "keys": [
+    [
+     0.4,
+     "print"
+    ],
+    [
+     1.2,
+     "push to door"
+    ]
+   ],
+   "world": {
+    "env": "cave",
+    "img": "goodra_flat.png",
+    "h": 1000,
+    "yaw": [
+     0.3,
+     -0.1
+    ],
+    "pitch": [
+     0.3,
+     0.12
+    ],
+    "roll": [
+     -0.06,
+     0.03
+    ],
+    "cam": [
+     [
+      0,
+      358,
+      400,
+      1
+     ],
+     [
+      0.3,
+      358,
+      400,
+      1
+     ],
+     [
+      0.9,
+      345,
+      230,
+      2.6
+     ],
+     [
+      1.55,
+      345,
+      218,
+      3.0
+     ]
+    ],
+    "foot": [
+     "GOODRA · ANCIENT ORIGINS 60/98",
+     "ILLUS. SAYA TSURUTA"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0,
+     0.9
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.6,
+     "whoosh2",
+     0.4
+    ]
+   ],
+   "dur": 1.55,
+   "hud_t0": 38.3,
+   "vo": "Menariknya lagi, di kartu Goodra Ancient Origins ini,",
+   "caption": "Even better, on this Goodra from Ancient Origins,",
+   "vo_window": [
+    0,
+    1.55
+   ],
+   "beat": "Shot 22"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_goodra2",
+   "world_fn": "evidE",
+   "keys": [
+    [
+     0.4,
+     "left peeker"
+    ],
+    [
+     1.4,
+     "hold"
+    ]
+   ],
+   "world": {
+    "env": "cave",
+    "img": "goodra_flat.png",
+    "h": 1000,
+    "cam": [
+     [
+      0,
+      125,
+      295,
+      4.4
+     ],
+     [
+      1.65,
+      130,
+      292,
+      4.9
+     ]
+    ],
+    "labels": [
+     [
+      "LOOK WHO'S PEEKING",
+      0.2,
+      1440
+     ]
+    ],
+    "foot": [
+     "GOODRA · ANCIENT ORIGINS 60/98",
+     "ILLUS. SAYA TSURUTA"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0
+    ],
+    "burst": [
+     [
+      0.15,
+      540,
+      860
+     ]
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.35
+    ],
+    [
+     0.15,
+     "pop",
+     0.4
+    ]
+   ],
+   "dur": 1.65,
+   "hud_t0": 39.85,
+   "vo": "dia juga suka nyelipin Pokémon kecil lain yang ngintip di latar belakang.",
+   "caption": "she slips in other little Pokémon peeking from the background.",
+   "vo_window": [
+    0.1,
+    1.65
+   ],
+   "beat": "Shot 23"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_goodra3",
+   "world_fn": "evidE",
+   "keys": [
+    [
+     0.4,
+     "right peeker"
+    ],
+    [
+     1.4,
+     "hold"
+    ]
+   ],
+   "world": {
+    "env": "cave",
+    "img": "goodra_flat.png",
+    "h": 1000,
+    "cam": [
+     [
+      0,
+      505,
+      205,
+      4.2
+     ],
+     [
+      1.74,
+      510,
+      200,
+      4.9
+     ]
+    ],
+    "labels": [
+     [
+      "AND ANOTHER ONE",
+      0.2,
+      1440
+     ]
+    ],
+    "foot": [
+     "GOODRA · ANCIENT ORIGINS 60/98",
+     "ILLUS. SAYA TSURUTA"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0
+    ],
+    "burst": [
+     [
+      0.15,
+      540,
+      860
+     ]
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "swoosh",
+     0.35
+    ],
+    [
+     0.15,
+     "pop",
+     0.4
+    ]
+   ],
+   "dur": 1.74,
+   "hud_t0": 41.5,
+   "vo": "",
+   "caption": "",
+   "beat": "Shot 24"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_quest",
+   "world_fn": "quest2",
+   "keys": [
+    [
+     0.8,
+     "searchlights ?"
+    ]
+   ],
+   "world": {},
+   "fx": {
+    "punch": [
+     0
+    ],
+    "shake": [
+     0.02
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.02,
+     "impact",
+     0.45
+    ],
+    [
+     0.05,
+     "bell",
+     0.25
+    ],
+    [
+     0.04,
+     "gdclick",
+     0.4
+    ],
+    [
+     0.12,
+     "ding",
+     0.25
+    ]
+   ],
+   "dur": 1.33,
+   "hud_t0": 43.24,
+   "vo": "Nah, yang paling bikin penasaran:",
+   "caption": "Now, the most curious one:",
+   "vo_window": [
+    0.16,
+    1.27
+   ],
+   "beat": "Shot 25"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_wswamp",
+   "world_fn": "scene",
+   "keys": [
+    [
+     0.8,
+     "Wooper in swamp"
+    ]
+   ],
+   "world": {
+    "world": "swamp",
+    "img": "wooper.png",
+    "flat": "wooper_flat.png",
+    "loupe_at": 99,
+    "tag": "PALDEA EVOLVED",
+    "yaw": [
+     -0.35,
+     0.1
+    ],
+    "pitch": -0.15,
+    "roll": 0.06,
+    "foot": [
+     "PALDEAN WOOPER · PALDEA EVOLVED 129/193",
+     "ILLUS. SAYA TSURUTA"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0
+    ],
+    "lines": [
+     [
+      0,
+      0.4
+     ]
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.4
+    ],
+    [
+     0.3,
+     "drop",
+     0.3
+    ]
+   ],
+   "dur": 2.53,
+   "hud_t0": 44.57,
+   "vo": "di kartu Paldean Wooper dari Paldea Evolved,",
+   "caption": "on Paldean Wooper from Paldea Evolved,",
+   "vo_window": [
+    0.16,
+    2.4
+   ],
+   "beat": "Shot 26"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_wooper",
+   "world_fn": "evidE",
+   "keys": [
+    [
+     0.6,
+     "edge close-up"
+    ],
+    [
+     1.5,
+     "ball rolls out"
+    ]
+   ],
+   "world": {
+    "env": "swamp",
+    "img": "wooper_flat.png",
+    "h": 1000,
+    "cam": [
+     [
+      0,
+      600,
+      380,
+      2.2
+     ],
+     [
+      1.0,
+      650,
+      420,
+      2.6
+     ],
+     [
+      2.6,
+      640,
+      430,
+      2.9
+     ]
+    ],
+    "labels": [
+     [
+      "THE POKÉ BALL ROLLED OUT OF FRAME",
+      0.5,
+      1440
+     ]
+    ],
+    "roll_out": [
+     0.45,
+     760,
+     820,
+     1250,
+     860,
+     46
+    ],
+    "foot": [
+     "PALDEAN WOOPER · PALDEA EVOLVED 129/193",
+     "ILLUS. SAYA TSURUTA"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.45,
+     "swoosh",
+     0.4
+    ]
+   ],
+   "dur": 2.5,
+   "hud_t0": 47.1,
+   "vo": "Poké Ball-nya malah ikut terpotong keluar frame pas dicetak.",
+   "caption": "the Poké Ball got cut out of the frame in print.",
+   "vo_window": [
+    0.09,
+    2.29
+   ],
+   "beat": "Shot 27"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_soclose",
+   "world_fn": "slamstamp",
+   "keys": [
+    [
+     0.2,
+     "dark slam"
+    ],
+    [
+     1.0,
+     "SO CLOSE"
+    ]
+   ],
+   "world": {
+    "img": "wooper.png",
+    "bg": "noir",
+    "stamp": "SO CLOSE",
+    "stamp_at": 0.2,
+    "foot": [
+     "PALDEAN WOOPER · PALDEA EVOLVED 129/193",
+     "THE ONE THAT GOT AWAY"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0
+    ],
+    "shake": [
+     0.2
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.2,
+     "flash",
+     0.55
+    ],
+    [
+     0.22,
+     "impact",
+     0.45
+    ],
+    [
+     0.6,
+     "hiihuu",
+     0.35
+    ]
+   ],
+   "dur": 1.7,
+   "hud_t0": 49.6,
+   "vo": "Sayang banget, ya?",
+   "caption": "Such a shame, right?",
+   "vo_window": [
+    0.12,
+    1.19
+   ],
+   "beat": "Shot 28"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_binder",
+   "world_fn": "topflip",
+   "keys": [
+    [
+     0.4,
+     "top-down"
+    ],
+    [
+     0.8,
+     "page turns"
+    ]
+   ],
+   "world": {
+    "foot": [
+     "YOUR BINDER",
+     "CHECK IT NOW"
+    ]
+   },
+   "trans": "page",
+   "xfade_in": 0.25,
+   "sfx": [
+    [
+     0.45,
+     "swoosh",
+     0.35
+    ],
+    [
+     0.04,
+     "gdclick",
+     0.4
+    ],
+    [
+     0.12,
+     "ding",
+     0.25
+    ]
+   ],
+   "dur": 1.65,
+   "hud_t0": 51.3,
+   "vo": "Coba cek binder kamu sekarang,",
+   "caption": "Check your binder now.",
+   "vo_window": [
+    0.16,
+    1.56
+   ],
+   "beat": "Shot 29"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_fan",
+   "world_fn": "deal",
+   "keys": [
+    [
+     0.5,
+     "cards slam"
+    ],
+    [
+     1.4,
+     "grid"
+    ]
+   ],
+   "world": {
+    "cards": [
+     "rowlet.png",
+     "goodra.png",
+     "avalugg.png",
+     "gengar.png",
+     "lotad.png",
+     "indeedee.png"
+    ],
+    "order": [
+     1,
+     0,
+     2,
+     4,
+     3,
+     5
+    ],
+    "at0": 0.05,
+    "gap": 0.13,
+    "foot": [
+     "SAYA TSURUTA",
+     "IS ONE OF THESE IN YOUR BINDER?"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0
+    ],
+    "shake": [
+     0.25,
+     0.38,
+     0.51,
+     0.64,
+     0.77,
+     0.9000000000000001
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.25,
+     "drop",
+     0.3
+    ],
+    [
+     0.38,
+     "drop",
+     0.3
+    ],
+    [
+     0.51,
+     "drop",
+     0.3
+    ],
+    [
+     0.64,
+     "drop",
+     0.3
+    ],
+    [
+     0.77,
+     "drop",
+     0.3
+    ],
+    [
+     0.9,
+     "drop",
+     0.3
+    ]
+   ],
+   "dur": 1.65,
+   "hud_t0": 52.95,
+   "vo": "",
+   "caption": "",
+   "beat": "Shot 30"
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_checkit",
+   "world_fn": "binderL",
+   "keys": [
+    [
+     0.6,
+     "glide"
+    ],
+    [
+     1.6,
+     "CHECK IT"
+    ]
+   ],
+   "world": {
+    "pages": [
+     [
+      "mareanie.png",
+      "audino.png",
+      "horsea.png",
+      "koffing.png",
+      "rowlet.png",
+      "volbeat.png",
+      "cloyster.png",
+      "skiddo.png",
+      "smoochum.png"
+     ]
+    ],
+    "fakes": [
+     4
+    ],
+    "flips": [
+     [
+      90,
+      91
+     ],
+     [
+      92,
+      93
+     ]
+    ],
+    "fake_at": 0.7,
+    "back": [
+     "rowlet.png",
+     "goodra.png",
+     "avalugg.png",
+     "slowpoke.png",
+     "gengar.png",
+     "ribombee.png",
+     "horsea.png",
+     "mudbray.png",
+     "skiddo.png"
+    ],
+    "stamp": "CHECK IT",
+    "foot": [
+     "YOUR BINDER",
+     "FIND THE HIDDEN POKÉ BALL"
+    ]
+   },
+   "fx": {
+    "punch": [
+     0,
+     0.7
+    ],
+    "shake": [
+     0.7
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.7,
+     "flash",
+     0.5
+    ],
+    [
+     0.72,
+     "impact",
+     0.4
+    ]
+   ],
+   "dur": 1.87,
+   "hud_t0": 54.6,
+   "vo": "siapa tahu kartu Saya Tsuruta yang kamu punya nyimpan Poké Ball tersembunyi.",
+   "caption": "Your Saya Tsuruta cards might be hiding a Poké Ball too.",
+   "vo_window": [
+    0,
+    1.66
+   ],
+   "beat": "Shot 31"
+  },
+  {
+   "type": "end_card",
+   "img": "23_follow_us_cta.jpg",
+   "punch": 0.4,
+   "dur": 3.82,
+   "vo": "Follow Kard Avenue buat cerita kartu lainnya, dan download aplikasinya sekarang!",
+   "caption": "Follow Kard Avenue for more card stories, and download the app now!",
+   "vo_window": [
+    0.16,
+    3.82
+   ],
+   "beat": "Shot 32"
+  }
+ ],
+ "post_caption": "Pernah sadar ada Poké Ball yang ngumpet di kartu Pokémon kamu? 👀\n\nItu ciri khas Saya Tsuruta: hampir di tiap ilustrasinya ada Poké Ball tersembunyi, kadang di salju, kadang di balik daun. Coba cek binder kamu!\n\nFollow Kard Avenue buat cerita kartu lainnya. Download Kard Avenue di Google Play & App Store\n\n#kardavenue #reels #pokemon #pokemontcg #pokemonindonesia #sayatsuruta #pokemoncards"
+}

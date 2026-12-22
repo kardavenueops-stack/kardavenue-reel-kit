@@ -1,0 +1,2367 @@
+{
+ "assets_dir": "assets",
+ "sfx_dir": "sfx",
+ "logo": "07_kard_logo.png",
+ "caption_mode": "chunks",
+ "chunk_words": 4,
+ "highlight_words": [],
+ "forbidden_words": [
+  "TGA"
+ ],
+ "sfx_gain": 0.6,
+ "sfx_style": "soft",
+ "xfade": 0.2,
+ "stock_confirmed": false,
+ "ig_handle": "@kardavenue",
+ "open_decisions": [],
+ "bokeh": [
+  [
+   250,
+   250,
+   250
+  ],
+  [
+   150,
+   150,
+   150
+  ],
+  [
+   210,
+   210,
+   210
+  ]
+ ],
+ "highlight_sfx_once": true,
+ "camera": {
+  "punch": 0.02,
+  "punch_t": 0.5,
+  "breathe": 0.008,
+  "drift": 3,
+  "base": 1.01,
+  "grade": {
+   "sat": 1.06,
+   "contrast": 1.06
+  }
+ },
+ "badge_sfx": "shutter",
+ "cut_sfx": "swoosh",
+ "caption_style": "plain",
+ "caption_size": 50,
+ "bg_color": [
+  [
+   26,
+   26,
+   26
+  ],
+  [
+   10,
+   10,
+   10
+  ]
+ ],
+ "mono_ui": true,
+ "slam_tint": [
+  20,
+  20,
+  20
+ ],
+ "slam_color": [
+  250,
+  250,
+  250
+ ],
+ "leak_color": [
+  250,
+  250,
+  250
+ ],
+ "voiceover_offset": 0,
+ "max_len": 75,
+ "caption_shadow": "strong",
+ "voiceover": "vo_tight.wav",
+ "title": "Video 31 — Debut vs Now: Kouki Saitou, Akira Komayama, Naoki Saito",
+ "scenes": [
+  {
+   "type": "prerender",
+   "frames": "../w_hook",
+   "world_fn": "museum",
+   "keys": [
+    [
+     0.4,
+     "gallery"
+    ],
+    [
+     1.7,
+     "NOW SHOWING"
+    ]
+   ],
+   "world": {},
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.25
+    ],
+    [
+     0.1,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 2.0,
+   "beat": "Shot 1",
+   "vo": "Kamu mungkin punya kartu terbaru mereka…",
+   "caption": "You might own their newest cards…",
+   "vo_window": [
+    0.12,
+    1.91
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_flip",
+   "world_fn": "attic",
+   "keys": [
+    [
+     0.5,
+     "dusty box"
+    ],
+    [
+     1.1,
+     "blow"
+    ],
+    [
+     2.0,
+     "first cards"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0.2,
+   "sfx": [
+    [
+     0.15,
+     "swoosh",
+     0.35
+    ],
+    [
+     0.65,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 2.3,
+   "beat": "Shot 2",
+   "vo": "tapi pernah lihat kartu PERTAMA mereka?",
+   "caption": "but have you seen their FIRST cards?",
+   "vo_window": [
+    0.11,
+    2.1
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_rip",
+   "world_fn": "rip2",
+   "keys": [
+    [
+     0.6,
+     "hands hold White Flare"
+    ],
+    [
+     1.4,
+     "rip WHITE FLARE"
+    ],
+    [
+     2.4,
+     "rip ASCENDED HEROES"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.05,
+     "swoosh",
+     0.3
+    ],
+    [
+     1.0,
+     "whoosh2",
+     0.4
+    ],
+    [
+     1.05,
+     "flash",
+     0.3
+    ],
+    [
+     1.45,
+     "pop",
+     0.35
+    ],
+    [
+     1.55,
+     "swoosh",
+     0.3
+    ],
+    [
+     1.9,
+     "whoosh2",
+     0.4
+    ],
+    [
+     1.95,
+     "flash",
+     0.3
+    ],
+    [
+     2.25,
+     "pop",
+     0.35
+    ]
+   ],
+   "dur": 2.9,
+   "beat": "Shot 3",
+   "vo": "Kalau kamu pernah buka pack White Flare atau Ascended Heroes…",
+   "caption": "If you've opened White Flare or Ascended Heroes packs…",
+   "vo_window": [
+    0.12,
+    2.9
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_trio",
+   "world_fn": "trio3",
+   "keys": [
+    [
+     0.6,
+     "panels"
+    ],
+    [
+     1.6,
+     "three artists"
+    ]
+   ],
+   "world": {},
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "impact",
+     0.3
+    ],
+    [
+     0.38,
+     "impact",
+     0.3
+    ],
+    [
+     0.66,
+     "impact",
+     0.3
+    ]
+   ],
+   "dur": 2.55,
+   "beat": "Shot 4",
+   "vo": "bisa jadi kamu udah pegang karya tiga orang ini.",
+   "caption": "you may already hold work by these three.",
+   "vo_window": [
+    0.15,
+    2.42
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_vs",
+   "world_fn": "xsec",
+   "keys": [
+    [
+     0.3,
+     "archive close"
+    ],
+    [
+     1.0,
+     "pull back"
+    ],
+    [
+     1.9,
+     "DEBUT VS NOW"
+    ]
+   ],
+   "world": {},
+   "trans": "burst",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.3
+    ],
+    [
+     0.4,
+     "impact",
+     0.4
+    ],
+    [
+     0.9,
+     "flash",
+     0.5
+    ],
+    [
+     0.92,
+     "bonecrack",
+     0.25
+    ]
+   ],
+   "dur": 2.2,
+   "beat": "Shot 5",
+   "vo": "Ini debut versus sekarang mereka!",
+   "caption": "This is their debut vs now!",
+   "vo_window": [
+    0.07,
+    1.9
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_chapK",
+   "world_fn": "chap4",
+   "keys": [
+    [
+     0.6,
+     "chapter 01"
+    ]
+   ],
+   "world": {
+    "num": "01",
+    "n1": "KOUKI",
+    "n2": "SAITOU",
+    "sub": "POKÉMON TCG · SINCE 2003",
+    "env": "pasture",
+    "img": "mil03.png",
+    "photo": "kouki_cut.png",
+    "ph": [
+     470,
+     330,
+     1100
+    ],
+    "rimc": [
+     1.0,
+     0.9,
+     0.65
+    ],
+    "foot": [
+     "KOUKI SAITOU",
+     "POKÉMON TCG ILLUSTRATOR · SINCE 2003"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "impact",
+     0.4
+    ],
+    [
+     0.3,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 1.5,
+   "beat": "Shot 6",
+   "vo": "Pertama, Kouki Saitou.",
+   "caption": "First, Kouki Saitou.",
+   "vo_window": [
+    0.12,
+    1.41
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_yearK",
+   "world_fn": "cal",
+   "keys": [
+    [
+     0.8,
+     "year rolls"
+    ],
+    [
+     1.9,
+     "AQUAPOLIS 2003"
+    ]
+   ],
+   "world": {
+    "env": "aqua",
+    "y0": 1996,
+    "y1": 2003,
+    "roll": [
+     0.05,
+     1.5
+    ],
+    "cards": [],
+    "tagtxt": "AQUAPOLIS · 2003",
+    "foot": [
+     "KOUKI SAITOU",
+     "POKÉMON TCG ILLUSTRATOR · SINCE 2003"
+    ],
+    "ch": "01 · KOUKI SAITOU"
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "switch",
+     0.25
+    ],
+    [
+     0.30000000000000004,
+     "switch",
+     0.25
+    ],
+    [
+     0.5,
+     "switch",
+     0.25
+    ],
+    [
+     0.7000000000000001,
+     "switch",
+     0.25
+    ],
+    [
+     0.9,
+     "switch",
+     0.25
+    ],
+    [
+     1.1,
+     "switch",
+     0.25
+    ],
+    [
+     1.3000000000000003,
+     "switch",
+     0.25
+    ],
+    [
+     1.5,
+     "ding",
+     0.4
+    ]
+   ],
+   "dur": 2.6,
+   "beat": "Shot 7",
+   "vo": "Debut tahun dua ribu tiga di set Aquapolis,",
+   "caption": "He debuted in 2003 in Aquapolis,",
+   "vo_window": [
+    0.11,
+    2.6
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_debutK",
+   "world_fn": "dusty",
+   "keys": [
+    [
+     0.5,
+     "Octillery wiped"
+    ],
+    [
+     1.1,
+     "Rapidash wiped"
+    ],
+    [
+     2.2,
+     "Miltank DEBUT"
+    ]
+   ],
+   "world": {
+    "env": "desk",
+    "method": "wipe",
+    "cards": [
+     [
+      "oct.png",
+      290,
+      760,
+      540,
+      0,
+      0,
+      -7
+     ],
+     [
+      "rap.png",
+      790,
+      740,
+      540,
+      0,
+      0,
+      6
+     ],
+     [
+      "mil03.png",
+      540,
+      1180,
+      600,
+      0,
+      0,
+      -2
+     ]
+    ],
+    "clears": [
+     [
+      0.15,
+      0.6
+     ],
+     [
+      0.65,
+      1.1
+     ],
+     [
+      1.35,
+      1.95
+     ]
+    ],
+    "light": [
+     820,
+     260,
+     [
+      1.0,
+      0.9,
+      0.7
+     ]
+    ],
+    "stamp": [
+     "DEBUT · 2003",
+     760,
+     1430,
+     2.0
+    ],
+    "foot": [
+     "OCTILLERY · RAPIDASH · MILTANK",
+     "AQUAPOLIS · 2003 · ILLUS. KOUKI SAITOU"
+    ],
+    "ch": "01 · KOUKI SAITOU"
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.15,
+     "swoosh",
+     0.3
+    ],
+    [
+     0.65,
+     "swoosh",
+     0.3
+    ],
+    [
+     1.35,
+     "swoosh",
+     0.35
+    ],
+    [
+     2.0,
+     "flash",
+     0.45
+    ]
+   ],
+   "dur": 2.35,
+   "beat": "Shot 8",
+   "vo": "dengan Octillery, Rapidash… dan Miltank.",
+   "caption": "with Octillery, Rapidash… and Miltank.",
+   "vo_window": [
+    0.05,
+    2.18
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_char",
+   "world_fn": "hero2",
+   "keys": [
+    [
+     0.6,
+     "embers"
+    ],
+    [
+     1.4,
+     "Charizard"
+    ]
+   ],
+   "world": {
+    "env": "ember",
+    "img": "char.png",
+    "h": [
+     960,
+     1040
+    ],
+    "y": [
+     1800,
+     900
+    ],
+    "enter": [
+     0.4,
+     0.95
+    ],
+    "sweep": [
+     1.0,
+     2.2
+    ],
+    "rimc": [
+     1.0,
+     0.55,
+     0.2
+    ],
+    "chips": [],
+    "tags": [
+     [
+      "SECRET RARE · SKYRIDGE 146",
+      540,
+      1460,
+      1.2
+     ]
+    ],
+    "foot": [
+     "CHARIZARD · SKYRIDGE 146",
+     "SECRET RARE · ILLUS. KOUKI SAITOU"
+    ],
+    "ch": "01 · KOUKI SAITOU"
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "whoosh2",
+     0.3
+    ],
+    [
+     0.95,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 2.6,
+   "beat": "Shot 9",
+   "vo": "Dia juga yang gambar Charizard secret rare di Skyridge,",
+   "caption": "He also drew the Skyridge Charizard secret rare,",
+   "vo_window": [
+    0.15,
+    2.6
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_mario",
+   "world_fn": "mario2",
+   "keys": [
+    [
+     0.5,
+     "vault"
+    ],
+    [
+     2.0,
+     "STILL HUNTED"
+    ]
+   ],
+   "world": {
+    "env": "vault",
+    "img": "mario.png",
+    "h": [
+     880,
+     940
+    ],
+    "y": [
+     1750,
+     860
+    ],
+    "yaw": [
+     0.3,
+     -0.06
+    ],
+    "enter": [
+     0,
+     0.5
+    ],
+    "sweep": [
+     0.4,
+     1.8
+    ],
+    "rimc": [
+     1.0,
+     0.9,
+     0.7
+    ],
+    "tags": [
+     [
+      "MARIO PIKACHU · XY-P PROMO 293",
+      540,
+      1395,
+      0.4
+     ]
+    ],
+    "stamps": [
+     [
+      "STILL HUNTED",
+      780,
+      1250,
+      1.6,
+      -9
+     ]
+    ],
+    "foot": [
+     "MARIO PIKACHU · XY-P 293",
+     "JAPANESE PROMO · 2016 · ILLUS. KOUKI SAITOU"
+    ],
+    "ch": "01 · KOUKI SAITOU"
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.3
+    ],
+    [
+     0.4,
+     "uiclick",
+     0.35
+    ],
+    [
+     1.6,
+     "flash",
+     0.5
+    ]
+   ],
+   "dur": 3.15,
+   "beat": "Shot 10",
+   "vo": "dan Mario Pikachu yang masih diburu kolektor sampai sekarang.",
+   "caption": "and Mario Pikachu, still hunted by collectors today.",
+   "vo_window": [
+    0.05,
+    2.97
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_tmK",
+   "world_fn": "tm2",
+   "keys": [
+    [
+     0.8,
+     "time machine"
+    ],
+    [
+     1.85,
+     "+22 YEARS"
+    ]
+   ],
+   "world": {
+    "foot": [
+     "KOUKI SAITOU",
+     "POKÉMON TCG ILLUSTRATOR · SINCE 2003"
+    ]
+   },
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.35
+    ],
+    [
+     0.2,
+     "switch",
+     0.2
+    ],
+    [
+     0.35,
+     "switch",
+     0.2
+    ],
+    [
+     0.5,
+     "switch",
+     0.2
+    ],
+    [
+     0.6499999999999999,
+     "switch",
+     0.2
+    ],
+    [
+     0.8,
+     "switch",
+     0.2
+    ],
+    [
+     0.95,
+     "switch",
+     0.2
+    ],
+    [
+     1.0999999999999999,
+     "switch",
+     0.2
+    ],
+    [
+     1.25,
+     "switch",
+     0.2
+    ],
+    [
+     1.4,
+     "switch",
+     0.2
+    ],
+    [
+     1.5499999999999998,
+     "switch",
+     0.2
+    ],
+    [
+     1.75,
+     "ding",
+     0.4
+    ]
+   ],
+   "dur": 2.0,
+   "beat": "Shot 11",
+   "vo": "Dua puluh dua tahun kemudian?",
+   "caption": "Twenty-two years later?",
+   "vo_window": [
+    0.14,
+    1.8
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_pairK",
+   "world_fn": "pair3",
+   "keys": [
+    [
+     0.3,
+     "2003 Miltank"
+    ],
+    [
+     1.2,
+     "2025 Miltank"
+    ]
+   ],
+   "world": {
+    "b_at": 0.45,
+    "foot": [
+     "MILTANK · 2003 → 2025",
+     "AQUAPOLIS → MEGA EVOLUTION 106 · ILLUS. KOUKI SAITOU"
+    ],
+    "ch": "01 · KOUKI SAITOU"
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.45,
+     "swoosh",
+     0.35
+    ],
+    [
+     0.95,
+     "flash",
+     0.5
+    ]
+   ],
+   "dur": 2.1,
+   "beat": "Shot 12",
+   "vo": "Dia gambar Miltank lagi, di set Mega Evolution!",
+   "caption": "He drew Miltank again, in Mega Evolution!",
+   "vo_window": [
+    0,
+    1.91
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_build",
+   "world_fn": "storm2",
+   "keys": [
+    [
+     0.6,
+     "storm builds"
+    ],
+    [
+     1.4,
+     "tornado forms"
+    ]
+   ],
+   "world": {
+    "foot": [
+     "KOUKI SAITOU",
+     "POKÉMON TCG ILLUSTRATOR · SINCE 2003"
+    ],
+    "ch": "01 · KOUKI SAITOU"
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.25,
+     "impact",
+     0.35
+    ],
+    [
+     1.2,
+     "bonecrack",
+     0.2
+    ]
+   ],
+   "dur": 1.85,
+   "beat": "Shot 13",
+   "vo": "Dan karya terbesarnya belakangan ini:",
+   "caption": "And his biggest card lately:",
+   "vo_window": [
+    0.13,
+    1.82
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_torn",
+   "world_fn": "hero2",
+   "keys": [
+    [
+     0.4,
+     "Tornadus rises"
+    ],
+    [
+     1.5,
+     "ART RARE"
+    ]
+   ],
+   "world": {
+    "env": "storm",
+    "img": "torn.png",
+    "h": [
+     1000,
+     1080
+    ],
+    "y": [
+     1800,
+     890
+    ],
+    "enter": [
+     0,
+     0.45
+    ],
+    "sweep": [
+     0.5,
+     1.9
+    ],
+    "rimc": [
+     0.85,
+     1.0,
+     0.85
+    ],
+    "bolts": [
+     [
+      51,
+      0.05
+     ],
+     [
+      63,
+      1.2
+     ]
+    ],
+    "tags": [
+     [
+      "TORNADUS · ART RARE",
+      540,
+      1370,
+      0.35
+     ],
+     [
+      "WHITE FLARE ERA · 2025",
+      540,
+      1440,
+      0.9
+     ]
+    ],
+    "foot": [
+     "TORNADUS · SV BLACK STAR PROMO 210",
+     "ART RARE · JP WHITE FLARE 158/086 · ILLUS. KOUKI SAITOU"
+    ],
+    "ch": "01 · KOUKI SAITOU"
+   },
+   "trans": "burst",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.05,
+     "impact",
+     0.5
+    ],
+    [
+     0.05,
+     "flash",
+     0.4
+    ],
+    [
+     0.35,
+     "uiclick",
+     0.35
+    ],
+    [
+     1.2,
+     "bonecrack",
+     0.2
+    ]
+   ],
+   "dur": 2.47,
+   "beat": "Shot 14",
+   "vo": "Tornadus Art Rare dari era White Flare.",
+   "caption": "the Tornadus Art Rare from the White Flare era.",
+   "vo_window": [
+    0.05,
+    2.21
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_chapA",
+   "world_fn": "chap4",
+   "keys": [
+    [
+     0.6,
+     "chapter 02"
+    ]
+   ],
+   "world": {
+    "num": "02",
+    "n1": "AKIRA",
+    "n2": "KOMAYAMA",
+    "sub": "POKÉMON TCG · SINCE 2010",
+    "env": "retro",
+    "img": "magby.png",
+    "photo": null,
+    "icon": "koma_icon.png",
+    "foot": [
+     "AKIRA KOMAYAMA",
+     "POKÉMON TCG ILLUSTRATOR · SINCE 2010"
+    ]
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.02,
+     "glitch",
+     0.35
+    ],
+    [
+     0.3,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 1.6,
+   "beat": "Shot 15",
+   "vo": "Kedua, Akira Komayama.",
+   "caption": "Second, Akira Komayama.",
+   "vo_window": [
+    0.14,
+    1.55
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_yearA",
+   "world_fn": "dusty",
+   "keys": [
+    [
+     1.2,
+     "year rolls"
+    ],
+    [
+     2.55,
+     "PANSAGE 2010"
+    ]
+   ],
+   "world": {
+    "env": "cork",
+    "method": "fall",
+    "pins": true,
+    "year": [
+     2003,
+     2010,
+     0.2,
+     1.6
+    ],
+    "cards": [
+     [
+      "pansage.png",
+      540,
+      1100,
+      680,
+      0,
+      0,
+      -3
+     ]
+    ],
+    "clears": [
+     [
+      1.7,
+      2.4
+     ]
+    ],
+    "enter": 0.4,
+    "light": [
+     300,
+     300,
+     [
+      1.0,
+      0.92,
+      0.75
+     ]
+    ],
+    "chip": [
+     "PANSAGE · BW PROMO · 2010",
+     690,
+     1.6
+    ],
+    "foot": [
+     "AKIRA KOMAYAMA",
+     "POKÉMON TCG ILLUSTRATOR · SINCE 2010"
+    ],
+    "ch": "02 · AKIRA KOMAYAMA"
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.2,
+     "switch",
+     0.22
+    ],
+    [
+     0.4,
+     "switch",
+     0.22
+    ],
+    [
+     0.6000000000000001,
+     "switch",
+     0.22
+    ],
+    [
+     0.8,
+     "switch",
+     0.22
+    ],
+    [
+     1.0,
+     "switch",
+     0.22
+    ],
+    [
+     1.2,
+     "switch",
+     0.22
+    ],
+    [
+     1.4000000000000001,
+     "switch",
+     0.22
+    ],
+    [
+     1.6,
+     "ding",
+     0.4
+    ],
+    [
+     1.75,
+     "swoosh",
+     0.3
+    ]
+   ],
+   "dur": 2.7,
+   "beat": "Shot 16",
+   "vo": "Kartu pertamanya Pansage promo Jepang tahun dua ribu sepuluh,",
+   "caption": "Her first card was a Japanese Pansage promo in 2010,",
+   "vo_window": [
+    0,
+    2.7
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_clA",
+   "world_fn": "dusty",
+   "keys": [
+    [
+     0.9,
+     "Magby clean"
+    ],
+    [
+     2.2,
+     "Eevee clean"
+    ]
+   ],
+   "world": {
+    "env": "cork",
+    "method": "fall",
+    "pins": true,
+    "cards": [
+     [
+      "magby.png",
+      300,
+      1000,
+      640,
+      0,
+      0,
+      -5
+     ],
+     [
+      "eevee.png",
+      790,
+      1020,
+      640,
+      0,
+      0,
+      4
+     ]
+    ],
+    "clears": [
+     [
+      0.35,
+      1.0
+     ],
+     [
+      1.05,
+      1.7
+     ]
+    ],
+    "light": [
+     300,
+     300,
+     [
+      1.0,
+      0.92,
+      0.75
+     ]
+    ],
+    "chip": [
+     "CALL OF LEGENDS · 2011",
+     520,
+     0.1
+    ],
+    "foot": [
+     "MAGBY · EEVEE · CALL OF LEGENDS",
+     "FIRST ENGLISH CARDS · ILLUS. AKIRA KOMAYAMA"
+    ],
+    "ch": "02 · AKIRA KOMAYAMA"
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.35,
+     "swoosh",
+     0.3
+    ],
+    [
+     1.05,
+     "swoosh",
+     0.3
+    ]
+   ],
+   "dur": 2.8,
+   "beat": "Shot 17",
+   "vo": "lalu Magby dan Eevee di Call of Legends.",
+   "caption": "then Magby and Eevee in Call of Legends.",
+   "vo_window": [
+    0.45,
+    2.61
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_nowA",
+   "world_fn": "now",
+   "keys": [
+    [
+     0.3,
+     "NOW?"
+    ]
+   ],
+   "world": {
+    "foot": [
+     "AKIRA KOMAYAMA",
+     "POKÉMON TCG ILLUSTRATOR · SINCE 2010"
+    ],
+    "ch": "02 · AKIRA KOMAYAMA"
+   },
+   "trans": "glitch",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.02,
+     "glitch",
+     0.4
+    ],
+    [
+     0.05,
+     "impact",
+     0.4
+    ]
+   ],
+   "dur": 0.85,
+   "beat": "Shot 18",
+   "vo": "Sekarang?",
+   "caption": "Now?",
+   "vo_window": [
+    0.13,
+    0.7
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_belli",
+   "world_fn": "hero2",
+   "keys": [
+    [
+     0.3,
+     "Bellibolt slam"
+    ],
+    [
+     1.8,
+     "SAR"
+    ]
+   ],
+   "world": {
+    "env": "neon",
+    "img": "belli.png",
+    "h": [
+     1000,
+     1060
+    ],
+    "y": [
+     -700,
+     900
+    ],
+    "pitch": [
+     -0.3,
+     0.04
+    ],
+    "enter": [
+     0,
+     0.3
+    ],
+    "sweep": [
+     0.4,
+     1.8
+    ],
+    "glow": [
+     0.5,
+     0.45,
+     0.15
+    ],
+    "arcs_": 0.8,
+    "live": {
+     "at": 0.1,
+     "viewers": 8400,
+     "chats": [
+      [
+       "SAR!!",
+       0.6
+      ],
+      [
+       "IONO W",
+       1.0
+      ],
+      [
+       "PULL RATE??",
+       1.5
+      ]
+     ]
+    },
+    "tags": [
+     [
+      "SPECIAL ART RARE",
+      540,
+      1440,
+      1.6
+     ]
+    ],
+    "foot": [
+     "IONO'S BELLIBOLT EX · ASCENDED HEROES 279",
+     "SPECIAL ART RARE · ILLUS. AKIRA KOMAYAMA"
+    ],
+    "ch": "02 · AKIRA KOMAYAMA"
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.28,
+     "impact",
+     0.5
+    ],
+    [
+     0.6,
+     "notify",
+     0.3
+    ],
+    [
+     1.0,
+     "notify",
+     0.3
+    ],
+    [
+     1.5,
+     "notify",
+     0.3
+    ],
+    [
+     1.6,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 2.2,
+   "beat": "Shot 19",
+   "vo": "Dia yang gambar Iono's Bellibolt ex Special Art Rare di Ascended Heroes!",
+   "caption": "She drew the Iono's Bellibolt ex Special Art Rare in Ascended Heroes!",
+   "vo_window": [
+    0,
+    2.2
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_belli2",
+   "world_fn": "hero2",
+   "keys": [
+    [
+     0.4,
+     "macro push"
+    ],
+    [
+     1.3,
+     "ASCENDED HEROES"
+    ]
+   ],
+   "world": {
+    "env": "neon",
+    "img": "belli.png",
+    "h": [
+     1900,
+     2100
+    ],
+    "y": [
+     1300,
+     1250
+    ],
+    "x": [
+     560,
+     520
+    ],
+    "yaw": [
+     -0.12,
+     0.06
+    ],
+    "pitch": [
+     0.05,
+     0.02
+    ],
+    "roll": [
+     0,
+     0
+    ],
+    "enter": [
+     0,
+     0.01
+    ],
+    "sweep": [
+     0.1,
+     1.6
+    ],
+    "arcs_": 0.6,
+    "tags": [
+     [
+      "ASCENDED HEROES · 2026",
+      540,
+      1440,
+      0.3
+     ]
+    ],
+    "foot": [
+     "IONO'S BELLIBOLT EX · ASCENDED HEROES 279",
+     "SPECIAL ART RARE · ILLUS. AKIRA KOMAYAMA"
+    ],
+    "ch": "02 · AKIRA KOMAYAMA"
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "whoosh2",
+     0.3
+    ],
+    [
+     0.3,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 1.9,
+   "beat": "Shot 20",
+   "vo": "",
+   "caption": ""
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_gold",
+   "world_fn": "hero2",
+   "keys": [
+    [
+     0.4,
+     "coin rain"
+    ],
+    [
+     1.2,
+     "Gholdengo"
+    ]
+   ],
+   "world": {
+    "env": "coins",
+    "front": "chest",
+    "img": "gold.png",
+    "h": [
+     780,
+     800
+    ],
+    "y": [
+     1700,
+     800
+    ],
+    "yaw": [
+     -0.35,
+     0.06
+    ],
+    "enter": [
+     0,
+     0.4
+    ],
+    "sweep": [
+     0.4,
+     1.6
+    ],
+    "rimc": [
+     1.0,
+     0.8,
+     0.3
+    ],
+    "tags": [
+     [
+      "GHOLDENGO EX · SAR",
+      540,
+      1440,
+      0.3
+     ]
+    ],
+    "foot": [
+     "GHOLDENGO EX · PARADOX RIFT 252",
+     "SPECIAL ART RARE · ILLUS. AKIRA KOMAYAMA"
+    ],
+    "ch": "02 · AKIRA KOMAYAMA"
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "coin",
+     0.4
+    ],
+    [
+     0.35,
+     "coin",
+     0.3
+    ],
+    [
+     0.3,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 1.8,
+   "beat": "Shot 21",
+   "vo": "Belum lagi Gholdengo ex SAR,",
+   "caption": "Plus the Gholdengo ex SAR,",
+   "vo_window": [
+    0.1,
+    1.75
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_galv",
+   "world_fn": "hero2",
+   "keys": [
+    [
+     0.4,
+     "web"
+    ],
+    [
+     1.0,
+     "Galvantula"
+    ]
+   ],
+   "world": {
+    "env": "art_galv",
+    "img": "galv.png",
+    "h": [
+     980,
+     1040
+    ],
+    "y": [
+     -700,
+     900
+    ],
+    "pitch": [
+     -0.3,
+     0.03
+    ],
+    "enter": [
+     0,
+     0.35
+    ],
+    "sweep": [
+     0.3,
+     1.4
+    ],
+    "arcs_": 0.5,
+    "tags": [
+     [
+      "GALVANTULA · ART RARE",
+      540,
+      1440,
+      0.3
+     ]
+    ],
+    "foot": [
+     "GALVANTULA · WHITE FLARE 117",
+     "ART RARE · ILLUS. AKIRA KOMAYAMA"
+    ],
+    "ch": "02 · AKIRA KOMAYAMA"
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.3,
+     "impact",
+     0.35
+    ],
+    [
+     0.32,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 1.5,
+   "beat": "Shot 22",
+   "vo": "Galvantula Art Rare,",
+   "caption": "the Galvantula Art Rare,",
+   "vo_window": [
+    0,
+    1.35
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_helio",
+   "world_fn": "hero2",
+   "keys": [
+    [
+     0.5,
+     "sunrise"
+    ],
+    [
+     1.6,
+     "Helioptile"
+    ]
+   ],
+   "world": {
+    "env": "desert",
+    "img": "helio.png",
+    "h": [
+     960,
+     1040
+    ],
+    "x": [
+     1300,
+     540
+    ],
+    "y": [
+     900,
+     900
+    ],
+    "yaw": [
+     -0.6,
+     0.05
+    ],
+    "enter": [
+     0,
+     0.5
+    ],
+    "sweep": [
+     0.5,
+     2.0
+    ],
+    "rimc": [
+     1.0,
+     0.9,
+     0.6
+    ],
+    "tags": [
+     [
+      "HELIOPTILE · ART RARE",
+      540,
+      1370,
+      0.4
+     ],
+     [
+      "MEGA EVOLUTION · 2025",
+      540,
+      1440,
+      1.0
+     ]
+    ],
+    "foot": [
+     "HELIOPTILE · MEGA EVOLUTION 143",
+     "ART RARE · ILLUS. AKIRA KOMAYAMA"
+    ],
+    "ch": "02 · AKIRA KOMAYAMA"
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.3
+    ],
+    [
+     0.4,
+     "uiclick",
+     0.3
+    ]
+   ],
+   "dur": 2.5,
+   "beat": "Shot 23",
+   "vo": "dan Helioptile Art Rare di Mega Evolution.",
+   "caption": "and the Helioptile Art Rare in Mega Evolution.",
+   "vo_window": [
+    0,
+    2.23
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_chapN",
+   "world_fn": "chap4",
+   "keys": [
+    [
+     0.6,
+     "chapter 03"
+    ]
+   ],
+   "world": {
+    "num": "03",
+    "n1": "NAOKI",
+    "n2": "SAITO",
+    "sub": "POKÉMON TCG · SINCE 2010",
+    "env": "ember",
+    "img": "arc.png",
+    "photo": "naoki_cut.png",
+    "ph": [
+     520,
+     380,
+     840
+    ],
+    "rimc": [
+     1.0,
+     0.6,
+     0.3
+    ],
+    "foot": [
+     "NAOKI SAITO",
+     "POKÉMON TCG ILLUSTRATOR · SINCE 2010"
+    ]
+   },
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "impact",
+     0.4
+    ],
+    [
+     0.3,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 1.5,
+   "beat": "Shot 24",
+   "vo": "Terakhir, Naoki Saito.",
+   "caption": "Last, Naoki Saito.",
+   "vo_window": [
+    0.13,
+    1.39
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_arc",
+   "world_fn": "dusty",
+   "keys": [
+    [
+     1.0,
+     "brushing"
+    ],
+    [
+     2.6,
+     "#1"
+    ]
+   ],
+   "world": {
+    "env": "shop",
+    "method": "brush",
+    "cards": [
+     [
+      "arc.png",
+      540,
+      1160,
+      900,
+      0,
+      0.62,
+      -3
+     ]
+    ],
+    "clears": [
+     [
+      0.5,
+      2.2
+     ]
+    ],
+    "enter": 0.4,
+    "light": [
+     540,
+     1080,
+     [
+      1.0,
+      0.85,
+      0.6
+     ]
+    ],
+    "hold": true,
+    "stamp": [
+     "CARD #1",
+     790,
+     1400,
+     2.5
+    ],
+    "foot": [
+     "ARCANINE · HEARTGOLD & SOULSILVER 1",
+     "HIS DEBUT · ILLUS. NAOKI SAITO"
+    ],
+    "ch": "03 · NAOKI SAITO"
+   },
+   "trans": "zoom",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.5,
+     "swoosh",
+     0.3
+    ],
+    [
+     1.1,
+     "swoosh",
+     0.3
+    ],
+    [
+     1.7,
+     "swoosh",
+     0.3
+    ],
+    [
+     2.5,
+     "flash",
+     0.45
+    ]
+   ],
+   "dur": 4.05,
+   "beat": "Shot 25",
+   "vo": "Debutnya Arcanine… kartu nomor satu di set HeartGold SoulSilver, dua ribu sepuluh.",
+   "caption": "His debut: Arcanine… card number one in HeartGold SoulSilver, 2010.",
+   "vo_window": [
+    0.09,
+    3.89
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_stage",
+   "world_fn": "crowd",
+   "keys": [
+    [
+     0.7,
+     "spotlights"
+    ],
+    [
+     2.0,
+     "MOST WANTED"
+    ]
+   ],
+   "world": {
+    "foot": [
+     "NAOKI SAITO",
+     "POKÉMON TCG ILLUSTRATOR · SINCE 2010"
+    ],
+    "ch": "03 · NAOKI SAITO"
+   },
+   "trans": "glitch",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.1,
+     "switch",
+     0.3
+    ],
+    [
+     0.3,
+     "impact",
+     0.35
+    ],
+    [
+     0.6,
+     "drop",
+     0.25
+    ],
+    [
+     0.75,
+     "drop",
+     0.25
+    ],
+    [
+     0.9,
+     "drop",
+     0.25
+    ]
+   ],
+   "dur": 3.3,
+   "beat": "Shot 26",
+   "vo": "Sekarang dia langganan kartu trainer paling dicari:",
+   "caption": "Now he's the go-to artist for the most wanted trainer cards:",
+   "vo_window": [
+    0.16,
+    3.3
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_hilda",
+   "world_fn": "hero2",
+   "keys": [
+    [
+     0.55,
+     "Hilda"
+    ]
+   ],
+   "world": {
+    "env": "art_hilda",
+    "img": "hilda.png",
+    "h": [
+     1020,
+     1060
+    ],
+    "y": [
+     -700,
+     900
+    ],
+    "pitch": [
+     -0.3,
+     0.03
+    ],
+    "enter": [
+     0,
+     0.22
+    ],
+    "sweep": [
+     0.1,
+     0.8
+    ],
+    "rimc": [
+     1.0,
+     0.95,
+     0.85
+    ],
+    "tags": [
+     [
+      "HILDA · SAR",
+      540,
+      1440,
+      0.15
+     ]
+    ],
+    "foot": [
+     "HILDA · WHITE FLARE 171",
+     "SPECIAL ART RARE · ILLUS. NAOKI SAITO"
+    ],
+    "ch": "03 · NAOKI SAITO"
+   },
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.2,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 0.65,
+   "beat": "Shot 27",
+   "vo": "Hilda,",
+   "caption": "Hilda,",
+   "vo_window": [
+    0.05,
+    0.65
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_gwynn",
+   "world_fn": "hero2",
+   "keys": [
+    [
+     0.55,
+     "Gwynn"
+    ]
+   ],
+   "world": {
+    "env": "art_gwynn",
+    "img": "gwynn.png",
+    "h": [
+     1020,
+     1060
+    ],
+    "y": [
+     2600,
+     900
+    ],
+    "pitch": [
+     0.3,
+     0.03
+    ],
+    "enter": [
+     0,
+     0.22
+    ],
+    "sweep": [
+     0.1,
+     0.8
+    ],
+    "rimc": [
+     1.0,
+     0.95,
+     0.85
+    ],
+    "tags": [
+     [
+      "GWYNN · SAR",
+      540,
+      1440,
+      0.15
+     ]
+    ],
+    "foot": [
+     "GWYNN · PITCH BLACK 119",
+     "SPECIAL ART RARE · ILLUS. NAOKI SAITO"
+    ],
+    "ch": "03 · NAOKI SAITO"
+   },
+   "trans": "whip",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.2,
+     "impact",
+     0.45
+    ]
+   ],
+   "dur": 0.65,
+   "beat": "Shot 28",
+   "vo": "Gwynn,",
+   "caption": "Gwynn,",
+   "vo_window": [
+    0.05,
+    0.65
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_clef",
+   "world_fn": "hero2",
+   "keys": [
+    [
+     0.4,
+     "Clefairy"
+    ],
+    [
+     1.4,
+     "confetti"
+    ]
+   ],
+   "world": {
+    "env": "art_clef",
+    "img": "clef.png",
+    "h": [
+     1000,
+     1080
+    ],
+    "y": [
+     1800,
+     890
+    ],
+    "enter": [
+     0,
+     0.4
+    ],
+    "sweep": [
+     0.4,
+     1.8
+    ],
+    "glow": [
+     0.5,
+     0.4,
+     0.4
+    ],
+    "rimc": [
+     1.0,
+     0.9,
+     0.9
+    ],
+    "conf": 0.42,
+    "tags": [
+     [
+      "LILLIE'S CLEFAIRY EX",
+      540,
+      1440,
+      0.35
+     ]
+    ],
+    "stamps": [
+     [
+      "SPECIAL ART RARE",
+      590,
+      1330,
+      1.1,
+      -8
+     ]
+    ],
+    "foot": [
+     "LILLIE'S CLEFAIRY EX · ASCENDED HEROES 280",
+     "SPECIAL ART RARE · ILLUS. NAOKI SAITO"
+    ],
+    "ch": "03 · NAOKI SAITO"
+   },
+   "trans": "burst",
+   "xfade_in": 0.3,
+   "sfx": [
+    [
+     0.4,
+     "impact",
+     0.5
+    ],
+    [
+     0.42,
+     "reveal",
+     0.4
+    ],
+    [
+     1.1,
+     "flash",
+     0.5
+    ]
+   ],
+   "dur": 1.95,
+   "beat": "Shot 29",
+   "vo": "sampai Lillie's Clefairy ex Special Art Rare!",
+   "caption": "even the Lillie's Clefairy ex Special Art Rare!",
+   "vo_window": [
+    0.05,
+    1.62
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_binder2",
+   "world_fn": "wall",
+   "keys": [
+    [
+     0.8,
+     "collection wall"
+    ],
+    [
+     2.4,
+     "IN YOUR BINDER?"
+    ]
+   ],
+   "world": {},
+   "trans": "zoom",
+   "xfade_in": 0.18,
+   "sfx": [
+    [
+     0.05,
+     "whoosh2",
+     0.3
+    ],
+    [
+     0.1,
+     "uiclick",
+     0.35
+    ]
+   ],
+   "dur": 3.2,
+   "beat": "Shot 30",
+   "vo": "Nah, kartu dari tiga orang ini, mana yang udah ada di binder kamu?",
+   "caption": "So, which of these three artists' cards are already in your binder?",
+   "vo_window": [
+    0.12,
+    3.1
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_comment",
+   "world_fn": "phone",
+   "keys": [
+    [
+     0.6,
+     "comments"
+    ]
+   ],
+   "world": {},
+   "trans": "glitch",
+   "xfade_in": 0.12,
+   "sfx": [
+    [
+     0.2,
+     "notify",
+     0.35
+    ],
+    [
+     0.45,
+     "notify",
+     0.3
+    ],
+    [
+     0.7,
+     "notify",
+     0.3
+    ]
+   ],
+   "dur": 1.0,
+   "beat": "Shot 31",
+   "vo": "Spill di komen dong!",
+   "caption": "Spill in the comments!",
+   "vo_window": [
+    0.1,
+    0.79
+   ]
+  },
+  {
+   "type": "prerender",
+   "frames": "../w_grid",
+   "world_fn": "grid",
+   "keys": [
+    [
+     0.8,
+     "debut vs now grid"
+    ]
+   ],
+   "world": {},
+   "trans": "whip",
+   "xfade_in": 0.15,
+   "sfx": [
+    [
+     0.05,
+     "pop",
+     0.25
+    ],
+    [
+     0.13,
+     "pop",
+     0.25
+    ],
+    [
+     0.21000000000000002,
+     "pop",
+     0.25
+    ],
+    [
+     0.29,
+     "pop",
+     0.25
+    ],
+    [
+     0.37,
+     "pop",
+     0.25
+    ],
+    [
+     0.45,
+     "pop",
+     0.25
+    ]
+   ],
+   "dur": 1.35,
+   "beat": "Shot 32",
+   "vo": "Kamu suka cerita kaya gini?",
+   "caption": "Like stories like this?",
+   "vo_window": [
+    0.12,
+    1.25
+   ]
+  },
+  {
+   "type": "end_card",
+   "img": "23_follow_us_cta.jpg",
+   "punch": 0.4,
+   "dur": 3.38,
+   "beat": "Shot 33",
+   "vo": "Follow Kard Avenue biar nggak ketinggalan cerita kartu lainnya!",
+   "caption": "Follow Kard Avenue so you never miss a card story!",
+   "vo_window": [
+    0.1,
+    2.69
+   ]
+  }
+ ],
+ "post_caption": "Kartu terbaru mereka mungkin udah ada di binder kamu… tapi udah pernah lihat kartu PERTAMA mereka? 👀\n\nDebut vs Now: Kouki Saitou (Aquapolis 2003 → Tornadus AR), Akira Komayama (Pansage promo 2010 → Iono's Bellibolt ex SAR) dan Naoki Saito (Arcanine HGSS 2010 → Lillie's Clefairy ex SAR).\n\nKartu mereka yang mana yang udah kamu punya? Spill di komen!\n\nFollow Kard Avenue buat cerita kartu lainnya. Download Kard Avenue di Google Play & App Store\n\n#kardavenue #reels #pokemon #pokemontcg #pokemonindonesia #pokemoncards #debutvsnow"
+}
