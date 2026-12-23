@@ -7,9 +7,10 @@ description: Make a Kard Avenue card-story Instagram Reel (Bahasa voiceover, Eng
 
 Produces a 9:16, 60–75s card-story Reel for Kard Avenue in the thefinecard style. A config-driven engine renders it, so a new video means writing one JSON config, not code.
 
-## Kit v3.9.4: read this first
+## Kit v3.9.5: read this first
 
-- Read `references/kard-reel-v3.9.4-notes.md` (script method, VO sync, look and motion, covers, assets, rendering), then playbook §0, which wins if they differ. `references/kard-avenue-reels-history.md` holds standing directions; `references/reference-reels/README.md` holds study notes on the reference reels (the videos are not in the repo); `references/PROMPT-work-claude.md` holds the working-style rules.
+- Read `references/kard-reel-v3.9.5-notes.md` (newest lessons: artist hero shot, sound matching, covers), then `references/kard-reel-v3.9.4-notes.md` (script method, VO sync, look and motion, covers, assets, rendering), then playbook §0, which wins if they differ. `references/kard-avenue-reels-history.md` holds standing directions; `references/reference-reels/README.md` holds study notes on the reference reels (the videos are not in the repo); `references/PROMPT-work-claude.md` holds the working-style rules.
+- **Illustrator reels and micro shots:** `examples/tetsu-kayama/` (own 3D renderer, flat-paint art, soft foley kit, cover editor with magnifier). It runs on its own, without `kard_reel.py`; see its README.
 - Newest world modules, each folder with a README: `examples/aura-seeker/` (`v33_worlds.py`: card auras, pack tear, phone/chat beats, showroom, `S_warp` re-sync), `examples/christmas-gifts/` (`v32_worlds.py`, `v32_chara.py`: story reel with a character rig), `examples/debut-vs-now/` (`v31_worlds.py`, `v31_toon.py`: museum, cartoon clips), `examples/saya-tsuruta/` (`st2_worlds.py`, `tr_worlds.py`, `hud.py`: artist spotlight, flashlight trial hook). Chain: `worlds.py` ← `op16_worlds` ← `cf_worlds` ← `st_worlds` ← `st2_worlds` ← `v31_worlds` (+ `dvn_worlds` ← `glow_worlds`) ← `v31_toon` ← `v32_worlds` ← `v33_worlds`; copy every module in the chain into `work/`. Their scripts are working copies with `/tmp` paths: adjust before reuse.
 - `engine/worlds.py` has the card-edge fix (no white rim on tilted cards); `engine/worlds_ctr.py` centres text on visible glyphs; `tools/strip.py` makes a stills strip; `tools/render_all.sh` renders worlds in parallel.
 
@@ -39,7 +40,7 @@ Approved by the boss on OP-16 Reel 2 "Es Lawan Magma" (4 Dec 2026): every simila
 
 ## 0. Load the house rules and engine (do this first, once per chat)
 
-**Before starting any reel:** read the project memory file `areas/kard-avenue-reels.md`, playbook **§0 Current rules** (the summary of everything in force) and the newest numbered section (now §26); open the older sections only for the details a video needs. **After the user approves a video:** write what was learned (revisions asked for, what worked) back to that memory file and to the playbook (a new numbered section **and** an update to §0 Current rules in the same commit), so the same revision never has to be asked twice.
+**Before starting any reel:** read the project memory file `areas/kard-avenue-reels.md`, playbook **§0 Current rules** (the summary of everything in force) and the newest numbered section (now §28); open the older sections only for the details a video needs. **After the user approves a video:** write what was learned (revisions asked for, what worked) back to that memory file and to the playbook (a new numbered section **and** an update to §0 Current rules in the same commit), so the same revision never has to be asked twice.
 
 The files come from one of these places. Use the first that exists:
 
@@ -57,7 +58,7 @@ The files come from one of these places. Use the first that exists:
 | `engine/kard_reel.py` (v3.9.3) + `engine/worlds.py` + `engine/living.py` + `engine/fonts/` | copy into `work/` together (`living.py` imports `worlds.py`) |
 | `engine/editor_template.html` | `work/editor_template.html` |
 | `examples/videoNN/` (newest: video26–31; also video25, op16_reel2, …) | world libraries + build scripts per video; copy the chain you need into `work/` (index §1) |
-| `assets/sfx/*.wav` | the user's sound pack (incl. `whoosh2`, `bonecrack`, `flash` on every stamp, `ding`, `glitch` on cuts into clips, `gdclick`, `pop`, `rizz`, `uiclick`, `switch`); copy into `work/sfx/`; no synthesized sounds, never run an old make_sfx.py |
+| `assets/sfx/*.wav` | the user's sound pack (incl. `whoosh2`, `bonecrack`, `flash` on every stamp, `ding`, `glitch` on cuts into clips, `gdclick`, `pop`, `rizz`, `uiclick`, `switch`); copy into `work/sfx/`; if nothing fits, `examples/tetsu-kayama/foley.py`; never run an old make_sfx.py |
 | `tools/` | VO, tracing, cut-out, upscale and render tools (index §7) |
 | `references/reference-thefinecard-style.md` | script structure reference |
 
@@ -164,7 +165,7 @@ The MP4, the cover, the editor page (link or zip), the script doc and the post c
 - Palette and vibe come from each video's content (playbook §0 Look); logo, Telegraf, white captions and end card stay fixed; one scene per product. Never leave a scene empty, and use the `card_wall` / moving `crowd` look at most once per video.
 - Never draw Pokémon characters or store badges. Use the real card art and the official FOLLOW US! poster.
 - Always end on the FOLLOW US! poster (`end_card`, `23_follow_us_cta.jpg`). All text in Telegraf.
-- No music baked in. Sound effects come only from the user's pack in `assets/sfx/` (sound map in playbook §1.4); no synthesized sounds.
+- No music baked in. Sound effects come from the user's pack in `assets/sfx/` first (sound map in playbook §1.4); if nothing fits the action, use the soft foley kit in `examples/tetsu-kayama/foley.py` and send examples first.
 - Keep the chat token-efficient: one intake message, batched feedback, `clip` for single-scene fixes instead of full re-renders.
 
 **Maintenance:** `engine/` and `tools/` are also copied in `kard-avenue-in-this-town`; any engine change must be copied into both skills in the same PR.

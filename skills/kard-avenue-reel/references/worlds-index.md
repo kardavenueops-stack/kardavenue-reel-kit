@@ -37,6 +37,8 @@ Start from the newest library whose genre fits, and put new motion in a new `*_w
 | `christmas-gifts/v32_worlds.py`, `v32_chara.py` | Story reel with character rig | see the folder README |
 | `aura-seeker/v33_worlds.py` | Card auras, pack tear, chat beats, showroom | see the folder README |
 
+**Separate renderer (not a `worlds.py` library):** `tetsu-kayama/` (Video 35) draws real 3D scenes with `r3.c` + `kit.py`: microscope hook, paint dots that form shapes, artist hero shot, painter's table, mini city, comic page, moving boxes, card-art relief, room, reef, page-turning binder, shop. Its `foley.py`, `cover_editor/` and `cover_export.py` work with any reel. See the folder README.
+
 ## 3. Video 25 explainer worlds (`examples/video25/cf_worlds.py`)
 `swarm` (card storm), `dive`, `port` (3D port), `tower`, `shell` (shell game), `deck`/`deck2` (check deck), `chap`, `layers2` (layer diagram), `binder3` (3D page-turning binder), `ring`, plus `photo`, `evid` (evidence desk + loupe), `split` (full-canvas split), `pair`. Read `examples/video25/README.md`.
 

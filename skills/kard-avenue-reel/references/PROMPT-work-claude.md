@@ -1,4 +1,4 @@
-# Prompts for the work Claude (kit v3.9.4, 21 Dec 2026)
+# Prompts for the work Claude (kit v3.9.5, 23 Dec 2026)
 
 ## A. Project instructions (paste once into the KARD VIDEO GENERATIONS project instructions)
 
@@ -25,9 +25,9 @@ How to work with me on Kard Avenue reels:
 ```
 /kard-avenue-reel
 
-Use the Kard Avenue reel kit v3.9.4 from the GitHub repo kardavenueops-stack/kardavenue-reel-kit (attach and clone it; use skills/kard-avenue-reel/). Before anything else:
-1. Check that references/kard-reel-v3.9.4-notes.md and examples/aura-seeker/ exist. If not, stop and tell me the repo isn't updated yet.
-2. Read SKILL.md, references/kard-reel-v3.9.4-notes.md (current house rules, they win over older playbook sections), references/kard-avenue-reels-history.md, playbook §0 and the newest numbered section, and your project memory for Kard Avenue reels.
+Use the Kard Avenue reel kit v3.9.5 from the GitHub repo kardavenueops-stack/kardavenue-reel-kit (attach and clone it; use skills/kard-avenue-reel/). Before anything else:
+1. Check that references/kard-reel-v3.9.5-notes.md and examples/tetsu-kayama/ exist. If not, stop and tell me the repo isn't updated yet.
+2. Read SKILL.md, references/kard-reel-v3.9.5-notes.md and references/kard-reel-v3.9.4-notes.md (current house rules, they win over older playbook sections), references/kard-avenue-reels-history.md, playbook §0 and the newest numbered section, and your project memory for Kard Avenue reels.
 3. Set up work/ with engine/ (kard_reel.py, worlds.py, worlds_ctr.py, living.py, fonts/, editor_template.html), assets/sfx/, and the world modules the new video builds on (newest: examples/aura-seeker/v33_worlds.py, examples/christmas-gifts/v32_worlds.py + v32_chara.py, examples/debut-vs-now/v31_toon.py + v31_worlds.py, examples/saya-tsuruta/st2_worlds.py + hud.py, plus op16_reel2/op16_worlds.py, video25/cf_worlds.py, dvn1/dvn_worlds.py, video20/glow_worlds.py + pl.py). Build this video's new motion as its own *_worlds.py on top. Never edit the engine core.
 4. Give this video its own hook, UI look and visual approach from its content; never reuse a past video's hook style or HUD/text-box look.
 

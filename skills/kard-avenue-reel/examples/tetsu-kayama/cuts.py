@@ -1,0 +1,2 @@
+"""cut list shared by post.py (picture) and mix35.py (sound)"""
+TR=[(13.0,'whipR'),(13.98,'zoom'),(15.32,'whipU'),(17.05,'focus'),(18.72,'glitch'),(20.55,'whipL'),(24.35,'whipD'),(28.3,'focus'),(29.5,'zoom'),(31.5,'whipR'),(33.15,'whipU'),(34.4,'whipD'),(39.45,'leak'),(42.1,'zoom'),(44.0,'whipL'),(46.6,'zoom'),(49.35,'leak'),(51.75,'glitch'),(53.3,'whipU'),(55.9,'zoom'),(57.4,'whipR'),(60.08,'focus'),(61.0,'whipL'),(62.1,'zoom'),(67.38,'leak'),(68.85,'whipU')]

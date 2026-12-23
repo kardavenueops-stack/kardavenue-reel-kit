@@ -10,13 +10,13 @@ Engine, world libraries, tools and example configs live in the GitHub repo `kard
 
 ---
 
-## 0. CURRENT RULES (read first) — updated 22 Dec 2026 (kit v3.9.4)
+## 0. CURRENT RULES (read first) — updated 23 Dec 2026 (kit v3.9.5)
 
-This is everything that applies now. **Kit v3.9.4:** also read `references/kard-reel-v3.9.4-notes.md` first (method, VO sync, look and motion, covers, reel log); where it differs from this section, this section wins. **Whoever adds a new numbered section must update this section in the same commit.** Also read the project memory files for Kard Avenue reels (per-video feedback) and the newest numbered section (now §26).
+This is everything that applies now. **Kit v3.9.5:** also read `references/kard-reel-v3.9.5-notes.md` (newest lessons, artist hero shot) and `references/kard-reel-v3.9.4-notes.md` (method, VO sync, look and motion, covers, reel log) first; where it differs from this section, this section wins. **Whoever adds a new numbered section must update this section in the same commit.** Also read the project memory files for Kard Avenue reels (per-video feedback) and the newest numbered section (now §28).
 
 ### Engine and worlds
 - `engine/kard_reel.py` **v3.9.3** with prerender worlds (repo `kardavenueops-stack/kardavenue-reel-kit`, `skills/kard-avenue-reel/`). If the version line isn't v3.9, stop and ask for the latest kit. Never use the old Project engine files. Never edit the engine core in a video chat; engine changes go through the skill-update chat.
-- **Start from the newest library that fits** (kit v3.9.4, by topic: `saya-tsuruta` artist spotlight, `debut-vs-now` museum, `christmas-gifts` story with characters, `aura-seeker` most-searched; also Videos 26–31: `ns2_worlds`, `pk_worlds`, `rianti_trial`, `trial_worlds`/`mn_worlds`, `fun_worlds` chain), not from Video 25's `cf_worlds.py`. Copy the whole import chain into `work/` (always the `examples/op16_reel2/` copy of `op16_worlds.py`) and put new motion in a new `*_worlds.py` on top. Chains and world lists: `references/worlds-index.md`.
+- **Start from the newest library that fits** (by topic: `tetsu-kayama` illustrator reel in real 3D with its own renderer, `saya-tsuruta` artist spotlight, `debut-vs-now` museum, `christmas-gifts` story with characters, `aura-seeker` most-searched; also Videos 26–31: `ns2_worlds`, `pk_worlds`, `rianti_trial`, `trial_worlds`/`mn_worlds`, `fun_worlds` chain), not from Video 25's `cf_worlds.py`. Copy the whole import chain into `work/` (always the `examples/op16_reel2/` copy of `op16_worlds.py`) and put new motion in a new `*_worlds.py` on top. Chains and world lists: `references/worlds-index.md`.
 - The Video 11 editorial scenes stay approved and mix with world shots: article / card-text close-ups with the highlighter, camera following the text, noir + spotlight.
 - **Self-made animations beat zooms on weak photos:** 2–3 per video (maps, calendars, game-style visuals, time jumps, diagrams), drawn as 3D worlds whenever a line has no strong photo (numbers, places, processes, the viewer's own collection). Charts, calendars and lineups are 3D with the camera following the action, not flat.
 
@@ -90,11 +90,11 @@ Every video gets at least one new motion and one heavy effect. Never reuse the p
 - The marker sits exactly on the spoken words (OCR or traced boxes, measured on the real scan), in VO order, one smooth stroke per line with the camera following; text keeps normal weight. Coloured print → `lift` with a traced mask; light text on dark card areas → `style: 'band'`; yellow text → `noir` so the marker shows. Paint out cursors in screenshots. Show the source on screen (`SOURCE: …, YEAR`) and get permission before posting article screenshots. No highlighter sound (removed in Video 18).
 
 ### Sound and music
-- Only the user's sound pack (`assets/sfx/`, map in §1.4); one light sound per visual event, under the voice, nothing harsh; card swishes and soft taps for card moves, a soft whoosh on cuts. No world/ambient beds, crowd voices, chewing or hammer-like thumps unless asked. No music baked into main Reels. If a song is used (trials), keep one steady volume (no ducking), start straight into the music, cut on scene changes, end with the video.
+- The user's sound pack first (`assets/sfx/`, map in §1.4). When nothing in it fits the action, soft foley from `examples/tetsu-kayama/foley.py` is allowed; send examples before using it. No repeated camera clicks and no rustling or scratchy sounds on soft scenes. One light sound per visual event, under the voice, nothing harsh; card swishes and soft taps for card moves, a soft whoosh on cuts. No world/ambient beds, crowd voices, chewing or hammer-like thumps unless asked. No music baked into main Reels. If a song is used (trials), keep one steady volume (no ducking), start straight into the music, cut on scene changes, end with the video.
 
 ### Cover (main Reel only)
 - Card topics: hero card straight and bigger, standing higher than two mirrored ±8° cards behind, blurred 3D background lit in the hero's colour (card wall, map or the video's own world), kicker + title.
-- Artist topics: large artist cut-out (solid, short fade at the bottom) with two glowing cards behind; Debut vs Now: one-line headline, artists as big as the cards. Check a cut-out body isn't chopped.
+- Artist topics: large artist cut-out (solid, short fade at the bottom) with two glowing cards behind; Debut vs Now: one-line headline, artists as big as the cards. Check a cut-out body isn't chopped. A magnifier on the Pokémon's face (never on card text) can show the idea of the headline.
 - Always: background different from earlier covers and never empty (fill empty space with the video's own visuals), glow only on the cards behind, block centred with balanced spacing (in the 3:4 grid crop the gap above the cards equals the gap below the title), small gap between cards and text, one-line or tight two-line headline in the user's wording (up to 3 tight lines when long), plain Telegraf title (no pixel or novelty fonts).
 
 ### Workflow
@@ -158,7 +158,7 @@ Claude converts any format (AVIF/WebP/JPG) and removes backgrounds.
 | Engine name | Use |
 |---|---|
 | `swoosh` | scene cuts (`cut_sfx`), card moves |
-| `shutter` (also `tap`) | badges (`badge_sfx`), grid cards landing |
+| `shutter` (`tap` is the same file: a camera click) | badges (`badge_sfx`), real camera moments; never on repeated landings |
 | `coin` (also `drop`) | products / counts |
 | `fire` (also `impact`), `fire_long` | slams; fire-art hooks |
 | `reveal` | big card reveal |
@@ -168,7 +168,7 @@ Claude converts any format (AVIF/WebP/JPG) and removes backgrounds.
 | `bonecrack`, `ding`, `gdclick`, `pop`, `uiclick`, `switch` | impacts, dings, clicks, card pops, label pops, counter ticks |
 | `rizz` | villain grin |
 | `sent`, `hl_sweep_*` | extras (the highlighter sweep sound is no longer used) |
-Never synthesize sounds or run an old `make_sfx.py`. The extra sounds (`step`, `page`, `sparkle`, `riser`, `boing`, `blip`, `bells`, `cheer`, `bookthud`, `n_*`) and the foley are only in the separate `kard-avenue-in-this-town` skill (`style/sound/`); if a reel here needs one, ask the user to attach it.
+Never run an old `make_sfx.py`. Made sounds come only from `examples/tetsu-kayama/foley.py`, and only when the pack has nothing that fits. The extra sounds (`step`, `page`, `sparkle`, `riser`, `boing`, `blip`, `bells`, `cheer`, `bookthud`, `n_*`) and the foley are only in the separate `kard-avenue-in-this-town` skill (`style/sound/`); if a reel here needs one, ask the user to attach it.
 
 ### 1.5 Engine commands
 | Command | What it does |
@@ -250,3 +250,12 @@ Boss/user note after a new illustrator reel (Himeno) came out colourful: they li
 - **Video 29 skeleton to reuse:** hook with a hidden card or sketch, then a glitchy "MOST WANTED?" tease; the artist's photo with name and role (noir spot); the contest stamp ("FIRST TIME"); a 2D animated beat (blank page and sticky notes); the winning artwork in parallax; the card reveal with its promo number; a 3D data map with counters (entries per country); starburst GRAND PRIZE; a UI-style animation for audience reaction (comment feed); a time jump ("2026, two years later"); the new card reveal and its #1 CHASE badge; old vs new side by side; macro glide; the box vault with the card rising out and "READY AT KARD AVENUE"; the JP promo print; the FOLLOW US! end card.
 - **2D + 3D:** a 2D drawn beat (notes, sketch, UI) is good when it is followed straight away by a 3D shot or a real card close-up, so the reel never stays flat; keep objects proportional and physically natural (§0 Pace and motion).
 - Libraries: `examples/video29/` (`mn_worlds`, `trial_worlds`) for this skeleton; the Himeno build's own library is not in the kit yet (ask the user to attach it to add it).
+
+## 28. Video 35 Tetsu Kayama (`tetsu-kayama`, own 3D renderer), approved 22 Dec 2026
+
+Full notes: `references/kard-reel-v3.9.5-notes.md`; files: `examples/tetsu-kayama/README.md`.
+- **Artist hero shot (the user loves its layout and motion):** sunburst behind the head, the artist's cards fanned in two mirrored columns, a large cut-out with a rim light, the name in 3D letters at the waist. He rises, the cards open out behind him, the name flies in from both sides, and the camera swings and pushes in on one path. Reuse the idea with a new world each time.
+- **Micro shots:** flat paint dabs with material, never beads or grains.
+- **Overlapping 3D objects** sit on separate depth planes. Page turns never repeat a page, and the last page shows new cards.
+- **Sound follows the action on screen:** whoosh to travel, soft bloop to land, lens-mount click for a lens. No repeated camera clicks, no rustling.
+- **Cover words** must be plain and clear on their own, backed by a picture that shows the idea.
