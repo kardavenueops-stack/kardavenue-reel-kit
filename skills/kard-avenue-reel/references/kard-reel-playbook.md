@@ -253,7 +253,7 @@ Boss/user note after a new illustrator reel (Himeno) came out colourful: they li
 
 ## 28. Video 35 Tetsu Kayama (`tetsu-kayama`, own 3D renderer), approved 22 Dec 2026
 
-Full notes: `references/kard-reel-v3.9.5-notes.md`; files: `examples/tetsu-kayama/README.md`.
+Style, layout and motion: `references/style-motion-guide.md`. Full notes: `references/kard-reel-v3.9.5-notes.md`; files: `examples/tetsu-kayama/README.md`.
 - **Artist hero shot (the user loves its layout and motion):** sunburst behind the head, the artist's cards fanned in two mirrored columns, a large cut-out with a rim light, the name in 3D letters at the waist. He rises, the cards open out behind him, the name flies in from both sides, and the camera swings and pushes in on one path. Reuse the idea with a new world each time.
 - **Micro shots:** flat paint dabs with material, never beads or grains.
 - **Overlapping 3D objects** sit on separate depth planes. Page turns never repeat a page, and the last page shows new cards.

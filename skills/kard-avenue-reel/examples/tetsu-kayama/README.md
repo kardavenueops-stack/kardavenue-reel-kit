@@ -47,4 +47,6 @@ Fix one shot: delete its frames in `f/` up to the **end of the shot**, run `full
 - `foley.py`: `mount`, `bloop`, `whoosh`, `swell`, `wood`, `thud`, `bub`, `zap`.
 - `cover_export.loupe()`: magnifier with real paint detail inside.
 
+Scene-by-scene layout and movement: `references/style-motion-guide.md`.
+
 The look (microscope, paint dots) belongs to this artist. Take the techniques, not the look.

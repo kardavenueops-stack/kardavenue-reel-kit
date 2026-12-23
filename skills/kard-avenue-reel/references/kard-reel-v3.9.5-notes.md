@@ -2,6 +2,8 @@
 
 Adds to `kard-reel-v3.9.4-notes.md` (still in force). Playbook §0 wins if anything differs. The engine core `kard_reel.py` is unchanged (v3.9.3).
 
+**For style, layout, movement and approach, read `style-motion-guide.md`.** That guide is the main reference from this video; the code is there for when a scene is rebuilt.
+
 ## New in the kit
 `examples/tetsu-kayama/` (README there):
 - **Material renderer** (`r3.c` + `kit.py`): real 3D scenes on CPU with soft shadows, depth of field, glass and paint material. About 1.6 s per 1080p frame on 2 CPUs. For micro shots and detailed miniature worlds.
