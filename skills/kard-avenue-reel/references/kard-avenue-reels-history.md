@@ -39,3 +39,6 @@ Tips must be collector-level (compare with official scan, foil, back), wording n
 
 ## Videos 30–32 (17–18 Dec 2026)
 See `kard-reel-v3.9.4-notes.md` (rules + reel log) and `examples/saya-tsuruta`, `examples/debut-vs-now`, `examples/christmas-gifts`.
+
+## Video 35 (22 Dec 2026)
+Tetsu Kayama illustrator reel. See `kard-reel-v3.9.5-notes.md` and `examples/tetsu-kayama`.
