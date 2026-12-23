@@ -1,5 +1,7 @@
 # Kit v3.9.5 notes (23 Dec 2026): Video 35, Tetsu Kayama
 
+> **MAIN RULE: everything from Video 35 (Tetsu Kayama) is reference only, never a template.** Every video gets its own approach, vibe, genre, world, palette, layout and movement, based on its own content. Learn how the scenes were thought out. Do not copy the look, scenes or hook.
+
 Adds to `kard-reel-v3.9.4-notes.md` (still in force). Playbook §0 wins if anything differs. The engine core `kard_reel.py` is unchanged (v3.9.3).
 
 **For style, layout, movement and approach, read `style-motion-guide.md`.** That guide is the main reference from this video; the code is there for when a scene is rebuilt.
@@ -11,8 +13,8 @@ Adds to `kard-reel-v3.9.4-notes.md` (still in force). Playbook §0 wins if anyth
 - **Soft foley kit** (`foley.py`): sounds for actions the user's pack does not cover.
 - **Cover editor + magnifier** (`cover_editor/`, `cover_export.py`): draggable cover, exports at 1x or native 2x (2160x3840).
 
-## Reference scene: the artist's photo (the user loves its layout and motion)
-`sH.py` `herof`, 13.98–15.32 s. Reuse the idea for artist reels, with a new world, palette and card set each time.
+## Reference scene: the artist's photo (the user's favourite reference; layout and motion)
+`sH.py` `herof`, 13.98–15.32 s. One option for artist reels, only if it fits the content, and then with a new world, palette, card set, layout and movement.
 - **Layers, back to front:** sunburst of paint strokes behind the head → six of the artist's cards fanned in two mirrored columns → the artist's cut-out, large and centred with a warm rim light → the name in thick 3D letters standing at the waist, in front of him → loose paint dabs in the air at several depths.
 - **Motion (1.3 s, everything overlaps):** he rises from below in 0.42 s; the cards open out from behind him one by one (0.045 s apart, 0.5 s each); the two name words fly in from opposite sides, turning to face us (0.38 s, 0.16 s apart); the sunburst turns slowly; the camera swings left to right while pushing in on one eased path.
 - **Why it works:** he is the hero and never a small photo, the face stays clear, and every layer moves at its own depth.

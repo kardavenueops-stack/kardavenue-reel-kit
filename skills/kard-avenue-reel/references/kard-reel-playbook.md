@@ -16,7 +16,7 @@ This is everything that applies now. **Kit v3.9.5:** also read `references/kard-
 
 ### Engine and worlds
 - `engine/kard_reel.py` **v3.9.3** with prerender worlds (repo `kardavenueops-stack/kardavenue-reel-kit`, `skills/kard-avenue-reel/`). If the version line isn't v3.9, stop and ask for the latest kit. Never use the old Project engine files. Never edit the engine core in a video chat; engine changes go through the skill-update chat.
-- **Start from the newest library that fits** (by topic: `tetsu-kayama` illustrator reel in real 3D with its own renderer, `saya-tsuruta` artist spotlight, `debut-vs-now` museum, `christmas-gifts` story with characters, `aura-seeker` most-searched; also Videos 26–31: `ns2_worlds`, `pk_worlds`, `rianti_trial`, `trial_worlds`/`mn_worlds`, `fun_worlds` chain), not from Video 25's `cf_worlds.py`. Copy the whole import chain into `work/` (always the `examples/op16_reel2/` copy of `op16_worlds.py`) and put new motion in a new `*_worlds.py` on top. Chains and world lists: `references/worlds-index.md`.
+- **Start from the newest library that fits** (by topic: `tetsu-kayama` illustrator reel in real 3D with its own renderer (reference only, see §28), `saya-tsuruta` artist spotlight, `debut-vs-now` museum, `christmas-gifts` story with characters, `aura-seeker` most-searched; also Videos 26–31: `ns2_worlds`, `pk_worlds`, `rianti_trial`, `trial_worlds`/`mn_worlds`, `fun_worlds` chain), not from Video 25's `cf_worlds.py`. Copy the whole import chain into `work/` (always the `examples/op16_reel2/` copy of `op16_worlds.py`) and put new motion in a new `*_worlds.py` on top. Chains and world lists: `references/worlds-index.md`.
 - The Video 11 editorial scenes stay approved and mix with world shots: article / card-text close-ups with the highlighter, camera following the text, noir + spotlight.
 - **Self-made animations beat zooms on weak photos:** 2–3 per video (maps, calendars, game-style visuals, time jumps, diagrams), drawn as 3D worlds whenever a line has no strong photo (numbers, places, processes, the viewer's own collection). Charts, calendars and lineups are 3D with the camera following the action, not flat.
 
@@ -253,8 +253,10 @@ Boss/user note after a new illustrator reel (Himeno) came out colourful: they li
 
 ## 28. Video 35 Tetsu Kayama (`tetsu-kayama`, own 3D renderer), approved 22 Dec 2026
 
+> **MAIN RULE: everything from Video 35 (Tetsu Kayama) is reference only, never a template.** Every video gets its own approach, vibe, genre, world, palette, layout and movement, based on its own content. Learn how the scenes were thought out. Do not copy the look, scenes or hook.
+
 Style, layout and motion: `references/style-motion-guide.md`. Full notes: `references/kard-reel-v3.9.5-notes.md`; files: `examples/tetsu-kayama/README.md`.
-- **Artist hero shot (the user loves its layout and motion):** sunburst behind the head, the artist's cards fanned in two mirrored columns, a large cut-out with a rim light, the name in 3D letters at the waist. He rises, the cards open out behind him, the name flies in from both sides, and the camera swings and pushes in on one path. Reuse the idea with a new world each time.
+- **Artist hero shot (the user's favourite reference for layout and motion):** sunburst behind the head, the artist's cards fanned in two mirrored columns, a large cut-out with a rim light, the name in 3D letters at the waist. He rises, the cards open out behind him, the name flies in from both sides, and the camera swings and pushes in on one path. One option for artist reels, only if it fits the content.
 - **Micro shots:** flat paint dabs with material, never beads or grains.
 - **Overlapping 3D objects** sit on separate depth planes. Page turns never repeat a page, and the last page shows new cards.
 - **Sound follows the action on screen:** whoosh to travel, soft bloop to land, lens-mount click for a lens. No repeated camera clicks, no rustling.

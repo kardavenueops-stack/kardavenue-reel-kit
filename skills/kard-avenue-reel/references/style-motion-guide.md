@@ -1,5 +1,7 @@
 # Style, layout and motion guide (from Video 35, Tetsu Kayama)
 
+> **MAIN RULE: everything from Video 35 (Tetsu Kayama) is reference only, never a template.** Every video gets its own approach, vibe, genre, world, palette, layout and movement, based on its own content. Learn how the scenes were thought out. Do not copy the look, scenes or hook.
+
 What to reuse from the approved V35 reel: the approach, staging and movement. It needs no photos or card scans. Every new video gets its own world, palette and props; take the thinking, not the look. Times are seconds in the final video. Code for each scene: `examples/tetsu-kayama/`.
 
 ## 1. Approach
@@ -37,7 +39,7 @@ What to reuse from the approved V35 reel: the approach, staging and movement. It
 | 0:00 | Microscope hook | Lens above, card on the stage below | High wide shot glides down and in; the lens turret turns twice (2.0, 3.4 s) with each "closer"; then one unbroken dive to the eye | Any "look closer" hook |
 | 0:07 | Dots become shapes | One floating shape in the centre, plain coloured air | Loose dabs swirl, gather into moon, sun, then Pikachu; each landing on its spoken word; background colour changes with each; camera drifts around | One thing turning into several |
 | 0:13 | Credit line | Tilted macro of the card's bottom edge | Loupe slides along the artist's name while the camera swings | Introducing a name |
-| 0:14 | **Artist hero shot (user favourite)** | Sunburst, fanned cards, large artist, 3D name at the waist | He rises (0.42 s), cards open one by one, name flies in from both sides, camera swings and pushes in | Every artist reel, with a new world |
+| 0:14 | **Artist hero shot (user's favourite reference)** | Sunburst, fanned cards, large artist, 3D name at the waist | He rises (0.42 s), cards open one by one, name flies in from both sides, camera swings and pushes in | One option for artist reels, only if it fits the content |
 | 0:15 | Painter's table | Paper across the frame, palette in front, small props behind | The picture appears under the moving brush while the camera pulls back and rises | Showing someone make something |
 | 0:17 | Pond water | Glowing shapes at three depths | Slow drift past living shapes, light ripples | Science or background story |
 | 0:19 | Game to comic | Screen fills the frame, desk below | Small game plays; camera lifts, tilts down and lands on the comic pages | Linking two facts in one shot |
