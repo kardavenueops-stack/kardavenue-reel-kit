@@ -12,11 +12,49 @@ Engine, world libraries, tools and example configs live in the GitHub repo `kard
 
 ## 0. CURRENT RULES (read first) — updated 23 Dec 2026 (kit v3.9.5)
 
-This is everything that applies now. **Kit v3.9.5:** also read `references/kard-reel-v3.9.5-notes.md` (newest lessons, artist hero shot) and `references/kard-reel-v3.9.4-notes.md` (method, VO sync, look and motion, covers, reel log) first; where it differs from this section, this section wins. **Whoever adds a new numbered section must update this section in the same commit.** Also read the project memory files for Kard Avenue reels (per-video feedback) and the newest numbered section (now §28).
+This is everything that applies now. **Kit v3.9.5:** also read `references/kard-reel-v3.9.5-notes.md` and `references/kard-reel-v3.9.4-notes.md` (method, VO sync, look and motion, covers, reel log) first; where it differs from this section, this section wins. **Whoever adds a new numbered section must update this section in the same commit.** Also read the project memory files for Kard Avenue reels (per-video feedback) and the newest numbered section (now §28).
+
+### ATURAN UTAMA
+Setiap video punya approach, vibe, genre, dunia, warna, layout, dan gerakan sendiri, sesuai kontennya. Video lama, termasuk Video 35 (Tetsu Kayama), hanya reference.
+
+Urutan kalau ada yang bentrok:
+1. Instruksi user di chat video itu
+2. Project instructions
+3. Playbook §0
+4. Notes v3.9.5 dan v3.9.4
+5. `references/style-motion-guide.md` dan folder `examples/` (hanya reference)
+
+**Wajib di setiap video:** baca `references/style-motion-guide.md` setelah script dikunci dan sebelum merancang scene, bukan di awal chat.
+
+### Checklist kesalahan yang jangan terulang (semua video)
+**Saat stills**
+- Detail mikro tidak boleh terlihat seperti butiran (bikin geli): buat gepeng, material jelas (dab cat).
+- Kartu tidak terbalik, terpotong, tertutup properti, atau mengintip sebelum waktunya.
+- Close-up ke wajah atau detail yang disebut VO, bukan jatuh ke teks kartu.
+- Objek dan angka tidak mepet pinggir layar.
+
+**Saat bergerak (cek frame demi frame di bagian ramai)**
+- Objek 3D tidak saling tembus, termasuk saat jatuh, berputar, atau lompat: beri jarak depan-belakang.
+- Kartu tidak menembus kotak; sisi belakang tidak kosong saat berputar.
+- Binder: tiap halaman kartunya beda (halaman berulang terlihat glitch); halaman terakhir berisi kartu baru.
+- Render ulang sampai akhir shot, jangan berhenti di tengah (jadi lompatan).
+
+**Sound**
+- Sound pack diutamakan (`assets/sfx/`, map §1.4); foley `examples/tetsu-kayama/foley.py` hanya kalau tidak ada yang cocok, kirim contoh dulu.
+- Klik kamera tidak dipakai berulang (`tap.wav` sama dengan `shutter.wav`).
+- Suara cocok dengan benda di layar; tidak ada gemerisik di scene lembut.
+- Suara melukis: cukup satu sapuan halus yang mengikuti tangan, tidak keras dan tidak berulang.
+
+**Script dan cover**
+- Tidak ada kalimat yang menjelaskan hal yang bisa dinilai penonton sendiri.
+- Headline harus langsung jelas: tanpa kata sulit atau menggantung ("pointillism", "titik" saja).
+- Kaca pembesar boleh dipakai untuk menunjukkan ide headline, tapi menyorot muka Pokémon, bukan teks kartu.
+- Orang di cover besar (ada ruang di bawah logo), kicker dekat judul, gradient mulai rendah (y≈1095).
+- Klaim yang belum ada sumbernya ditandai sebelum dipakai.
 
 ### Engine and worlds
 - `engine/kard_reel.py` **v3.9.3** with prerender worlds (repo `kardavenueops-stack/kardavenue-reel-kit`, `skills/kard-avenue-reel/`). If the version line isn't v3.9, stop and ask for the latest kit. Never use the old Project engine files. Never edit the engine core in a video chat; engine changes go through the skill-update chat.
-- **Start from the newest library that fits** (by topic: `tetsu-kayama` illustrator reel in real 3D with its own renderer (reference only, see §28), `saya-tsuruta` artist spotlight, `debut-vs-now` museum, `christmas-gifts` story with characters, `aura-seeker` most-searched; also Videos 26–31: `ns2_worlds`, `pk_worlds`, `rianti_trial`, `trial_worlds`/`mn_worlds`, `fun_worlds` chain), not from Video 25's `cf_worlds.py`. Copy the whole import chain into `work/` (always the `examples/op16_reel2/` copy of `op16_worlds.py`) and put new motion in a new `*_worlds.py` on top. Chains and world lists: `references/worlds-index.md`.
+- **Start from the newest library that fits** (by topic: `saya-tsuruta` artist spotlight, `debut-vs-now` museum, `christmas-gifts` story with characters, `aura-seeker` most-searched; also Videos 26–31: `ns2_worlds`, `pk_worlds`, `rianti_trial`, `trial_worlds`/`mn_worlds`, `fun_worlds` chain), not from Video 25's `cf_worlds.py`. Copy the whole import chain into `work/` (always the `examples/op16_reel2/` copy of `op16_worlds.py`) and put new motion in a new `*_worlds.py` on top. Chains and world lists: `references/worlds-index.md`. `examples/tetsu-kayama/` is reference only: open it only when the video needs one of its techniques.
 - The Video 11 editorial scenes stay approved and mix with world shots: article / card-text close-ups with the highlighter, camera following the text, noir + spotlight.
 - **Self-made animations beat zooms on weak photos:** 2–3 per video (maps, calendars, game-style visuals, time jumps, diagrams), drawn as 3D worlds whenever a line has no strong photo (numbers, places, processes, the viewer's own collection). Charts, calendars and lineups are 3D with the camera following the action, not flat.
 
@@ -90,15 +128,15 @@ Every video gets at least one new motion and one heavy effect. Never reuse the p
 - The marker sits exactly on the spoken words (OCR or traced boxes, measured on the real scan), in VO order, one smooth stroke per line with the camera following; text keeps normal weight. Coloured print → `lift` with a traced mask; light text on dark card areas → `style: 'band'`; yellow text → `noir` so the marker shows. Paint out cursors in screenshots. Show the source on screen (`SOURCE: …, YEAR`) and get permission before posting article screenshots. No highlighter sound (removed in Video 18).
 
 ### Sound and music
-- The user's sound pack first (`assets/sfx/`, map in §1.4). When nothing in it fits the action, soft foley from `examples/tetsu-kayama/foley.py` is allowed; send examples before using it. No repeated camera clicks and no rustling or scratchy sounds on soft scenes. One light sound per visual event, under the voice, nothing harsh; card swishes and soft taps for card moves, a soft whoosh on cuts. No world/ambient beds, crowd voices, chewing or hammer-like thumps unless asked. No music baked into main Reels. If a song is used (trials), keep one steady volume (no ducking), start straight into the music, cut on scene changes, end with the video.
+- Sound pack, foley and click rules: see the checklist above. One light sound per visual event, under the voice, nothing harsh; card swishes and soft taps for card moves, a soft whoosh on cuts. No world/ambient beds, crowd voices, chewing or hammer-like thumps unless asked. No music baked into main Reels. If a song is used (trials), keep one steady volume (no ducking), start straight into the music, cut on scene changes, end with the video.
 
 ### Cover (main Reel only)
 - Card topics: hero card straight and bigger, standing higher than two mirrored ±8° cards behind, blurred 3D background lit in the hero's colour (card wall, map or the video's own world), kicker + title.
-- Artist topics: large artist cut-out (solid, short fade at the bottom) with two glowing cards behind; Debut vs Now: one-line headline, artists as big as the cards. Check a cut-out body isn't chopped. A magnifier on the Pokémon's face (never on card text) can show the idea of the headline.
+- Artist topics: large artist cut-out (solid, short fade at the bottom) with two glowing cards behind; Debut vs Now: one-line headline, artists as big as the cards. Check a cut-out body isn't chopped.
 - Always: background different from earlier covers and never empty (fill empty space with the video's own visuals), glow only on the cards behind, block centred with balanced spacing (in the 3:4 grid crop the gap above the cards equals the gap below the title), small gap between cards and text, one-line or tight two-line headline in the user's wording (up to 3 tight lines when long), plain Telegraf title (no pixel or novelty fonts).
 
 ### Workflow
-- New chat per video; the first message brings everything at once (topic, card/product, facts, one zip of images named per §1.1, VO when ready). Script locked → storyboard / key-frame board → stills (one batched round of notes) → render. Every preview goes on the editor page artifact; feedback comes batched through its notes ("Copy notes for Claude"), with timestamps rather than screenshots.
+- New chat per video; the first message brings everything at once (topic, card/product, facts, one zip of images named per §1.1, VO when ready). Script locked → read `references/style-motion-guide.md` → storyboard / key-frame board → stills (one batched round of notes) → render. Every preview goes on the editor page artifact; feedback comes batched through its notes ("Copy notes for Claude"), with timestamps rather than screenshots.
 - Check camera framing on test stills for every shot before a full render. Revised shots are shown alone for approval, then spliced into the full video: render only the changed range with `clip OUT.mp4 a:b` and splice with ffmpeg (`-t a` on the first input, `-ss b` on the third; never two `trim`s on one input), audio copied from the original. Previews re-encoded under 32 MiB.
 - 2-CPU workspace: render frames in two halves, each pass in the foreground under 10 minutes.
 - Deliver: MP4, cover, editor page, script doc to the Project, post caption (§1.2), pre-posting checklist (§1.3); upload to Google Drive when connected.
@@ -253,11 +291,6 @@ Boss/user note after a new illustrator reel (Himeno) came out colourful: they li
 
 ## 28. Video 35 Tetsu Kayama (`tetsu-kayama`, own 3D renderer), approved 22 Dec 2026
 
-> **MAIN RULE: everything from Video 35 (Tetsu Kayama) is reference only, never a template.** Every video gets its own approach, vibe, genre, world, palette, layout and movement, based on its own content. Learn how the scenes were thought out. Do not copy the look, scenes or hook.
+> ATURAN UTAMA dan urutan prioritas ada di bagian atas `SKILL.md` dan playbook §0. Video ini hanya reference.
 
-Style, layout and motion: `references/style-motion-guide.md`. Full notes: `references/kard-reel-v3.9.5-notes.md`; files: `examples/tetsu-kayama/README.md`.
-- **Artist hero shot (the user's favourite reference for layout and motion):** sunburst behind the head, the artist's cards fanned in two mirrored columns, a large cut-out with a rim light, the name in 3D letters at the waist. He rises, the cards open out behind him, the name flies in from both sides, and the camera swings and pushes in on one path. One option for artist reels, only if it fits the content.
-- **Micro shots:** flat paint dabs with material, never beads or grains.
-- **Overlapping 3D objects** sit on separate depth planes. Page turns never repeat a page, and the last page shows new cards.
-- **Sound follows the action on screen:** whoosh to travel, soft bloop to land, lens-mount click for a lens. No repeated camera clicks, no rustling.
-- **Cover words** must be plain and clear on their own, backed by a picture that shows the idea.
+Notes: `references/kard-reel-v3.9.5-notes.md`. Style, layout and motion: `references/style-motion-guide.md`. Files: `examples/tetsu-kayama/README.md`. The lessons are in the §0 checklist.

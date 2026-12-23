@@ -7,11 +7,22 @@ description: Make a Kard Avenue card-story Instagram Reel (Bahasa voiceover, Eng
 
 Produces a 9:16, 60–75s card-story Reel for Kard Avenue in the thefinecard style. A config-driven engine renders it, so a new video means writing one JSON config, not code.
 
+## ATURAN UTAMA
+Setiap video punya approach, vibe, genre, dunia, warna, layout, dan gerakan sendiri, sesuai kontennya. Video lama, termasuk Video 35 (Tetsu Kayama), hanya reference.
+
+Urutan kalau ada yang bentrok:
+1. Instruksi user di chat video itu
+2. Project instructions
+3. Playbook §0
+4. Notes v3.9.5 dan v3.9.4
+5. `references/style-motion-guide.md` dan folder `examples/` (hanya reference)
+
 ## Kit v3.9.5: read this first
 
-- Read `references/kard-reel-v3.9.5-notes.md` (newest lessons: artist hero shot, sound matching, covers), then `references/kard-reel-v3.9.4-notes.md` (script method, VO sync, look and motion, covers, assets, rendering), then playbook §0, which wins if they differ. `references/kard-avenue-reels-history.md` holds standing directions; `references/reference-reels/README.md` holds study notes on the reference reels (the videos are not in the repo); `references/PROMPT-work-claude.md` holds the working-style rules.
-- **Planning scenes for any reel:** read `references/style-motion-guide.md` (approach, layout, movement and an 18-scene breakdown). Reuse the thinking, never the look, scenes or hook.
-- **Reference only, never a template** (illustrator reels, micro shots): `examples/tetsu-kayama/` (own 3D renderer, flat-paint art, soft foley kit, cover editor with magnifier). It runs on its own, without `kard_reel.py`; see its README.
+- Read `references/kard-reel-v3.9.5-notes.md`, then `references/kard-reel-v3.9.4-notes.md`, then playbook §0 (it wins over both). `references/kard-avenue-reels-history.md` holds standing directions; `references/reference-reels/README.md` holds study notes on the reference reels (the videos are not in the repo); `references/PROMPT-work-claude.md` holds the working-style rules.
+- **Wajib di setiap video:** baca `references/style-motion-guide.md` setelah script dikunci dan sebelum merancang scene, bukan di awal chat.
+- `examples/tetsu-kayama/` is reference only: open it only when the video needs one of its techniques (3D micro shots, flat paint, foley, cover editor; see its README).
+- Build scripts lama dan mp3 sumber hanya ada di repo GitHub `kardavenueops-stack/kardavenue-reel-kit`.
 - Newest world modules, each folder with a README: `examples/aura-seeker/` (`v33_worlds.py`: card auras, pack tear, phone/chat beats, showroom, `S_warp` re-sync), `examples/christmas-gifts/` (`v32_worlds.py`, `v32_chara.py`: story reel with a character rig), `examples/debut-vs-now/` (`v31_worlds.py`, `v31_toon.py`: museum, cartoon clips), `examples/saya-tsuruta/` (`st2_worlds.py`, `tr_worlds.py`, `hud.py`: artist spotlight, flashlight trial hook). Chain: `worlds.py` ← `op16_worlds` ← `cf_worlds` ← `st_worlds` ← `st2_worlds` ← `v31_worlds` (+ `dvn_worlds` ← `glow_worlds`) ← `v31_toon` ← `v32_worlds` ← `v33_worlds`; copy every module in the chain into `work/`. Their scripts are working copies with `/tmp` paths: adjust before reuse.
 - `engine/worlds.py` has the card-edge fix (no white rim on tilted cards); `engine/worlds_ctr.py` centres text on visible glyphs; `tools/strip.py` makes a stills strip; `tools/render_all.sh` renders worlds in parallel.
 

@@ -1,6 +1,6 @@
 # Style, layout and motion guide (from Video 35, Tetsu Kayama)
 
-> **MAIN RULE: everything from Video 35 (Tetsu Kayama) is reference only, never a template.** Every video gets its own approach, vibe, genre, world, palette, layout and movement, based on its own content. Learn how the scenes were thought out. Do not copy the look, scenes or hook.
+> ATURAN UTAMA dan urutan prioritas ada di bagian atas `SKILL.md` dan playbook §0. File ini hanya reference.
 
 What to reuse from the approved V35 reel: the approach, staging and movement. It needs no photos or card scans. Every new video gets its own world, palette and props; take the thinking, not the look. Times are seconds in the final video. Code for each scene: `examples/tetsu-kayama/`.
 
