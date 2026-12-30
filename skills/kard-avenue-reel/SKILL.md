@@ -1,23 +1,42 @@
 ---
-name: kard-avenue-reel
-description: Make a Kard Avenue card-story Instagram Reel (Bahasa voiceover, English captions, 60-75s) from card images using the Kard Avenue reel engine and playbook.
+name: "kard-avenue-reel"
+description: Make a Kard Avenue card-story Instagram Reel or cover (Bahasa voiceover, English captions, up to about 90s) from card images, using the v4 ray-traced diorama engine and the Kard Avenue playbook.
 ---
 
 # Kard Avenue Reel
 
-Produces a 9:16, 60–75s card-story Reel for Kard Avenue in the thefinecard style. A config-driven engine renders it, so a new video means writing one JSON config, not code.
+Produces a 9:16 card-story Reel for Kard Avenue, 60–75 s by default and up to about 90 s when the story needs breathing room.
+
+## STANDAR V4 (wajib untuk semua reel dan cover baru, 30 Des 2026)
+
+The user approved Video 40 (Kadabra) as the permanent standard: **same style and same complexity in every new video, with new worlds, props, hook, story and motion from that video's own cards.** "In This Town" videos are the only exception.
+
+1. Read `references/standar-video-v4.md` in full. If the Project has `claude/standar-video-v4.md`, read that one instead, it may be newer.
+2. Build with **engine v4** (ink-outlined 3D diorama, ray tracing, planar reflection, volumetric light, stone and glitch transitions, 1080p final, 2160 x 3840 cover). In the saved skill it is packed as `engine/v4.tar.xz`; in the GitHub repo it is the folder `engine/v4/`. Put it in your working folder:
+
+```
+tar -xJf <this skill folder>/engine/v4.tar.xz    # saved skill
+cp -r <this skill folder>/engine/v4 ./v4         # GitHub repo
+cd v4
+gcc -O3 -march=native -ffast-math -fopenmp -shared -fPIC r3.c -o r3.so -lm
+python3 mulai.py cek uji.jpg 0.6 1.3 1.75 2.05 2.8 3.7
+```
+
+3. Start from a copy of `v4/mulai.py`. Its two worlds only test the engine and are far simpler than the standard. Compare your stills with `v4/contoh_kadabra/scenes.py` and `dunia.py`; if yours look emptier, add more before sending them.
+4. The v3.9 engine (`kard_reel.py` + worlds) and everything below that depends on it is for old videos, or when the user asks for that look. The script, fact-check, VO, card, stock, caption and delivery rules below still apply to every video.
 
 ## ATURAN UTAMA
-Setiap video punya approach, vibe, genre, dunia, warna, layout, dan gerakan sendiri, sesuai kontennya. Video lama, termasuk Video 35 (Tetsu Kayama), hanya reference.
+Gaya dan kerumitannya sama dengan Video 40. Dunia, benda, warna, hook, cerita, dan gerakannya baru di tiap video, sesuai kontennya. Video lama, termasuk Video 35 (Tetsu Kayama), hanya reference.
 
 Urutan kalau ada yang bentrok:
 1. Instruksi user di chat video itu
 2. Project instructions
-3. Playbook §0
-4. Notes v3.9.5 dan v3.9.4
-5. `references/style-motion-guide.md` dan folder `examples/` (hanya reference)
+3. Standar v4 (`references/standar-video-v4.md`)
+4. Playbook §0
+5. Notes v3.9.5 dan v3.9.4
+6. `references/style-motion-guide.md` dan folder `examples/` (hanya reference)
 
-## Kit v3.9.5: read this first
+## Kit v3.9.5: notes for the older engine (house rules still apply)
 
 - Read `references/kard-reel-v3.9.5-notes.md`, then `references/kard-reel-v3.9.4-notes.md`, then playbook §0 (it wins over both). `references/kard-avenue-reels-history.md` holds standing directions; `references/reference-reels/README.md` holds study notes on the reference reels (the videos are not in the repo); `references/PROMPT-work-claude.md` holds the working-style rules.
 - **Wajib di setiap video:** baca `references/style-motion-guide.md` setelah script dikunci dan sebelum merancang scene, bukan di awal chat.
@@ -26,16 +45,16 @@ Urutan kalau ada yang bentrok:
 - Newest world modules, each folder with a README: `examples/aura-seeker/` (`v33_worlds.py`: card auras, pack tear, phone/chat beats, showroom, `S_warp` re-sync), `examples/christmas-gifts/` (`v32_worlds.py`, `v32_chara.py`: story reel with a character rig), `examples/debut-vs-now/` (`v31_worlds.py`, `v31_toon.py`: museum, cartoon clips), `examples/saya-tsuruta/` (`st2_worlds.py`, `tr_worlds.py`, `hud.py`: artist spotlight, flashlight trial hook). Chain: `worlds.py` ← `op16_worlds` ← `cf_worlds` ← `st_worlds` ← `st2_worlds` ← `v31_worlds` (+ `dvn_worlds` ← `glow_worlds`) ← `v31_toon` ← `v32_worlds` ← `v33_worlds`; copy every module in the chain into `work/`. Their scripts are working copies with `/tmp` paths: adjust before reuse.
 - `engine/worlds.py` has the card-edge fix (no white rim on tilted cards); `engine/worlds_ctr.py` centres text on visible glyphs; `tools/strip.py` makes a stills strip; `tools/render_all.sh` renders worlds in parallel.
 
-## Engine rule (read first)
+## Engine rule for v3.9 videos (new videos use engine v4)
 
-- Always use `kard_reel.py` **v3.9.3** with the prerender **worlds** system (`worlds.py` + a `*_worlds.py` library, rendered as `prerender` scenes).
+- For a v3.9 video, always use `kard_reel.py` **v3.9.3** with the prerender **worlds** system (`worlds.py` + a `*_worlds.py` library, rendered as `prerender` scenes).
 - **Start from the newest library that fits (Videos 26–29, 31), not from Video 25's `cf_worlds.py`:** 26 `ns2_worlds` (news), 27 `pk_worlds` (retro game / Top-N), 28 `rianti_trial` (artist story), 29 `trial_worlds`/`mn_worlds` (illustrator story), 31 `fun_worlds` chain (Christmas / documentary, 2D cartoon). Copy its whole import chain into `work/` (always the `examples/op16_reel2/` copy of `op16_worlds.py`) and add a new `*_worlds.py` on top. Chains, world lists, tools and example builds: **`references/worlds-index.md`** (read when building, not at chat start).
 - **"In This Town" toy-town videos are a separate skill, `kard-avenue-in-this-town`.** Don't mix the two.
 - **Animated/vector explainer scenes are a favourite (Video 25):** when a line has no strong photo (numbers, places, processes, the viewer's own collection), build a drawn 3D world for it rather than zooming into a weak photo. Keep the camera moving all the time, use gentle ~1 s pushes and only a tiny shake, and let objects obey physics (a turned page stays visible). See `examples/video25/README.md`.
 - **Hook rule (boss, 8 Dec 2026), for every reel:** the hook relates to the viewer directly first (their own collection, their own cards, something they do), then uses the news or fact as proof. Example: "Bayangin, sebagian kartu yang kamu punya sekarang… ternyata palsu! Bulan lalu, bea cukai Belanda menemukan…"
 - Do NOT use older engines or the old editing style (coverflow-only shots, basic pans and zooms without worlds). **Exception: the Video 11 editorial scene style stays approved** (`macro3d` article/card-text shots with `highlight` / `lift`, `follow` camera, `noir` + `spot`), and can be mixed with world shots.
 - Every other shot is a v3.9 world: 3D cards in noir / arena / ink / manga worlds, focus lines, impact frames, ink bursts, light sweeps, whip / glitch / zoom cuts.
-- Before building, check the version line at the top of `engine/kard_reel.py`. If it isn't v3.9, stop and ask the user for the latest kit instead of continuing.
+- Before building a v3.9 video, check the version line at the top of `engine/kard_reel.py`. If it isn't v3.9, stop and ask the user for the latest kit instead of continuing.
 - Anime clips (if used): follow the anime-clip format below (`clipfs`: full screen around the subject, no letterbox, subtitles and watermark cleaned out). The older `clipfull` rules (Hard rules) are only for short Reel 1-style inserts.
 
 ## Anime-clip reel format (default for One Piece / Pokémon / Riftbound story reels; history §24)
@@ -67,6 +86,7 @@ The files come from one of these places. Use the first that exists:
 | `references/format-recipes.md` | beat-by-beat recipes of the approved reels (illustrator story, news, Top-N, artist story): which world makes which beat; **read when building and reuse those worlds** |
 | `references/worlds-index.md` | world libraries, import chains, scenes, tools, example builds, render recipe; read when building |
 | `references/scene-reference.md` | engine scene types and config fields (editorial `macro3d`/highlight, `rank`, `versus`, `spotlight`, `card_lineup`…), the VO timing recipe, cover specifics; read **only** when building that scene type or timing scenes to the voiceover |
+| `engine/v4.tar.xz` (repo: `engine/v4/`) + `references/standar-video-v4.md` | **the current engine and standard for every new video** |
 | `engine/kard_reel.py` (v3.9.3) + `engine/worlds.py` + `engine/living.py` + `engine/fonts/` | copy into `work/` together (`living.py` imports `worlds.py`) |
 | `engine/editor_template.html` | `work/editor_template.html` |
 | `examples/videoNN/` (newest: video26–31; also video25, op16_reel2, …) | world libraries + build scripts per video; copy the chain you need into `work/` (index §1) |
@@ -76,11 +96,11 @@ The files come from one of these places. Use the first that exists:
 
 If none of these is available, ask the user to attach the skill zip.
 
-**Default style:** the Video 11 editorial scenes (copied from `engine/example_editorial_arita.json`) stay approved for article and card-text beats; every other shot is a prerender world with this video's own look (playbook §0). Use the user's sound pack. Use only the files in this skill folder; if `engine/` is missing here, use the GitHub repo, never an older Project copy.
+**Default style for v3.9 videos:** the Video 11 editorial scenes (copied from `engine/example_editorial_arita.json`) stay approved for article and card-text beats; every other shot is a prerender world with this video's own look (playbook §0). Use the user's sound pack. Use only the files in this skill folder; if `engine/` is missing here, use the GitHub repo, never an older Project copy.
 
 **A different pattern per topic (playbook §0 format table).** Keep the pillar and the approved look, but don't repeat the previous video's pattern, and build at least one motion that is new for this video. Use the `card_wall` / moving `crowd` look at most once per video. The default length is 60–75 s; `"max_len"` raises the limit for one video when the user asks for a longer cut.
 
-**The playbook always wins.** Old script docs (`claude/video-NN-*.md`) are content records only (facts, lines, asset lists). Voice, register ("kamu"), format, layout and workflow always come from the playbook, even where an old doc says otherwise (e.g. Video 01's "Zandhira" voice and "lo"). If this SKILL.md and the playbook differ, follow the playbook (§0 Current rules first).
+**The playbook wins over everything except the v4 standard.** Old script docs (`claude/video-NN-*.md`) are content records only (facts, lines, asset lists). Voice, register ("kamu"), format, layout and workflow always come from the playbook, even where an old doc says otherwise (e.g. Video 01's "Zandhira" voice and "lo"). If this SKILL.md and the playbook differ, follow the playbook (§0 Current rules first).
 
 **Brand images:** copy `assets/07_kard_logo.png` (white logo, transparent) and `assets/23_follow_us_cta.jpg` (the "FOLLOW US!" call-to-action poster with App Store and Google Play badges) into the video's assets folder. Only if they're missing, ask the user to attach them, once.
 
@@ -120,6 +140,8 @@ The workspace cannot download from TCGplayer, TCG Collector, X or Google Images.
 - Once locked, tell the user the script is ready to record and give them the Bahasa lines as one clean block to paste into their voice tool.
 
 ## 3. Build → check-in 2
+
+The commands in steps 3 and 4 are for the v3.9 engine. For v4 follow the work order in `references/standar-video-v4.md` §3 (stills, short motion sample, 540p preview, 1080p final). The check-ins and approvals are the same.
 
 1. **Reuse, don't rebuild:** open `references/format-recipes.md`, pick the recipe for the topic, copy its library chain and `assets/` into `work/`, and reuse each beat's existing world with new parameters. Write a new world only when no listed world fits, on top of the chain, with the same helpers, in this video's own palette. Render a stills sheet from the copied worlds before building the full config and compare it with the reference reel. Then start from the newest example build that fits (engine rule; `references/worlds-index.md` §1–§2; anime-clip story reels: `examples/op16_reel2/`). Copy its whole world chain next to `worlds.py`, build the config with `prerender` world scenes (a `build_cfg.py` pattern, timeline from the real VO), and point `assets_dir` and `sfx_dir` at the right folders. Use editorial `macro3d` scenes (copied from `example_editorial_arita.json`) for article and card-text beats; other engine scene types are for the end card and special beats only. **When you build one of those scene types (or an editorial `macro3d` scene), or time scenes to the voiceover, read `references/scene-reference.md` first** — only then, not at chat start.
 2. `python3 kard_reel.py reel.json check` must print **OK**. Fix captions or durations until it does; never skip it.
@@ -180,4 +202,4 @@ The MP4, the cover, the editor page (link or zip), the script doc and the post c
 - No music baked in. Sound effects come from the user's pack in `assets/sfx/` first (sound map in playbook §1.4); if nothing fits the action, use the soft foley kit in `examples/tetsu-kayama/foley.py` and send examples first.
 - Keep the chat token-efficient: one intake message, batched feedback, `clip` for single-scene fixes instead of full re-renders.
 
-**Maintenance:** `engine/` and `tools/` are also copied in `kard-avenue-in-this-town`; any engine change must be copied into both skills in the same PR.
+**Maintenance:** `engine/` and `tools/` are also copied in `kard-avenue-in-this-town`; any engine change must be copied into both skills in the same PR. Engine v4 lives only here. A saved skill holds at most 200 files, so pack it when building the skill: `tar -cJf v4.tar.xz v4` inside `engine/`, and leave the `v4/` folder out; "In This Town" does not use it.
